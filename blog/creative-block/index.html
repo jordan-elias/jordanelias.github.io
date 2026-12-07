@@ -1,235 +1,411 @@
-/* Creative block card deck: pen-and-paper prompts for drawing and writing.
-   Everything runs in the browser. Nothing is stored or sent anywhere. */
-(function () {
-  'use strict';
+---
+---
 
-  var WHY = {
-    limit: 'A limit turns "anything" into a question you can answer.',
-    stakes: 'Lower stakes make it easier to start, because there is less to protect.',
-    judge: 'It is hard to be precious about something you expect to be rough.',
-    chance: 'Letting chance choose takes one decision off your plate.',
-    small: 'Small and quick means there is little to lose and something to look at.',
-    explore: 'Exploring before settling is what the more original artists in one classic study did.',
-    swap: 'Changing the medium or the angle can loosen a stuck idea.',
-    form: 'A fixed form gives your attention somewhere to go.',
-    listen: 'Starting from what is already in front of you replaces the blank page.'
-  };
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Umami data analytics tag -->
+  <script defer src="https://cloud.umami.is/script.js" data-website-id="b465c3e2-0fb1-4c36-b5db-6eaf0fe05cb7"></script>
 
-  var CARDS = [
-    /* drawing */
-    { t: 'draw', m: 5, h: 'Draw with both hands at once', s: [
-      'Put a pen or pencil in each hand and rest both on the middle of a page.',
-      'Draw at the same time so that each hand makes a mirror image of the other, left and right.',
-      'Keep going for five minutes. Tidy is not the goal.'], w: 'judge' },
-    { t: 'draw', m: 5, h: 'Blind contour drawing', s: [
-      'Choose an object: your hand, a mug, a plant.',
-      'Put your pen on the paper. Look only at the object, never at the page.',
-      'Move your eyes slowly along its edges while your pen follows. Do not lift the pen.',
-      'After five minutes, look at what you made.'], w: 'judge' },
-    { t: 'draw', m: 8, h: 'Draw with your other hand', s: [
-      'Choose an object on your desk.',
-      'Draw it with the hand you do not usually draw with, or any other way that gives you less control.',
-      'No erasing and no starting over. Stop after eight minutes.'], w: 'judge' },
-    { t: 'draw', m: 5, h: 'One continuous line', s: [
-      'Choose an object or a face.',
-      'Draw it without lifting the pen from the paper at any point.',
-      'When the pen has to cross something it has already drawn, let it.'], w: 'limit' },
-    { t: 'draw', m: 5, h: 'Three lines only', s: [
-      'Choose anything: a tree, a person, a feeling.',
-      'Draw it using exactly three lines.',
-      'Draw it again with three different lines. Compare them.'], w: 'limit' },
-    { t: 'draw', m: 8, h: 'Scribble, then find something', s: [
-      'Scribble across a page for one minute with a loose hand, without lifting the pen.',
-      'Turn the page around until you can see a face, an animal or a place in it.',
-      'Outline what you see. Add only as much detail as you want.'], w: 'chance' },
-    { t: 'draw', m: 6, h: 'Thirty of the same shape', s: [
-      'Draw a small circle, square or triangle.',
-      'Draw the same shape twenty-nine more times, each small and quick.',
-      'Change one thing each time: size, angle, line weight, or what is inside it.'], w: 'explore' },
-    { t: 'draw', m: 8, h: 'Turn the page', s: [
-      'Draw anything for two minutes.',
-      'Turn the page a quarter turn and keep drawing from where it is now.',
-      'Turn it again after two more minutes. Do this three times in all.'], w: 'swap' },
-    { t: 'draw', m: 5, h: 'The three centimeter square', s: [
-      'Draw a square three centimeters wide.',
-      'Make a whole drawing inside it.',
-      'Make a second one inside a different small square, using the first as a starting point.'], w: 'small' },
-    { t: 'draw', m: 6, h: 'Ugly first, then one beautiful thing', s: [
-      'Draw an object as clumsily and unattractively as you can for three minutes.',
-      'Pick one small area.',
-      'Spend the last three minutes making that one area as lovely as you can.'], w: 'stakes' },
-    { t: 'draw', m: 7, h: 'Draw what you hear', s: [
-      'Close your eyes and listen to the room for one minute.',
-      'Pick one sound. Draw it with lines, shapes or marks, not pictures.',
-      'Repeat with two more sounds on the same page.'], w: 'listen' },
-    { t: 'draw', m: 8, h: 'Draw the stuck thing as a diagram', s: [
-      'Name what you are stuck on in a few words.',
-      'Draw it as boxes, arrows and labels. No pictures.',
-      'Circle the one box that surprises you most.'], w: 'swap' },
+  <title>Creative Block: Causes and How Limits Help | Jordan Elias</title>
+  <meta name="description" content="What research says about creative block, why limits like blackout poetry and blind contour drawing help, and a free pen-and-paper card deck to try.">
+  <meta name="author" content="Jordan Elias">
 
-    /* writing */
-    { t: 'write', m: 10, h: 'Free write, then choose words by chance', s: [
-      'Write without stopping for five minutes. If you get stuck, repeat the last word until something comes.',
-      'Read it through once. Without choosing, circle ten words: point at the page with your eyes closed, or use a die to pick lines.',
-      'Write each circled word at the end of its own new line, leaving space before it.',
-      'Fill in the beginning of each line so that it ends on its word. Read what you have.'], w: 'chance' },
-    { t: 'write', m: 10, h: 'Blackout poetry', s: [
-      'Take a printed page you can mark: a newspaper, a leaflet, a book page you do not need.',
-      'Read quickly and circle ten to fifteen words that catch you, moving forward down the page.',
-      'Black out everything else with a marker or pen.',
-      'Read your words in order. Add nothing and move nothing.'], w: 'chance' },
-    { t: 'write', m: 10, h: 'A poem of exactly twenty words', s: [
-      'Choose a subject you can see right now.',
-      'Write a poem of exactly twenty words. Count them.',
-      'If it ends up at twenty-two, take two out. Do not add.'], w: 'form' },
-    { t: 'write', m: 8, h: 'Without the letter e', s: [
-      'Choose a short thing to describe: your morning, a room, a person.',
-      'Write four sentences about it without using the letter e.',
-      'Cross out any word that slips through and replace it.'], w: 'limit' },
-    { t: 'write', m: 10, h: 'Fifty, twenty-five, ten', s: [
-      'Choose an object near you.',
-      'Write about it in exactly fifty words.',
-      'Rewrite it in twenty-five words, then in ten.'], w: 'form' },
-    { t: 'write', m: 7, h: 'Ten first lines', s: [
-      'Choose a subject: an object, a place, a person.',
-      'Write ten different opening lines for a piece about it.',
-      'Do not write any second lines. Underline the one you most want to read on from.'], w: 'explore' },
-    { t: 'write', m: 7, h: 'Write the worst version', s: [
-      'Take what you are working on, or a piece you wish you were working on.',
-      'Write the worst possible version of it. Aim for terrible.',
-      'Stop after six minutes. Circle one line that is somehow better than you meant.'], w: 'stakes' },
-    { t: 'write', m: 8, h: 'Cut-up', s: [
-      'Write eight short lines on anything.',
-      'Cut the page into strips, one line each.',
-      'Shuffle the strips and lay them out in the order they fall.',
-      'Rearrange only two strips. Read the result aloud.'], w: 'chance' },
-    { t: 'write', m: 8, h: 'Ten things it does not have to be', s: [
-      'Think of a piece you are working on or want to start.',
-      'List ten things it does not have to be: finished, original, good, long.',
-      'Pick one from the list and start the piece with it as your only rule.'], w: 'stakes' },
-    { t: 'write', m: 10, h: 'Write an instruction for someone else', s: [
-      'Write a one-sentence instruction for a piece of art or music that someone else could follow.',
-      'Make it specific enough that two people would produce different but recognizably related results.',
-      'Do not make the piece yourself. Do one more instruction.'], w: 'swap' }
-  ];
+  <!-- SEARCH & AI DISCOVERY -->
+  <meta name="robots" content="index, follow">
+  <meta name="googlebot" content="index, follow">
+  <meta name="bingbot" content="index, follow">
 
-  var els = {
-    deck: document.getElementById('cb-deck'),
-    type: document.getElementById('cb-type'),
-    draw: document.getElementById('cb-draw'),
-    card: document.getElementById('cb-card'),
-    kind: document.getElementById('cb-kind'),
-    text: document.getElementById('cb-text'),
-    steps: document.getElementById('cb-steps'),
-    why: document.getElementById('cb-why'),
-    timerBox: document.getElementById('cb-timer-box'),
-    timerBtn: document.getElementById('cb-timer-btn'),
-    timerOut: document.getElementById('cb-timer-out'),
-    clock: document.getElementById('cb-clock'),
-    status: document.getElementById('cb-status'),
-    count: document.getElementById('cb-count')
-  };
-  if (!els.deck || !els.draw) return;
+  <!-- CANONICAL -->
+  <link rel="canonical" href="https://jordanelias.de/blog/creative-block/">
 
-  var seen = {};        // indexes seen in the current pass, per filter
-  var current = null;
-  var tick = null;
+  <!-- FAVICON -->
+  <link rel="icon" type="image/png" sizes="64x64" href="/images/favicon.png">
 
-  function randInt(n) {
-    if (window.crypto && window.crypto.getRandomValues) {
-      var a = new Uint32Array(1);
-      var max = Math.floor(4294967296 / n) * n;
-      do { window.crypto.getRandomValues(a); } while (a[0] >= max);
-      return a[0] % n;
+  <!-- OPEN GRAPH -->
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Jordan Elias Music Therapy">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:url" content="https://jordanelias.de/blog/creative-block/">
+  <meta property="og:title" content="Creative Block: Causes and How Limits Help | Jordan Elias">
+  <meta property="og:description" content="What research says about creative block, why limits like blackout poetry and blind contour drawing help, and a free pen-and-paper card deck to try.">
+  <meta property="og:image" content="https://jordanelias.de/images/hero.jpg">
+  <meta property="og:image:alt" content="Jordan Elias, music therapist">
+  <meta property="article:published_time" content="2026-12-07">
+  <meta property="article:author" content="https://jordanelias.de/about/">
+  <meta property="article:section" content="Creativity">
+  <meta property="article:tag" content="Creative block">
+  <meta property="article:tag" content="Constraints">
+
+  <!-- TWITTER/X CARD -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Creative Block: Causes and How Limits Help | Jordan Elias">
+  <meta name="twitter:description" content="What research says about creative block, why limits like blackout poetry and blind contour drawing help, and a free pen-and-paper card deck to try.">
+  <meta name="twitter:image" content="https://jordanelias.de/images/hero.jpg">
+
+  <!-- SECURITY -->
+  <meta http-equiv="Content-Security-Policy"
+  content="
+    default-src 'self';
+    img-src 'self' data: https:;
+    style-src 'self' 'unsafe-inline' https://fonts.googleapis.com;
+    font-src 'self' https://fonts.gstatic.com;
+    script-src 'self' https://cloud.umami.is;
+    connect-src 'self' https://gateway.umami.is https://api-gateway.umami.dev;
+    object-src 'none';
+    base-uri 'self';
+    frame-ancestors 'none';
+  ">
+  <meta http-equiv="X-Content-Type-Options" content="nosniff">
+  <meta http-equiv="Referrer-Policy" content="strict-origin-when-cross-origin">
+  <meta http-equiv="Permissions-Policy" content="camera=(), microphone=(), geolocation=()">
+
+  <!-- FONTS -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Space+Grotesk:wght@500;600&display=swap" rel="stylesheet">
+  <!-- MAIN STYLESHEET -->
+  <link rel="stylesheet" href="/css/styles.css">
+
+  <style>
+    .cb-deck { border: 2px solid var(--text); padding: 1.25rem; margin: 1.5rem 0; }
+    .cb-controls { display: flex; flex-wrap: wrap; gap: 0.75rem; align-items: center; }
+    .cb-controls label { font-weight: 500; }
+    .cb-select, .cb-btn {
+      font: inherit; color: var(--text); background: transparent;
+      border: 2px solid var(--text); padding: 0.5rem 0.9rem; border-radius: 0; cursor: pointer;
     }
-    return Math.floor(Math.random() * n);
-  }
+    .cb-btn:hover, .cb-select:hover { background: var(--accent-hover); color: #fff; border-color: var(--accent-hover); }
+    .cb-btn:focus-visible, .cb-select:focus-visible, .cb-card h3:focus-visible { outline: 3px solid var(--text); outline-offset: 2px; }
+    .cb-btn-primary { background: var(--text); color: var(--bg); }
+    .cb-card { margin-top: 1.25rem; padding: 1.25rem; border: 2px solid var(--text); background: rgba(255,255,255,0.35); }
+    .cb-card h3 { margin-top: 0.25rem; }
+    .cb-kind { font-size: 0.85rem; letter-spacing: 0.06em; text-transform: uppercase; margin: 0; }
+    .cb-card ol { padding-left: 1.4rem; }
+    .cb-card li { margin-bottom: 0.5rem; }
+    .cb-why { font-size: 0.95rem; }
+    .cb-timer { display: flex; flex-wrap: wrap; gap: 0.75rem; align-items: center; margin-top: 1rem; }
+    .cb-clock { font-variant-numeric: tabular-nums; font-size: 1.4rem; min-width: 4ch; }
+    .cb-note { font-size: 0.95rem; margin-top: 1rem; }
+    .cb-count { font-size: 0.9rem; margin: 0.75rem 0 0; min-height: 1.2em; }
+    .sources li { margin-bottom: 0.5rem; }
+  </style>
 
-  function pool() {
-    var f = els.type.value;
-    var out = [];
-    for (var i = 0; i < CARDS.length; i++) {
-      if (f === 'any' || CARDS[i].t === f) out.push(i);
+  <!-- STRUCTURED DATA -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://jordanelias.de/#person",
+      "name": "Jordan Elias",
+      "honorificSuffix": "MT-BC",
+      "jobTitle": "Board-Certified Music Therapist",
+      "url": "https://jordanelias.de/"
+    },
+    {
+      "@type": "ProfessionalService",
+      "@id": "https://jordanelias.de/#service",
+      "name": "Jordan Elias Music Therapy",
+      "url": "https://jordanelias.de/",
+      "founder": { "@id": "https://jordanelias.de/#person" }
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "https://jordanelias.de/blog/creative-block/#post",
+      "headline": "Creative block: what's behind it and how limits can help",
+      "description": "What research says about creative block, why limits like blackout poetry and blind contour drawing help, and a free pen-and-paper card deck to try.",
+      "url": "https://jordanelias.de/blog/creative-block/",
+      "mainEntityOfPage": "https://jordanelias.de/blog/creative-block/",
+      "datePublished": "2026-12-07",
+      "dateModified": "2026-12-07",
+      "inLanguage": "en",
+      "image": "https://jordanelias.de/images/hero.jpg",
+      "author": { "@id": "https://jordanelias.de/#person" },
+      "publisher": { "@id": "https://jordanelias.de/#service" },
+      "isPartOf": { "@id": "https://jordanelias.de/blog/#blog" },
+      "keywords": "creative block, writer's block, constraints and creativity, blackout poetry, blind contour drawing, music therapy for creatives",
+      "about": [
+        { "@type": "Thing", "name": "Creative block" },
+        { "@type": "Thing", "name": "Creativity" },
+        { "@type": "Thing", "name": "Music therapy" }
+      ],
+      "hasPart": { "@id": "https://jordanelias.de/blog/creative-block/#cards" }
+    },
+    {
+      "@type": "WebApplication",
+      "@id": "https://jordanelias.de/blog/creative-block/#cards",
+      "name": "Creative block card deck",
+      "description": "A free random deck of pen-and-paper drawing and writing prompts, each with clear steps, based on using limits to get started. Runs in your browser; nothing is stored or sent.",
+      "url": "https://jordanelias.de/blog/creative-block/#cards",
+      "applicationCategory": "LifestyleApplication",
+      "operatingSystem": "Any (web browser)",
+      "isAccessibleForFree": true,
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EUR" },
+      "creator": { "@id": "https://jordanelias.de/#person" }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://jordanelias.de/blog/creative-block/#breadcrumb",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://jordanelias.de/" },
+        { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://jordanelias.de/blog/" },
+        { "@type": "ListItem", "position": 3, "name": "Creative block", "item": "https://jordanelias.de/blog/creative-block/" }
+      ]
     }
-    return out;
-  }
+  ]
+}
+</script>
 
-  function stopTimer() {
-    if (tick) { clearInterval(tick); tick = null; }
-    els.timerBtn.textContent = 'Start a timer';
-    els.timerBtn.setAttribute('aria-pressed', 'false');
-  }
+</head>
 
-  function fmt(s) {
-    var m = Math.floor(s / 60), r = s % 60;
-    return m + ':' + (r < 10 ? '0' : '') + r;
-  }
+<body>
 
-  function showCard(i) {
-    var c = CARDS[i];
-    current = i;
-    stopTimer();
-    els.kind.textContent = c.t === 'draw' ? 'Drawing' : 'Writing';
-    els.text.textContent = c.h;
-    els.steps.textContent = '';
-    for (var k = 0; k < c.s.length; k++) {
-      var li = document.createElement('li');
-      li.textContent = c.s[k];
-      els.steps.appendChild(li);
-    }
-    els.why.textContent = 'Why this might help. ' + WHY[c.w];
-    els.timerBox.hidden = false;
-    els.timerOut.textContent = 'Suggested time: about ' + c.m + ' minutes. The timer is optional.';
-    els.clock.textContent = '';
-    els.status.textContent = '';
-    els.card.hidden = false;
-    els.card.setAttribute('data-type', c.t);
-  }
+{% include header.html %}
 
-  function draw() {
-    var p = pool();
-    var key = els.type.value;
-    var s = seen[key] || (seen[key] = []);
-    var left = p.filter(function (i) { return s.indexOf(i) === -1; });
-    if (left.length === 0) { s.length = 0; left = p.slice(); }
-    if (left.length > 1 && current !== null) {
-      left = left.filter(function (i) { return i !== current; });
-    }
-    var pick = left[randInt(left.length)];
-    s.push(pick);
-    showCard(pick);
-    els.count.textContent = 'Cards left before the deck reshuffles: ' + (p.length - s.length);
-    els.text.focus({ preventScroll: false });
-  }
+<main>
 
-  function startTimer() {
-    if (current === null) return;
-    if (tick) { stopTimer(); els.clock.textContent = ''; return; }
-    var left = CARDS[current].m * 60;
-    els.timerBtn.textContent = 'Stop the timer';
-    els.timerBtn.setAttribute('aria-pressed', 'true');
-    els.status.textContent = '';
-    els.clock.textContent = fmt(left);
-    tick = setInterval(function () {
-      left -= 1;
-      if (left <= 0) {
-        stopTimer();
-        els.clock.textContent = '0:00';
-        els.status.textContent = 'Time is up. Stop where you are, or keep going if you like.';
-      } else {
-        els.clock.textContent = fmt(left);
-      }
-    }, 1000);
-  }
+  <article>
 
-  els.draw.addEventListener('click', draw);
-  els.timerBtn.addEventListener('click', startTimer);
-  els.type.addEventListener('change', function () {
-    current = null;
-    els.card.hidden = true;
-    stopTimer();
-    els.clock.textContent = '';
-    els.status.textContent = '';
-    els.count.textContent = '';
-  });
-})();
+    <section>
+      <h1>Creative block: what's behind it and how limits can help</h1>
+
+      <p class="post-meta">
+        <time datetime="2026-12-07">December 7, 2026</time>
+      </p>
+
+      <p>Written by Jordan Elias, MT-BC</p>
+
+      <p class="post-intro">
+        What the research says about getting stuck, why a good limit can get you moving again, and a deck of simple pen-and-paper tasks to try
+      </p>
+    </section>
+
+    <!-- CONTENT START -->
+
+    <section>
+      <h2>A blank page is not empty</h2>
+
+      <p>
+        A blank page, or a silent instrument, is full of options. Each one arrives with a judgment attached: <em>is this good enough, is this original, is this what I am supposed to be making?</em> Being stuck often feels like having nothing to say. More often it is having too many things to say and no way of choosing between them, or a very loud sense of what the result has to be.
+      </p>
+
+      <p>
+        This post looks at what research says about creative block, why constraints sometimes help, and a few techniques with clear instructions. At the end is a random deck of tasks you can try with a pen and paper. Near the end I also describe how I work with this in music therapy.
+      </p>
+    </section>
+
+    <section>
+      <h2>What creative block is, and what it isn't</h2>
+
+      <p>
+        Creative block is not a diagnosis. It is a name for a familiar experience: wanting to make something and not being able to start, or to continue. It can come from many places, and it is worth being honest about how little is firmly known. Research on blocks in writers is old and mostly qualitative. For visual artists and composers it is thinner still, and I found no rigorous study of composer's block specifically.
+      </p>
+
+      <p>What the literature does point to:</p>
+
+      <ul>
+        <li><strong>Rigid rules and inflexible plans.</strong> In a well-known 1980 paper, "Rigid Rules, Inflexible Plans, and the Stifling of Language," Mike Rose analyzed writer's block as a cognitive problem. Rules that serve a writer well in one situation, applied without flexibility, can stop work altogether.</li>
+        <li><strong>Perfectionism and procrastination.</strong> Robert Boice, who studied academic writers, linked blocks with both.</li>
+        <li><strong>The gap between who you are and who you want to be.</strong> In a 2018 study of 100 Italian musicians, professionals had a larger gap between how they saw themselves now and how they wanted to be, and higher anxiety before concerts. Among professionals, a bigger gap went with a less positive "musical self." The study is correlational, relies on self-report, and is about performance anxiety rather than block, but it points at identity as part of the picture.</li>
+      </ul>
+
+      <p>
+        A block can also be a sign of something else: burnout, low mood, grief, a hard stretch of life. A technique will not solve those, and they deserve their own care.
+      </p>
+    </section>
+
+    <section>
+      <h2>What the brain research does and doesn't say</h2>
+
+      <p>
+        Brain studies of creativity are suggestive but small and mostly correlational. Two things are worth knowing.
+      </p>
+
+      <p>
+        First, improvising is not the opposite of control. In a 2008 study, six professional jazz pianists were scanned while playing a memorized melody and while improvising over a fixed set of chord changes. During improvisation, regions on the sides of the prefrontal cortex that are linked to monitoring and self-evaluation became less active, and a region in the middle of the prefrontal cortex became more active. The authors read this as less self-monitoring and more self-generated expression (Limb and Braun). Note that the freedom happened inside a structure: the chord changes.
+      </p>
+
+      <p>
+        Second, creative thinking appears to involve the brain's spontaneous and controlling systems working together. A 2018 study of 163 people found that connectivity patterns across default, salience and executive networks predicted scores on a divergent-thinking task, though only modestly (Beaty and colleagues). You will also see claims that flow means the thinking part of the brain switches off. That is a hypothesis with contested evidence, not an established fact.
+      </p>
+
+      <p>
+        Nothing here tests whether any particular exercise cures a block. What it supports is a gentler idea: creative work seems to need both loose, spontaneous activity and some kind of frame.
+      </p>
+    </section>
+
+    <section>
+      <h2>Why limits help</h2>
+
+      <p>
+        In 1964, Jacob Getzels and Mihaly Csikszentmihalyi gave 31 art students an hour to draw a still life from 27 objects. About half chose a few objects quickly and refined one idea. The others explored, rearranged, and changed materials before settling. Critics rated the explorers' work as more original, and in a follow-up five years later the explorers were more likely to still be working as artists. It was a small study, and it was not about block. But it points to the idea that <em>finding the question</em> matters as much as answering it.
+      </p>
+
+      <p>
+        A limit does that finding for you. "Draw anything" becomes "draw this object in three lines." In two experiments with university students, people who wrote greeting-card rhymes that had to include a given word were rated more creative than people with no requirement, including when they chose the word themselves (Haught-Tromp). A review of 145 studies from management research found a similar shape across fields: moderate constraints tend to help, too few or too many tend to hurt, and constraints that feel like a challenge help more than constraints that feel like control (Acar, Tarakci and van Knippenberg). These are experiments on students and organizations, not on artists in a slump, so treat them as a pointer rather than proof.
+      </p>
+
+      <p>
+        Artists and composers have used limits deliberately for a long time, and they do not all mean the same thing by it:
+      </p>
+
+      <ul>
+        <li><strong>A prompt you decide with.</strong> Brian Eno and Peter Schmidt's Oblique Strategies, first published in 1975, are short cards that suggest a direction. You still choose what to do with it.</li>
+        <li><strong>A procedure that decides for you.</strong> John Cage used the I Ching to make choices in <em>Music of Changes</em> (1951).</li>
+        <li><strong>A process you set going and accept.</strong> Steve Reich's phasing pieces and the Oulipo writers' formal rules, such as Georges Perec's novel written without the letter e.</li>
+        <li><strong>A rule for playing together.</strong> Pauline Oliveros's <em>Sonic Meditations</em> are short text scores that set a process and leave the result open.</li>
+      </ul>
+
+      <p>
+        I wrote about Cage, Oliveros and Reich in <a href="/blog/indeterminacy-in-music-and-life/">Indeterminacy in music and life</a>, and you can try process music in the <a href="/blog/phase-machine/">Phase Machine</a>.
+      </p>
+
+      <p>
+        A small fact-check, because it comes up. "Art is born of constraint, lives by struggle, dies of freedom" is often credited to Stravinsky or Leonardo. Quote Investigator traces the three-part line to André Gide in 1904. Stravinsky's own version in <em>Poetics of Music</em> is about <em>force</em>, which he attributes to Leonardo.
+      </p>
+    </section>
+
+    <section>
+      <h2>Techniques to try</h2>
+
+      <p>
+        None of these is guaranteed, and if one feels worse, drop it. What they share is a specific task, a short time, and a result you do not have to keep.
+      </p>
+
+      <h3>Drawing with your other hand</h3>
+      <p>
+        In a 10-day study, right-handed participants traced shapes with their left hand for 20 minutes a day. Their drawings became smoother and their brain connectivity changed, as BrainFacts reports from the study by Philip and Frey. But nothing I found shows that this makes you more creative in general. My guess, and it is only a guess, is that it helps because it is hard to be precious about a drawing you expect to be rough. If you cannot use another hand, use any other way that gives you less control: a larger pen, a different grip, or someone else's hands following your directions.
+      </p>
+
+      <h3>Blind contour drawing</h3>
+      <p>
+        You draw an object without looking at the paper, following its edges with your eyes while the pen moves. It comes from the drawing teacher Kimon Nicolaïdes' <em>The Natural Way to Draw</em> (1941). The drawing will look odd. That is the point: attention goes to the object and away from the result.
+      </p>
+
+      <h3>Drawing with both hands at once</h3>
+      <p>
+        Hold a pen in each hand and draw mirror images at the same time. It is nearly impossible to be neat, and drawing becomes about movement. I know of no research on this one; I include it because it is specific, quick, and removes the chance of making something "good."
+      </p>
+
+      <h3>Blackout poetry</h3>
+      <p>
+        You take a printed page, circle words that catch you, and black out the rest. The words left behind are the poem. Austin Kleon's 2010 book <em>Newspaper Blackout</em> popularized the form, and he has said he began making them when he was blocked. The idea is older: the Poetry Foundation traces it through Tristan Tzara, Brion Gysin and William Burroughs, and Tom Phillips's <em>A Humument</em>, begun in 1966, paints over a Victorian novel. The limit is that you can only use what is already on the page.
+      </p>
+
+      <h3>Free write, then choose words by chance</h3>
+      <p>
+        Write without stopping for five minutes, pick ten words from it at random, and make each the last word of a new line. It combines two things that often help: no editing at the start, and chance deciding for you at the next step. It is related to the cut-up method of Gysin and Burroughs.
+      </p>
+    </section>
+
+    <section id="cards" aria-labelledby="cards-heading">
+      <h2 id="cards-heading">Try it: a pen-and-paper card deck</h2>
+
+      <p>
+        Draw a card and follow the steps. There are 22 cards, all for drawing or writing, and each has a specific task and a suggested time. You can swap a card at any point. There is no right way to do these, and nothing here is scored, saved or sent anywhere.
+      </p>
+
+      <div class="cb-deck" id="cb-deck">
+        <div class="cb-controls">
+          <label for="cb-type">Kind of card</label>
+          <select id="cb-type" class="cb-select">
+            <option value="any">Drawing or writing</option>
+            <option value="draw">Drawing only</option>
+            <option value="write">Writing only</option>
+          </select>
+          <button type="button" id="cb-draw" class="cb-btn cb-btn-primary">Draw a card</button>
+        </div>
+
+        <div class="cb-card" id="cb-card" hidden>
+          <p class="cb-kind" id="cb-kind"></p>
+          <h3 id="cb-text" tabindex="-1"></h3>
+          <ol id="cb-steps"></ol>
+          <p class="cb-why" id="cb-why"></p>
+          <div class="cb-timer" id="cb-timer-box" hidden>
+            <button type="button" id="cb-timer-btn" class="cb-btn" aria-pressed="false">Start a timer</button>
+            <span class="cb-clock" id="cb-clock" role="timer"></span>
+            <span id="cb-timer-out"></span>
+          </div>
+          <p class="cb-count" id="cb-status" role="status" aria-live="polite"></p>
+        </div>
+
+        <p class="cb-count" id="cb-count"></p>
+        <noscript><p>The card deck needs JavaScript. The techniques above are the same tasks in written form.</p></noscript>
+
+        <p class="cb-note">
+          Adapt any card to your body and your materials. Use a different hand, a larger pen, voice-to-text, or someone else's hands. The limit is what matters, not the method.
+        </p>
+      </div>
+    </section>
+
+    <section>
+      <h2>When a limit isn't enough</h2>
+
+      <p>
+        Sometimes a technique gets you started and that is all you need. Other times the block is about something a technique can't reach: the weight of what you think your work has to prove, a harsh internal critic, the feeling that you are not a "real" musician or artist, a relationship with your art that used to be play and has become pressure, or a gap between the work you make and the work you can imagine. The research above points in this direction too: rigid rules, perfectionism, and the distance between actual and ideal self.
+      </p>
+
+      <h2>Music therapy and creative coaching for creative block</h2>
+
+      <p>
+        I work with musicians, artists and writers a lot, and creative block is one of the things that brings people to my sessions. My approach is still taking shape, and I'll write more as it does. For now, here is how I start to put the research into practice, with one aim: creating conditions in which curiosity can come back.
+      </p>
+
+      <ul>
+        <li><strong>Making with someone who is listening and not grading.</strong> Much of the pressure in a block comes from evaluation, imagined or real. In sessions we make music, or draw or write, with me listening, offering feedback only as curiosity ("what did you notice?") and support, and leaving judgment out.</li>
+        <li><strong>Exploring before settling.</strong> Remember the art students who explored before they chose. We try several small starting points and follow whatever holds your attention, rather than forcing the "right" idea.</li>
+        <li><strong>Working with the rules you carry.</strong> If rigid rules are part of the block ("it has to be good the first time"), we find them, name them, and try playing with them loosened, in small experiments with immediate feedback.</li>
+        <li><strong>Choosing limits together.</strong> A limit you pick, and can drop, behaves differently from a limit imposed on you. We pick tasks that are specific, short and safe to fail at.</li>
+        <li><strong>Looking at your relationship with your art.</strong> What does making mean to you now? How has it changed? What does being a "real" musician or artist require, and who decided? These questions are easier to explore while you are making things than when you are only talking about them.</li>
+      </ul>
+
+      <p>
+        The sequence is flexible. For one person it is mostly about permission to play; for another it is about identity, perfectionism, or a creative life that has become tied to income and self-worth. The therapeutic relationship, with someone providing support and feedback, is what makes the rest possible.
+      </p>
+
+      <p>
+        Music therapy and creative coaching are not a substitute for medical or psychological care. If a block comes with low mood, anxiety, or difficulty in daily life, please also speak with a doctor or a licensed psychotherapist.
+      </p>
+
+      <p>
+        If this sounds useful, you can read more about <a href="/music-therapy/creative-professionals/">music therapy for musicians and creative professionals</a> or <a href="/contact/">book a free intro call</a> to talk about what you're working on.
+      </p>
+
+      <div class="cta-wrap">
+        <a href="/contact/" class="cta-btn">Book a free intro call</a>
+      </div>
+    </section>
+
+    <section class="sources">
+      <h2>Sources and further reading</h2>
+
+      <ul>
+        <li>Rose, M. (1980). Rigid Rules, Inflexible Plans, and the Stifling of Language: A Cognitivist Analysis of Writer's Block. <em>College Composition and Communication</em>. Also edited, <em>When a Writer Can't Write</em> (1984).</li>
+        <li>Boice, R. (1993). Writing Blocks and Tacit Knowledge. <em>Journal of Higher Education</em>.</li>
+        <li><a href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6266529/">Castiglione, Rampullo &amp; Cardullo (2018). Self-representations and music performance anxiety in professional and amateur musicians.</a></li>
+        <li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC2244806">Limb &amp; Braun (2008). Neural substrates of spontaneous musical performance: an fMRI study of jazz improvisation. <em>PLoS ONE</em>.</a></li>
+        <li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5798342">Beaty et al. (2018). Robust prediction of individual creative ability from brain functional connectivity. <em>PNAS</em>.</a></li>
+        <li><a href="https://thereader.mitpress.mit.edu/the-1960s-art-school-experiment-that-redefined-creativity/">The 1960s art school experiment that redefined creativity</a> (MIT Press Reader), on Getzels and Csikszentmihalyi.</li>
+        <li><a href="https://www.cct.umb.edu/630/files/HaughtTromp2017-GreenEggsandHam.pdf">Haught-Tromp (2017). The Green Eggs and Ham hypothesis: how constraints facilitate creativity.</a></li>
+        <li><a href="https://openaccess.city.ac.uk/id/eprint/20459/1/Acar,%20Tarakci%20and%20van%20Knippenberg%20%28in%20press%29_Creativity%20and%20Innovation%20under%20Constraints.pdf">Acar, Tarakci &amp; van Knippenberg. Creativity and Innovation under Constraints.</a></li>
+        <li><a href="https://brainfacts.org/Thinking-Sensing-and-Behaving/Thinking-and-Awareness/2019/Does-Using-Your-Non-Dominant-Hand-Make-You-Smarter-080919">Does using your non-dominant hand make you smarter?</a> (BrainFacts), on Philip &amp; Frey (2016).</li>
+        <li><a href="https://poetryfoundation.org/poetry-news/78038/-59a82b569440b">Poetry Foundation news piece on blackout poetry</a>; Kleon, A. (2010). <em>Newspaper Blackout</em>.</li>
+        <li><a href="https://quoteinvestigator.com/?p=454077">Quote Investigator on the "constraint and freedom" saying</a> (Gide, 1904; Stravinsky, <em>Poetics of Music</em>).</li>
+        <li><a href="https://hasegawa.research.mcgill.ca/pdf/Hasegawa-Creating_with_Constraints_2022.pdf">Hasegawa (2022). Creating with Constraints.</a></li>
+        <li>Nicolaïdes, K. (1941). <em>The Natural Way to Draw</em>.</li>
+      </ul>
+    </section>
+
+  </article>
+
+</main>
+
+{% include footer.html %}
+
+  <script src="/js/header.js"></script>
+  <script src="/js/creative-block-cards.js"></script>
+
+</body>
+</html>
