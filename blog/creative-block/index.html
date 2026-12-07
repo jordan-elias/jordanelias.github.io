@@ -1,4 +1,8 @@
 ---
+breadcrumbs:
+  - name: "Blog"
+    url: /blog/
+  - name: "Creative block"
 ---
 
 <!DOCTYPE html>
@@ -9,8 +13,8 @@
   <!-- Umami data analytics tag -->
   <script defer src="https://cloud.umami.is/script.js" data-website-id="b465c3e2-0fb1-4c36-b5db-6eaf0fe05cb7"></script>
 
-  <title>Creative Block: Causes and How Limits Help | Jordan Elias</title>
-  <meta name="description" content="What research says about creative block, why limits like blackout poetry and blind contour drawing help, and a free pen-and-paper card deck to try.">
+  <title>Creative Block: Causes and How to Get Unstuck | Jordan Elias</title>
+  <meta name="description" content="Why creative block happens, what research says about its causes, and evidence-based ways to get unstuck, plus a free pen-and-paper card deck to try.">
   <meta name="author" content="Jordan Elias">
 
   <!-- SEARCH & AI DISCOVERY -->
@@ -29,8 +33,8 @@
   <meta property="og:site_name" content="Jordan Elias Music Therapy">
   <meta property="og:locale" content="en_US">
   <meta property="og:url" content="https://jordanelias.de/blog/creative-block/">
-  <meta property="og:title" content="Creative Block: Causes and How Limits Help | Jordan Elias">
-  <meta property="og:description" content="What research says about creative block, why limits like blackout poetry and blind contour drawing help, and a free pen-and-paper card deck to try.">
+  <meta property="og:title" content="Creative Block: Causes and How to Get Unstuck | Jordan Elias">
+  <meta property="og:description" content="Why creative block happens, what research says about its causes, and evidence-based ways to get unstuck, plus a free pen-and-paper card deck to try.">
   <meta property="og:image" content="https://jordanelias.de/images/hero.jpg">
   <meta property="og:image:alt" content="Jordan Elias, music therapist">
   <meta property="article:published_time" content="2026-12-07">
@@ -41,8 +45,8 @@
 
   <!-- TWITTER/X CARD -->
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Creative Block: Causes and How Limits Help | Jordan Elias">
-  <meta name="twitter:description" content="What research says about creative block, why limits like blackout poetry and blind contour drawing help, and a free pen-and-paper card deck to try.">
+  <meta name="twitter:title" content="Creative Block: Causes and How to Get Unstuck | Jordan Elias">
+  <meta name="twitter:description" content="Why creative block happens, what research says about its causes, and evidence-based ways to get unstuck, plus a free pen-and-paper card deck to try.">
   <meta name="twitter:image" content="https://jordanelias.de/images/hero.jpg">
 
   <!-- SECURITY -->
@@ -75,15 +79,14 @@
       font: inherit; color: var(--text); background: transparent;
       border: 2px solid var(--text); padding: 0.5rem 0.9rem; border-radius: 0; cursor: pointer;
     }
-    .cb-btn:hover, .cb-select:hover { background: var(--accent-hover); color: #fff; border-color: var(--accent-hover); }
+    .cb-btn:hover, .cb-select:hover { background: var(--accent-hover); color: var(--bg); border-color: var(--accent-hover); }
     .cb-btn:focus-visible, .cb-select:focus-visible, .cb-card h3:focus-visible { outline: 3px solid var(--text); outline-offset: 2px; }
     .cb-btn-primary { background: var(--text); color: var(--bg); }
-    .cb-card { margin-top: 1.25rem; padding: 1.25rem; border: 2px solid var(--text); background: rgba(255,255,255,0.35); }
+    .cb-card { margin-top: 1.25rem; padding: 1.25rem; border: 2px solid var(--text); }
     .cb-card h3 { margin-top: 0.25rem; }
     .cb-kind { font-size: 0.85rem; letter-spacing: 0.06em; text-transform: uppercase; margin: 0; }
     .cb-card ol { padding-left: 1.4rem; }
     .cb-card li { margin-bottom: 0.5rem; }
-    .cb-why { font-size: 0.95rem; }
     .cb-timer { display: flex; flex-wrap: wrap; gap: 0.75rem; align-items: center; margin-top: 1rem; }
     .cb-clock { font-variant-numeric: tabular-nums; font-size: 1.4rem; min-width: 4ch; }
     .cb-note { font-size: 0.95rem; margin-top: 1rem; }
@@ -92,71 +95,66 @@
   </style>
 
   <!-- STRUCTURED DATA -->
-<script type="application/ld+json">
+  {% capture page_schema %}
 {
-  "@context": "https://schema.org",
-  "@graph": [
+  "@type": "BlogPosting",
+  "@id": "https://jordanelias.de/blog/creative-block/#post",
+  "headline": "Creative block: what causes it and how to get unstuck",
+  "description": "Why creative block happens, what research says about its causes, and evidence-based ways to get unstuck, plus a free pen-and-paper card deck to try.",
+  "url": "https://jordanelias.de/blog/creative-block/",
+  "mainEntityOfPage": "https://jordanelias.de/blog/creative-block/",
+  "datePublished": "2026-12-07",
+  "dateModified": "2026-12-07",
+  "inLanguage": "en",
+  "image": "https://jordanelias.de/images/hero.jpg",
+  "author": {
+    "@id": "https://jordanelias.de/#person"
+  },
+  "publisher": {
+    "@id": "https://jordanelias.de/#service"
+  },
+  "isPartOf": {
+    "@id": "https://jordanelias.de/blog/#blog"
+  },
+  "keywords": "creative block, what causes creative block, how to overcome creative block, writer's block, artist's block, constraints and creativity, music therapy for creatives",
+  "about": [
     {
-      "@type": "Person",
-      "@id": "https://jordanelias.de/#person",
-      "name": "Jordan Elias",
-      "honorificSuffix": "MT-BC",
-      "jobTitle": "Board-Certified Music Therapist",
-      "url": "https://jordanelias.de/"
+      "@type": "Thing",
+      "name": "Creative block"
     },
     {
-      "@type": "ProfessionalService",
-      "@id": "https://jordanelias.de/#service",
-      "name": "Jordan Elias Music Therapy",
-      "url": "https://jordanelias.de/",
-      "founder": { "@id": "https://jordanelias.de/#person" }
+      "@type": "Thing",
+      "name": "Creativity"
     },
     {
-      "@type": "BlogPosting",
-      "@id": "https://jordanelias.de/blog/creative-block/#post",
-      "headline": "Creative block: what's behind it and how limits can help",
-      "description": "What research says about creative block, why limits like blackout poetry and blind contour drawing help, and a free pen-and-paper card deck to try.",
-      "url": "https://jordanelias.de/blog/creative-block/",
-      "mainEntityOfPage": "https://jordanelias.de/blog/creative-block/",
-      "datePublished": "2026-12-07",
-      "dateModified": "2026-12-07",
-      "inLanguage": "en",
-      "image": "https://jordanelias.de/images/hero.jpg",
-      "author": { "@id": "https://jordanelias.de/#person" },
-      "publisher": { "@id": "https://jordanelias.de/#service" },
-      "isPartOf": { "@id": "https://jordanelias.de/blog/#blog" },
-      "keywords": "creative block, writer's block, constraints and creativity, blackout poetry, blind contour drawing, music therapy for creatives",
-      "about": [
-        { "@type": "Thing", "name": "Creative block" },
-        { "@type": "Thing", "name": "Creativity" },
-        { "@type": "Thing", "name": "Music therapy" }
-      ],
-      "hasPart": { "@id": "https://jordanelias.de/blog/creative-block/#cards" }
-    },
-    {
-      "@type": "WebApplication",
-      "@id": "https://jordanelias.de/blog/creative-block/#cards",
-      "name": "Creative block card deck",
-      "description": "A free random deck of pen-and-paper drawing and writing prompts, each with clear steps, based on using limits to get started. Runs in your browser; nothing is stored or sent.",
-      "url": "https://jordanelias.de/blog/creative-block/#cards",
-      "applicationCategory": "LifestyleApplication",
-      "operatingSystem": "Any (web browser)",
-      "isAccessibleForFree": true,
-      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EUR" },
-      "creator": { "@id": "https://jordanelias.de/#person" }
-    },
-    {
-      "@type": "BreadcrumbList",
-      "@id": "https://jordanelias.de/blog/creative-block/#breadcrumb",
-      "itemListElement": [
-        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://jordanelias.de/" },
-        { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://jordanelias.de/blog/" },
-        { "@type": "ListItem", "position": 3, "name": "Creative block", "item": "https://jordanelias.de/blog/creative-block/" }
-      ]
+      "@type": "Thing",
+      "name": "Music therapy"
     }
-  ]
+  ],
+  "hasPart": {
+    "@id": "https://jordanelias.de/blog/creative-block/#cards"
+  }
+},
+{
+  "@type": "WebApplication",
+  "@id": "https://jordanelias.de/blog/creative-block/#cards",
+  "name": "Creative block card deck",
+  "description": "A free random deck of pen-and-paper drawing and writing prompts, each with clear steps, built on using limits to get started. Runs in your browser; nothing is stored or sent.",
+  "url": "https://jordanelias.de/blog/creative-block/#cards",
+  "applicationCategory": "LifestyleApplication",
+  "operatingSystem": "Any (web browser)",
+  "isAccessibleForFree": true,
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "EUR"
+  },
+  "creator": {
+    "@id": "https://jordanelias.de/#person"
+  }
 }
-</script>
+  {% endcapture %}
+  {% include schema.html extra=page_schema %}
 
 </head>
 
@@ -169,7 +167,7 @@
   <article>
 
     <section>
-      <h1>Creative block: what's behind it and how limits can help</h1>
+      <h1>Creative block: what causes it and how to get unstuck</h1>
 
       <p class="post-meta">
         <time datetime="2026-12-07">December 7, 2026</time>
@@ -185,14 +183,14 @@
     <!-- CONTENT START -->
 
     <section>
-      <h2>A blank page is not empty</h2>
+      <h2>In short</h2>
 
       <p>
-        A blank page, or a silent instrument, is full of options. Each one arrives with a judgment attached: <em>is this good enough, is this original, is this what I am supposed to be making?</em> Being stuck often feels like having nothing to say. More often it is having too many things to say and no way of choosing between them, or a very loud sense of what the result has to be.
+        Creative block is a familiar experience, not a diagnosis, and research on it is thinner than you might expect. What the research does point to is a handful of recurring causes: fear of judgment, rigid rules and perfectionism, pressure from outside rewards, getting stuck on one approach, and a gap between who you are as an artist and who you think you should be. It also points to a handful of things that tend to help: lowering the stakes, adding a clear limit, working in short regular sessions, taking a real break, and moving your body.
       </p>
 
       <p>
-        This post looks at what research says about creative block, why constraints sometimes help, and a few techniques with clear instructions. At the end is a random deck of tasks you can try with a pen and paper. Near the end I also describe how I work with this in music therapy.
+        This post goes through each of these, says how strong the evidence is, and ends with a random deck of pen-and-paper tasks you can try. Near the end I describe how I work with creative block in music therapy.
       </p>
     </section>
 
@@ -200,24 +198,54 @@
       <h2>What creative block is, and what it isn't</h2>
 
       <p>
-        Creative block is not a diagnosis. It is a name for a familiar experience: wanting to make something and not being able to start, or to continue. It can come from many places, and it is worth being honest about how little is firmly known. Research on blocks in writers is old and mostly qualitative. For visual artists and composers it is thinner still, and I found no rigorous study of composer's block specifically.
+        Creative block is the experience of wanting to make something and not being able to start, or to continue. A blank page, or a silent instrument, is full of options, and each option arrives with a judgment attached: <em>is this good enough, is this original, is this what I am supposed to be making?</em> Being stuck often feels like having nothing to say. More often it is having too many things to say and no way of choosing between them, or a very loud sense of what the result has to be.
       </p>
 
-      <p>What the literature does point to:</p>
-
-      <ul>
-        <li><strong>Rigid rules and inflexible plans.</strong> In a well-known 1980 paper, "Rigid Rules, Inflexible Plans, and the Stifling of Language," Mike Rose analyzed writer's block as a cognitive problem. Rules that serve a writer well in one situation, applied without flexibility, can stop work altogether.</li>
-        <li><strong>Perfectionism and procrastination.</strong> Robert Boice, who studied academic writers, linked blocks with both.</li>
-        <li><strong>The gap between who you are and who you want to be.</strong> In a 2018 study of 100 Italian musicians, professionals had a larger gap between how they saw themselves now and how they wanted to be, and higher anxiety before concerts. Among professionals, a bigger gap went with a less positive "musical self." The study is correlational, relies on self-report, and is about performance anxiety rather than block, but it points at identity as part of the picture.</li>
-      </ul>
-
       <p>
-        A block can also be a sign of something else: burnout, low mood, grief, a hard stretch of life. A technique will not solve those, and they deserve their own care.
+        It is worth being honest about how little is firmly known. Research on writer's block is old and mostly qualitative. For visual artists and composers it is thinner still, and I found no rigorous study of composer's block specifically. Much of what follows comes from related research: studies of creativity, motivation, and problem solving, which point in a consistent direction without proving anything about any one person.
       </p>
     </section>
 
     <section>
-      <h2>What the brain research does and doesn't say</h2>
+      <h2>What causes creative block</h2>
+
+      <p>
+        There is no single cause. These are the explanations with the most support, roughly in the order I see them matter.
+      </p>
+
+      <h3>Fear of judgment</h3>
+      <p>
+        Psychologist James Kaufman, quoted by the American Psychological Association, calls the fear of criticism "creative mortification" and describes it as stifling self-doubt. This is the experience of the inner critic arriving before the first line does. If every mark on the page feels about to be graded, the safest move is to make no marks.
+      </p>
+
+      <h3>Rigid rules and perfectionism</h3>
+      <p>
+        In a well-known 1980 paper, "Rigid Rules, Inflexible Plans, and the Stifling of Language," Mike Rose analyzed writer's block as a cognitive problem. Rules that serve a writer well in one situation ("always plan the whole piece first," "never write a bad sentence") can stop work altogether when they are applied without flexibility. Robert Boice, who studied academic writers, linked blocks with perfectionism and procrastination. Psychologists quoted by the American Psychological Association describe the same cluster: unrealistic expectations, panic at a blank page, and convincing yourself that you are blocked, which makes the panic worse.
+      </p>
+
+      <h3>Pressure and outside rewards</h3>
+      <p>
+        In a 1985 study, Teresa Amabile asked 72 young adults who write creatively to write a short poem, then to rank reasons for writing, then to write a second poem. People who had just thought about outside reasons for writing (making money, impressing a teacher, public recognition) wrote a second poem that expert judges rated as significantly less creative. People who ranked reasons they cared about for themselves, or ranked nothing, did not decline. So the effect was a drop caused by outside pressure, not a boost from enjoying yourself. It was a small study with a short task, but it fits a common story in blocks: work that used to be play turns into something that has to prove itself.
+      </p>
+
+      <h3>Getting stuck on one approach</h3>
+      <p>
+        In 1993, Steven Smith, Thomas Ward and Jay Schumacher asked people to design imaginary toys and creatures. Those who first saw three example designs copied features the examples shared, even when told to avoid them, and the effect lasted after a delay of over 20 minutes. This is called fixation: what you have just seen or thought quietly narrows what you can think of next. For a stuck artist it can mean that last week's idea, a favorite reference, or someone else's finished work is shaping the options before you notice.
+      </p>
+
+      <h3>The gap between who you are and who you want to be</h3>
+      <p>
+        In a 2018 study of 100 Italian musicians, professionals had a larger gap between how they saw themselves now and how they wanted to be, and higher anxiety before concerts. Among professionals, a bigger gap went with a less positive "musical self." The study is correlational, relies on self-report, and is about performance anxiety rather than block, but it points at identity as part of the picture: if making something is also a test of whether you are a "real" musician or artist, every session carries a lot of weight.
+      </p>
+
+      <h3>Other things that look like block</h3>
+      <p>
+        A block can also be a sign of something else: burnout, exhaustion, low mood, grief, or a hard stretch of life. A technique will not solve those, and they deserve their own care.
+      </p>
+    </section>
+
+    <section>
+      <h2>What happens in the brain</h2>
 
       <p>
         Brain studies of creativity are suggestive but small and mostly correlational. Two things are worth knowing.
@@ -268,6 +296,44 @@
     </section>
 
     <section>
+      <h2>What research suggests for getting unstuck</h2>
+
+      <p>
+        None of these is a cure, and almost all of the studies were done with students or in labs rather than with artists in a long slump. Treat them as pointers. They follow from the causes above.
+      </p>
+
+      <h3>Separate making from judging</h3>
+      <p>
+        If fear of judgment is the problem, the most direct answer is to make something that does not count. Writing advice quoted by the APA says the same: get something down, even rough notes, and edit in a different session. Sharing drafts with someone supportive can also help, because the feedback you were dreading becomes something real you can survive.
+      </p>
+
+      <h3>Work in short, regular sessions</h3>
+      <p>
+        The APA piece reports Boice's 1990 work on regular versus spontaneous writing, and psychologist Paul Silvia's suggestion of a modest schedule, about four hours a week, treated like a class. The idea is that waiting for inspiration keeps the stakes high, while a small fixed slot lowers them.
+      </p>
+
+      <h3>Take a real break</h3>
+      <p>
+        A 2009 meta-analysis by Sio and Ormerod pooled studies of incubation, meaning time away from a problem. Overall, breaks helped. The effect was larger for divergent thinking, which is thinking of many possible ideas, than for single-answer puzzles. Longer preparation before the break helped more, and filling the break with a demanding task reduced the benefit. For one kind of problem, a low-demand activity did better than doing nothing. In practice: work on it hard first, then do something easy and different.
+      </p>
+
+      <h3>Walk</h3>
+      <p>
+        Marily Oppezzo and Daniel Schwartz tested 176 people, mostly college students, across four experiments. Walking, whether on a treadmill or outdoors, produced more creative answers than sitting on a task that asked for alternative uses for everyday objects. Walking indoors worked as well as walking outdoors, so it was the movement. It did not help on a task with a single correct answer, where walkers did slightly worse. The effect lingered a little after people sat down.
+      </p>
+
+      <h3>Make before you browse</h3>
+      <p>
+        Because recent examples can steer what you make, it can help to start a session before looking at references, other people's work, or your own earlier drafts. This is my application of the fixation research, not a tested technique.
+      </p>
+
+      <h3>Add a limit</h3>
+      <p>
+        A clear limit is the idea with the most direct research behind it. It is covered in <em>Why limits help</em> above, and the techniques and card deck below are built on it.
+      </p>
+    </section>
+
+    <section>
       <h2>Techniques to try</h2>
 
       <p>
@@ -304,7 +370,7 @@
       <h2 id="cards-heading">Try it: a pen-and-paper card deck</h2>
 
       <p>
-        Draw a card and follow the steps. There are 22 cards, all for drawing or writing, and each has a specific task and a suggested time. You can swap a card at any point. There is no right way to do these, and nothing here is scored, saved or sent anywhere.
+        Draw a card and follow the steps. There are 22 cards, all for drawing or writing, and each has a specific task and a suggested time. They put the research above into practice: low stakes, a clear limit, and a short time. You can swap a card at any point. There is no right way to do these, and nothing here is scored, saved or sent anywhere.
       </p>
 
       <div class="cb-deck" id="cb-deck">
@@ -322,7 +388,6 @@
           <p class="cb-kind" id="cb-kind"></p>
           <h3 id="cb-text" tabindex="-1"></h3>
           <ol id="cb-steps"></ol>
-          <p class="cb-why" id="cb-why"></p>
           <div class="cb-timer" id="cb-timer-box" hidden>
             <button type="button" id="cb-timer-btn" class="cb-btn" aria-pressed="false">Start a timer</button>
             <span class="cb-clock" id="cb-clock" role="timer"></span>
@@ -384,6 +449,11 @@
       <ul>
         <li>Rose, M. (1980). Rigid Rules, Inflexible Plans, and the Stifling of Language: A Cognitivist Analysis of Writer's Block. <em>College Composition and Communication</em>. Also edited, <em>When a Writer Can't Write</em> (1984).</li>
         <li>Boice, R. (1993). Writing Blocks and Tacit Knowledge. <em>Journal of Higher Education</em>.</li>
+        <li><a href="https://pages.pomona.edu/~ajr04747/fall2008/math58/papers/amabile_1985_psp-48-2-393.pdf">Amabile, T. (1985). Motivation and creativity: Effects of motivational orientation on creative writers. <em>Journal of Personality and Social Psychology</em>, 48(2).</a></li>
+        <li><a href="https://link.springer.com/content/pdf/10.3758/bf03202751.pdf">Smith, Ward &amp; Schumacher (1993). Constraining effects of examples in a creative generation task. <em>Memory &amp; Cognition</em>.</a></li>
+        <li><a href="https://pubmed.ncbi.nlm.nih.gov/19210055/">Sio &amp; Ormerod (2009). Does incubation enhance problem solving? A meta-analytic review. <em>Psychological Bulletin</em>.</a></li>
+        <li><a href="https://www.apa.org/news/press/releases/2014/04/creativity-walk">Oppezzo &amp; Schwartz (2014). Give your ideas some legs: the positive effect of walking on creative thinking</a> (APA summary).</li>
+        <li><a href="https://www.apa.org/gradpsych/2015/11/writers-block">American Psychological Association (2015). Writer's block</a>, <em>gradPSYCH</em>, quoting Kaufman, Silvia, Pritzker and others, and citing Boice (1990).</li>
         <li><a href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6266529/">Castiglione, Rampullo &amp; Cardullo (2018). Self-representations and music performance anxiety in professional and amateur musicians.</a></li>
         <li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC2244806">Limb &amp; Braun (2008). Neural substrates of spontaneous musical performance: an fMRI study of jazz improvisation. <em>PLoS ONE</em>.</a></li>
         <li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5798342">Beaty et al. (2018). Robust prediction of individual creative ability from brain functional connectivity. <em>PNAS</em>.</a></li>
