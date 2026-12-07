@@ -3,4 +3,4 @@ User-agent: *
 Disallow:
 
 # Link to your sitemap
-Sitemap: https://www.jordanelias.de/sitemap.xml
+Sitemap: https://jordanelias.de/sitemap.xml
