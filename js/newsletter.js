@@ -1,7 +1,7 @@
 (function () {
   // Replace SUPABASE_PROJECT_REF with your project reference
   // (Supabase dashboard > Project Settings > General).
-  var ENDPOINT = "https://fknccqedpavcsbppgidg.supabase.co/functions/v1/newsletter-signup";
+  var ENDPOINT = "https://newsletter.jordanphilipelias.workers.dev/subscribe";
 
   var form = document.getElementById("newsletter-form");
   if (!form) {
