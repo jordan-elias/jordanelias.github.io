@@ -92,6 +92,70 @@ breadcrumbs:
     .cb-note { font-size: 0.95rem; margin-top: 1rem; }
     .cb-count { font-size: 0.9rem; margin: 0.75rem 0 0; min-height: 1.2em; }
     .sources p { margin: 0 0 0.75rem; }
+
+    /* ── PAGE LAYOUT (same as other blog pages) ── */
+    body { padding-top: 64px; }
+
+    .page-wrap {
+      display: flex;
+      align-items: flex-start;
+      min-height: calc(100vh - 64px);
+    }
+
+    .vertical-title {
+      width: 64px;
+      flex-shrink: 0;
+      position: fixed;
+      top: 64px;
+      height: calc(100vh - 64px);
+      border-right: 1px solid var(--text);
+      display: flex;
+      align-items: flex-start;
+      justify-content: center;
+      padding-top: 2rem;
+      overflow: hidden;
+    }
+    .vertical-title span {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 1.1rem;
+      font-weight: 600;
+      letter-spacing: .22em;
+      text-transform: uppercase;
+      color: var(--text);
+      writing-mode: vertical-rl;
+      text-orientation: mixed;
+      transform: rotate(180deg);
+      white-space: nowrap;
+      user-select: none;
+    }
+
+    .page-content {
+      flex: 1;
+      min-width: 0;
+      padding: 1em 2em 5em;
+      max-width: 960px;
+      margin-left: 72px;
+      width: calc(100% - 72px);
+    }
+
+    @media (max-width: 600px) {
+      .vertical-title {
+        width: 36px;
+        top: 64px;
+        height: calc(100vh - 64px);
+        padding-top: 1rem;
+      }
+      .vertical-title span {
+        font-size: 0.8rem;
+        letter-spacing: 0.18em;
+      }
+      .page-content {
+        margin-left: 44px;
+        width: calc(100% - 44px);
+        padding: .5em 1em 4em;
+      }
+    }
+
     .pull { margin: 1.5rem 0; padding: 0 0 0 1rem; border-left: 3px solid var(--text); font-size: 1.1rem; }
     .pull p { margin: 0; }
     .pull cite { display: block; margin-top: 0.4rem; font-size: 0.9rem; font-style: normal; }
