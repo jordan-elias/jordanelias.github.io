@@ -103,7 +103,6 @@
 
   var els = {
     deck: document.getElementById('cb-deck'),
-    type: document.getElementById('cb-type'),
     draw: document.getElementById('cb-draw'),
     card: document.getElementById('cb-card'),
     kind: document.getElementById('cb-kind'),
@@ -118,7 +117,7 @@
   };
   if (!els.deck || !els.draw) return;
 
-  var seen = {};        // indexes seen in the current pass, per filter
+  var seen = {};        // indexes seen in the current pass, 
   var current = null;
   var tick = null;
 
@@ -133,11 +132,8 @@
   }
 
   function pool() {
-    var f = els.type.value;
     var out = [];
-    for (var i = 0; i < CARDS.length; i++) {
-      if (f === 'any' || CARDS[i].t === f) out.push(i);
-    }
+    for (var i = 0; i < CARDS.length; i++) out.push(i);
     return out;
   }
 
@@ -174,8 +170,7 @@
 
   function draw() {
     var p = pool();
-    var key = els.type.value;
-    var s = seen[key] || (seen[key] = []);
+    var s = seen.all || (seen.all = []);
     var left = p.filter(function (i) { return s.indexOf(i) === -1; });
     if (left.length === 0) { s.length = 0; left = p.slice(); }
     if (left.length > 1 && current !== null) {
@@ -210,12 +205,4 @@
 
   els.draw.addEventListener('click', draw);
   els.timerBtn.addEventListener('click', startTimer);
-  els.type.addEventListener('change', function () {
-    current = null;
-    els.card.hidden = true;
-    stopTimer();
-    els.clock.textContent = '';
-    els.status.textContent = '';
-    els.count.textContent = '';
-  });
 })();
