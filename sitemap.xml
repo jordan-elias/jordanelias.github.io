@@ -183,4 +183,10 @@
     <priority>0.4</priority>
   </url>
 
+  <url>
+    <loc>https://jordanelias.de/blog/creative-block/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.6</priority>
+  </url>
+
 </urlset>
