@@ -1,0 +1,180 @@
+{%- comment -%}
+  Shared structured data (JSON-LD) for every page. Put this in <head>.
+
+  Always included: Person, ProfessionalService, WebSite.
+  Included on /blog/ pages: Blog.
+  Included when the page's front matter has `breadcrumbs`: BreadcrumbList.
+    Front matter example (the last crumb is the current page and needs no url):
+      breadcrumbs:
+        - name: Blog
+          url: /blog/
+        - name: Creative block
+
+  Page-specific nodes (WebPage, BlogPosting, WebApplication, Service, FAQPage,
+  EventSeries and so on) are passed in as comma-separated JSON objects, without
+  outer brackets:
+      (open a capture tag named page_schema)
+      { "@type": "WebPage", "@id": "https://jordanelias.de/about/#webpage", ... },
+      { "@type": "FAQPage", ... }
+      (close the capture tag)
+      (then include schema.html with extra=page_schema)
+  See any page, for example /about/index.html, for the exact Liquid syntax.
+
+  Everything lives in one @graph so @id references always resolve. To change a
+  shared fact (postcode, credentials, services), edit it once here.
+{%- endcomment -%}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://jordanelias.de/#person",
+      "name": "Jordan Elias",
+      "honorificSuffix": "MT-BC",
+      "jobTitle": "Board-Certified Music Therapist",
+      "url": "https://jordanelias.de/",
+      "image": "https://jordanelias.de/images/headshot.jpg",
+      "email": "jordanelias@proton.me",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Okerstraße 38",
+        "postalCode": "12049",
+        "addressLocality": "Berlin",
+        "addressCountry": "DE"
+      },
+      "worksFor": { "@id": "https://jordanelias.de/#service" },
+      "alumniOf": [
+        { "@type": "EducationalOrganization", "name": "Freie Universität Berlin", "sameAs": "https://www.fu-berlin.de/" },
+        { "@type": "EducationalOrganization", "name": "Berklee College of Music", "sameAs": "https://www.berklee.edu/" }
+      ],
+      "hasCredential": {
+        "@type": "EducationalOccupationalCredential",
+        "name": "Board Certified Music Therapist (MT-BC)",
+        "credentialCategory": "Professional Certification",
+        "recognizedBy": { "@type": "Organization", "name": "Certification Board for Music Therapists", "url": "https://www.cbmt.org/" }
+      },
+      "knowsAbout": [
+        "Music Therapy",
+        "Neurodiversity",
+        "Autism",
+        "ADHD",
+        "Anxiety",
+        "Burnout",
+        "Emotional Regulation",
+        "Neuroscience of Music",
+        "Creative Therapy",
+        "Trauma-Informed Practice",
+        "Music and Neuroplasticity",
+        "Queer Affirming Therapy",
+        "Experimental Composition",
+        "Indeterminacy and Chance Operations",
+        "Electronic and Generative Music"
+      ],
+      "sameAs": ["https://www.instagram.com/music_therapy_berlin/"]
+    },
+    {
+      "@type": "ProfessionalService",
+      "@id": "https://jordanelias.de/#service",
+      "name": "Jordan Elias Music Therapy",
+      "url": "https://jordanelias.de/",
+      "logo": "https://jordanelias.de/images/favicon.png",
+      "image": "https://jordanelias.de/images/hero.jpg",
+      "description": "Music therapy and creative support in Berlin and online, integrating music, sound, conversation and creative exploration. No music experience needed.",
+      "priceRange": "€€",
+      "founder": { "@id": "https://jordanelias.de/#person" },
+      "areaServed": [
+        { "@type": "City", "name": "Berlin" },
+        { "@type": "Country", "name": "Germany" }
+      ],
+      "availableChannel": {
+        "@type": "ServiceChannel",
+        "name": "Online Sessions",
+        "availableLanguage": ["English"],
+        "serviceUrl": "https://jordanelias.de/online-sessions/"
+      },
+      "audience": {
+        "@type": "Audience",
+        "audienceType": "Musicians and creatives, neurodivergent adults, and people navigating stress, burnout, grief or life change"
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "Client inquiries",
+        "email": "jordanelias@proton.me",
+        "url": "https://jordanelias.de/contact/"
+      },
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Sessions and lessons",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Individual Music Therapy Sessions",
+              "description": "Individual and couples sessions combining music-making, conversation and creative projects, in Berlin and online.",
+              "url": "https://jordanelias.de/online-sessions/",
+              "provider": { "@id": "https://jordanelias.de/#person" }
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Guitar Lessons for Adults",
+              "description": "One-to-one guitar lessons for adults, including beginners, returning players and adapted lessons for injuries, disabilities and other individual needs.",
+              "url": "https://jordanelias.de/lessons/",
+              "provider": { "@id": "https://jordanelias.de/#person" }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://jordanelias.de/#website",
+      "url": "https://jordanelias.de/",
+      "name": "Jordan Elias Music Therapy",
+      "inLanguage": "en",
+      "publisher": { "@id": "https://jordanelias.de/#service" }
+    }
+    {%- if page.url contains '/blog/' -%},
+    {
+      "@type": "Blog",
+      "@id": "https://jordanelias.de/blog/#blog",
+      "name": "Jordan Elias Blog: Music, Neuroscience and Mental Health",
+      "description": "Essays and interactive tools on music therapy, neuroscience, neurodiversity and listening, by board-certified music therapist Jordan Elias.",
+      "url": "https://jordanelias.de/blog/",
+      "inLanguage": "en",
+      "author": { "@id": "https://jordanelias.de/#person" },
+      "publisher": { "@id": "https://jordanelias.de/#service" },
+      "isPartOf": { "@id": "https://jordanelias.de/#website" },
+      "audience": {
+        "@type": "Audience",
+        "audienceType": "Musicians, creatives and neurodivergent adults curious about music, listening and the mind"
+      },
+      "about": [
+        { "@type": "Thing", "name": "Music Therapy", "sameAs": "https://en.wikipedia.org/wiki/Music_therapy" },
+        { "@type": "Thing", "name": "Neurodiversity", "sameAs": "https://en.wikipedia.org/wiki/Neurodiversity" },
+        { "@type": "Thing", "name": "Mental Health", "sameAs": "https://en.wikipedia.org/wiki/Mental_health" }
+      ]
+    }
+    {%- endif -%}
+    {%- if page.breadcrumbs -%},
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://jordanelias.de{{ page.url }}#breadcrumb",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://jordanelias.de/" }
+        {%- for crumb in page.breadcrumbs -%},
+        { "@type": "ListItem", "position": {{ forloop.index | plus: 1 }}, "name": {{ crumb.name | jsonify }}, "item": "https://jordanelias.de{{ crumb.url | default: page.url }}" }
+        {%- endfor -%}
+      ]
+    }
+    {%- endif -%}
+    {%- if include.extra and include.extra != '' -%},
+    {{ include.extra }}
+    {%- endif %}
+  ]
+}
+</script>
