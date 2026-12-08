@@ -1,4 +1,6 @@
 ---
+breadcrumbs:
+  - name: "Music Therapy"
 ---
 
 <!DOCTYPE html>
@@ -10,7 +12,7 @@
   <script defer src="https://cloud.umami.is/script.js" data-website-id="b465c3e2-0fb1-4c36-b5db-6eaf0fe05cb7"></script>
 
   <title>What Is Music Therapy? How It Works | Jordan Elias</title>
-  <meta name="description" content="Learn what music therapy involves, how sessions work, and how music-making, listening and creative exploration can support emotional expression and self-understanding.">
+  <meta name="description" content="What music therapy is, how it developed, how sessions work, and how music-making and listening can support emotional expression and self-understanding.">
   <meta name="author" content="Jordan Elias">
 
   <!-- SEARCH & AI DISCOVERY -->
@@ -27,17 +29,17 @@
   <!-- OPEN GRAPH -->
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="Jordan Elias Music Therapy">
-  <meta property="og:locale" content="en_DE">
+  <meta property="og:locale" content="en_US">
   <meta property="og:url" content="https://jordanelias.de/music-therapy/">
-  <meta property="og:title" content="Neurodivergent-Affirming Music Therapy | Jordan Elias">
-  <meta property="og:description" content="Neurodivergent-affirming music therapy in Berlin and online. Evidence-informed, creative support with a board-certified music therapist specializing in burnout recovery and emotional wellbeing.">
+  <meta property="og:title" content="What Is Music Therapy? How It Works | Jordan Elias">
+  <meta property="og:description" content="What music therapy is, how it developed, how sessions work, and how music-making and listening can support emotional expression and self-understanding.">
   <meta property="og:image" content="https://jordanelias.de/images/hero.jpg">
-  <meta property="og:image:alt" content="Jordan Elias — Board-Certified Music Therapist in Berlin">
+  <meta property="og:image:alt" content="Jordan Elias, board-certified music therapist in Berlin">
 
   <!-- TWITTER/X CARD -->
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Neurodivergent-Affirming Music Therapy | Jordan Elias">
-  <meta name="twitter:description" content="Neurodivergent-affirming music therapy in Berlin and online. Evidence-informed, creative support with a board-certified music therapist specializing in burnout recovery and emotional wellbeing.">
+  <meta name="twitter:title" content="What Is Music Therapy? How It Works | Jordan Elias">
+  <meta name="twitter:description" content="What music therapy is, how it developed, how sessions work, and how music-making and listening can support emotional expression and self-understanding.">
   <meta name="twitter:image" content="https://jordanelias.de/images/hero.jpg">
 
 
@@ -56,8 +58,7 @@ content="
   style-src 'self' 'unsafe-inline' https://fonts.googleapis.com;
   font-src 'self' https://fonts.gstatic.com;
   script-src 'self' https://cloud.umami.is;
-  connect-src 'self' https://api-gateway.umami.dev;
-  frame-src https://complicated.life;
+  connect-src 'self' https://gateway.umami.is https://api-gateway.umami.dev;
   object-src 'none';
   base-uri 'self';
   frame-ancestors 'none';
@@ -68,97 +69,80 @@ content="
 
   
   <!-- Structured Data: Music Therapy Page -->
-<script type="application/ld+json">
+  {% capture page_schema %}
 {
-  "@context": "https://schema.org",
-  "@graph": [
+  "@type": "Article",
+  "@id": "https://jordanelias.de/music-therapy/#article",
+  "headline": "What Is Music Therapy? History, Practice, and Clinical Applications",
+  "description": "An overview of music therapy as a clinical practice — its history, evidence base, and how it supports emotional wellbeing, neurodivergent individuals, and anyone navigating complex life experiences.",
+  "url": "https://jordanelias.de/music-therapy/",
+  "datePublished": "2026-01-01",
+  "dateModified": "2026-01-01",
+  "author": {
+    "@id": "https://jordanelias.de/#person"
+  },
+  "publisher": {
+    "@id": "https://jordanelias.de/#service"
+  },
+  "image": "https://jordanelias.de/images/hero.jpg",
+  "inLanguage": "en",
+  "about": [
     {
-      "@type": "Person",
-      "@id": "https://jordanelias.de/#person",
-      "name": "Jordan Elias",
-      "honorificSuffix": "MT-BC",
-      "jobTitle": "Board-Certified Music Therapist",
-      "url": "https://jordanelias.de/",
-      "image": "https://jordanelias.de/images/headshot.jpg",
-      "email": "jordanelias@proton.me",
-      "address": { "@type": "PostalAddress", "addressLocality": "Berlin", "postalCode": "12047", "addressCountry": "DE" },
-      "worksFor": { "@id": "https://jordanelias.de/#service" },
-      "alumniOf": [
-        { "@type": "EducationalOrganization", "name": "Freie Universität Berlin", "sameAs": "https://www.fu-berlin.de/" },
-        { "@type": "EducationalOrganization", "name": "Berklee College of Music", "sameAs": "https://www.berklee.edu/" }
-      ],
-      "hasCredential": {
-        "@type": "EducationalOccupationalCredential",
-        "name": "Board Certified Music Therapist (MT-BC)",
-        "credentialCategory": "Professional Certification",
-        "recognizedBy": { "@type": "Organization", "name": "Certification Board for Music Therapists", "url": "https://www.cbmt.org/" }
-      },
-      "knowsAbout": ["Music Therapy","Neurodiversity","Autism","ADHD","Anxiety","Burnout","Emotional Regulation","Neuroscience of Music","Creative Therapy","Trauma-Informed Practice","Music and Neuroplasticity","Queer Affirming Therapy"],
-      "sameAs": ["https://www.instagram.com/music_therapy_berlin/"]
+      "@type": "Thing",
+      "name": "Music Therapy",
+      "sameAs": "https://en.wikipedia.org/wiki/Music_therapy"
     },
     {
-      "@type": "ProfessionalService",
-      "@id": "https://jordanelias.de/#service",
-      "name": "Jordan Elias Music Therapy",
-      "url": "https://jordanelias.de/",
-      "founder": { "@id": "https://jordanelias.de/#person" }
+      "@type": "Thing",
+      "name": "Neurologic Music Therapy",
+      "sameAs": "https://en.wikipedia.org/wiki/Neurologic_music_therapy"
+    }
+  ],
+  "mainEntityOfPage": {
+    "@id": "https://jordanelias.de/music-therapy/#webpage"
+  }
+},
+{
+  "@type": "WebPage",
+  "@id": "https://jordanelias.de/music-therapy/#webpage",
+  "url": "https://jordanelias.de/music-therapy/",
+  "name": "What Is Music Therapy? — Jordan Elias, Berlin",
+  "description": "Learn about music therapy as a clinical practice — its history, methods, and how it supports emotional wellbeing.",
+  "author": {
+    "@id": "https://jordanelias.de/#person"
+  },
+  "primaryImageOfPage": {
+    "@type": "ImageObject",
+    "url": "https://jordanelias.de/images/hero.jpg"
+  },
+  "isPartOf": {
+    "@id": "https://jordanelias.de/#website"
+  },
+  "mainEntity": {
+    "@id": "https://jordanelias.de/music-therapy/#article"
+  },
+  "hasPart": [
+    {
+      "@id": "https://jordanelias.de/music-therapy/adhd/#service-adhd"
     },
     {
-      "@type": "WebSite",
-      "@id": "https://jordanelias.de/#website",
-      "url": "https://jordanelias.de/",
-      "name": "Jordan Elias Music Therapy",
-      "publisher": { "@id": "https://jordanelias.de/#service" }
+      "@id": "https://jordanelias.de/music-therapy/anxiety/#service-anxiety"
     },
     {
-      "@type": "Article",
-      "@id": "https://jordanelias.de/music-therapy/#article",
-      "headline": "What Is Music Therapy? History, Practice, and Clinical Applications",
-      "description": "An overview of music therapy as a clinical practice — its history, evidence base, and how it supports emotional wellbeing, neurodivergent individuals, and anyone navigating complex life experiences.",
-      "url": "https://jordanelias.de/music-therapy/",
-      "datePublished": "2026-01-01",
-      "dateModified": "2026-01-01",
-      "author": { "@id": "https://jordanelias.de/#person" },
-      "publisher": { "@id": "https://jordanelias.de/#service" },
-      "image": "https://jordanelias.de/images/hero.jpg",
-      "inLanguage": "en",
-      "about": [
-        { "@type": "Thing", "name": "Music Therapy", "sameAs": "https://en.wikipedia.org/wiki/Music_therapy" },
-        { "@type": "Thing", "name": "Neurologic Music Therapy", "sameAs": "https://en.wikipedia.org/wiki/Neurologic_music_therapy" }
-      ],
-      "mainEntityOfPage": { "@id": "https://jordanelias.de/music-therapy/#webpage" }
+      "@id": "https://jordanelias.de/music-therapy/autism/#service-autism"
     },
     {
-      "@type": "WebPage",
-      "@id": "https://jordanelias.de/music-therapy/#webpage",
-      "url": "https://jordanelias.de/music-therapy/",
-      "name": "What Is Music Therapy? — Jordan Elias, Berlin",
-      "description": "Learn about music therapy as a clinical practice — its history, methods, and how it supports emotional wellbeing.",
-      "author": { "@id": "https://jordanelias.de/#person" },
-      "primaryImageOfPage": { "@type": "ImageObject", "url": "https://jordanelias.de/images/hero.jpg" },
-      "isPartOf": { "@id": "https://jordanelias.de/#website" },
-      "mainEntity": { "@id": "https://jordanelias.de/music-therapy/#article" },
-      "hasPart": [
-        { "@id": "https://jordanelias.de/music-therapy/adhd/#service-adhd" },
-        { "@id": "https://jordanelias.de/music-therapy/anxiety/#service-anxiety" },
-        { "@id": "https://jordanelias.de/music-therapy/autism/#service-autism" },
-        { "@id": "https://jordanelias.de/music-therapy/recovery/#service-recovery" },
-        { "@id": "https://jordanelias.de/music-therapy/grief/#service-grief" }
-      ]
+      "@id": "https://jordanelias.de/music-therapy/recovery/#service-recovery"
     },
     {
-      "@type": "BreadcrumbList",
-      "@id": "https://jordanelias.de/music-therapy/#breadcrumb",
-      "itemListElement": [
-        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://jordanelias.de/" },
-        { "@type": "ListItem", "position": 2, "name": "Music Therapy", "item": "https://jordanelias.de/music-therapy/" }
-      ]
+      "@id": "https://jordanelias.de/music-therapy/grief/#service-grief"
     }
   ]
 }
-</script>
+  {% endcapture %}
+  {% include schema.html extra=page_schema %}
 
-<link rel="preload" as="image" href="images/PANO_20200326_183449.vr.jpg">
+<link rel="preload" as="image" href="/images/PANO_20200326_183449.vr.jpg">
   
 </head>
 
@@ -174,11 +158,11 @@ content="
 <figure class="hero">
   
   <img
-    src="../images/PANO_20200326_183449.vr.jpg"
+    src="/images/PANO_20200326_183449.vr.jpg"
     alt="Jordan Elias facilitating a music therapy session"
     width="1200"
     height="420"
-    loading="lazy"
+    fetchpriority="high"
     decoding="async"
   >
 
@@ -205,10 +189,10 @@ content="
     <p>Today, music therapy reflects this layered history. It draws from early philosophical inquiry, wartime clinical observation, and contemporary neuroscience. In practice, these influences converge in sessions that prioritize responsiveness, creativity, and relational engagement. Music becomes a medium through which people explore emotion, rebuild skills, and reconnect with themselves and others, informed by evidence and guided by lived experience.</p>
    
     <p>
-    Explore more specific topics like <a href="/music-therapy/adhd/">adhd</a> and <a href="/music-therapy/autism/">autism</a>. Or learn more about how music therapy can support <a href="/music-therapy/recovery/">recovery</a> and the <a href="/music-therapy/grief/">grieving process</a>.
+    Explore more specific topics like <a href="/music-therapy/adhd/">ADHD</a>, <a href="/music-therapy/autism/">autism</a> and <a href="/music-therapy/anxiety/">anxiety</a>. Or learn more about how music therapy can support <a href="/music-therapy/recovery/">recovery</a> and the <a href="/music-therapy/grief/">grieving process</a>.
     </p>  
     
-    <p>References</p> 
+    <h2>References</h2>
       <ol> 
     <li id="ref1">Aristotle. Politics, Book VIII; Aristotle. Poetics.</li> 
     <li id="ref2">Horden, P. (Ed.). Music as Medicine: The History of Music Therapy since Antiquity. Ashgate, 2000.</li> 
@@ -218,11 +202,10 @@ content="
     <li id="ref6">Zatorre, R. J., Chen, J. L., & Penhune, V. B. (2007). When the brain plays music. Nature Reviews Neuroscience.</li> 
     <li id="ref7">Schlaug, G., Norton, A., Marchina, S., Zipse, L., & Wan, C. Y. (2009). From singing to speaking: Why melodic intonation therapy helps. Music Perception; Magee, W. L., et al. (2017). Music therapy for acquired brain injury. Cochrane Database of Systematic Reviews.</li> 
       </ol> 
-    </p> 
 </section> 
   
   <section class="content-block"> 
-    <h3>How music therapy works</h3> 
+    <h2>How music therapy works</h2> 
     <p>Music engages the brain in ways that facilitate emotional regulation, social connection, motor coordination, and cognitive engagement. In therapy, these processes are intentionally guided to:</p> 
     <ul> 
       <li>Reduce anxiety, depression, and stress</li> 
@@ -233,7 +216,7 @@ content="
     </ul> 
   
   </section> <section class="content-block"> 
-    <h3>My approach</h3> 
+    <h2>My approach</h2> 
     <p>Sessions are highly personalized, integrating conversation, music-making, songwriting, improvisation, and creative prompts. Examples include:</p> 
     <ul> 
       <li><strong>Life Review Playlists:</strong> Using music to reflect on meaningful experiences.</li> 
@@ -245,7 +228,7 @@ content="
     </ul> 
   
   </section> <section class="content-block"> 
-      <h3>Who can benefit?</h3> 
+      <h2>Who can benefit?</h2> 
     <ul> 
       <li>Individuals experiencing anxiety, depression, burnout, or trauma</li> 
       <li>Neurodivergent individuals, including ADHD and autism</li> 
@@ -258,7 +241,7 @@ content="
   
   </section>
 
-  <h2>Client Testimonials</h2>
+  <h2>Client testimonials</h2>
 
   <section class="testimonials">
     <blockquote>"I was looking for online therapists with experience in autism, and having recently picked up electronic music synthesis as self-soothing medium, this approach particularly resonates."</blockquote>
@@ -268,9 +251,7 @@ content="
 
 </main>
 
-<footer>
-  <p>© 2025-2026 Jordan Elias</p>
-</footer>
+{% include footer.html %}
 
   <script src="/js/header.js"></script>
 
