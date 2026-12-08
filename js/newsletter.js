@@ -73,7 +73,7 @@
         if (r.ok && r.data.status === "confirmation_sent") {
           form.reset();
           setStatus(
-            "Almost done! Check your inbox for a confirmation email. The link expires in 24 hours.",
+            "Almost done! Check your inbox for a confirmation email.",
             "ok"
           );
         } else if (r.ok && r.data.status === "already_subscribed") {
