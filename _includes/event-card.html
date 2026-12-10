@@ -2,6 +2,9 @@
   One event card, used by events/index.html (it passes one event as "event").
   Dated events are marked up with schema.org Event microdata so search engines and AI tools
   can read them. Events without a date are shown but not marked up (an Event needs a start date).
+  Optional "price" in events.yml: write free, or an amount in euros such as 15 or 12.50. When it is
+  there, an offer is added to the markup (metadata only, nothing changes on the page). When it is
+  missing, no offer is output, so nothing is claimed that is not known.
 {%- endcomment -%}
 {%- assign ev = include.event -%}
 {%- assign ev_has_dt = false -%}
@@ -11,6 +14,7 @@
 {%- assign ev_start = ev_times | first | strip -%}
 {%- assign ev_end = ev_times | last | strip -%}
 {%- assign ev_link = ev.link | strip -%}
+{%- assign ev_price = ev.price | default: "" | append: "" | strip | downcase -%}
 {%- assign ev_loc = ev.location | strip -%}
 {%- assign ev_loc_parts = ev_loc | split: " - " -%}
 {%- assign ev_venue = ev_loc_parts | first -%}
@@ -40,4 +44,10 @@
   <link itemprop="eventAttendanceMode" href="{% if ev_loc == 'Online' %}https://schema.org/OnlineEventAttendanceMode{% else %}https://schema.org/OfflineEventAttendanceMode{% endif %}">
   <link itemprop="image" href="https://jordanelias.de/images/hero.jpg">
   <span itemprop="organizer" itemscope itemtype="https://schema.org/Person" itemid="https://jordanelias.de/#person"><meta itemprop="name" content="Jordan Elias"><link itemprop="url" href="https://jordanelias.de/"></span>
+  {%- if ev.date %}
+  <span itemprop="performer" itemscope itemtype="https://schema.org/Person" itemid="https://jordanelias.de/#person"><meta itemprop="name" content="Jordan Elias"></span>
+  {%- if ev_price != "" %}
+  <span itemprop="offers" itemscope itemtype="https://schema.org/Offer"><meta itemprop="price" content="{% if ev_price == 'free' %}0{% else %}{{ ev_price | replace: ',', '.' }}{% endif %}"><meta itemprop="priceCurrency" content="EUR"><link itemprop="url" href="{% if ev_link != '' %}{{ ev_link }}{% else %}https://jordanelias.de/events/{% endif %}"><link itemprop="availability" href="https://schema.org/InStock"></span>
+  {%- endif %}
+  {%- endif %}
 </div>
