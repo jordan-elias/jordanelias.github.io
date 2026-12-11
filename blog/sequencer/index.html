@@ -1,4 +1,8 @@
 ---
+breadcrumbs:
+  - name: "Blog"
+    url: /blog/
+  - name: "Step sequencer"
 ---
 
 <!DOCTYPE html>
@@ -9,8 +13,8 @@
 
   <script defer src="https://cloud.umami.is/script.js" data-website-id="b465c3e2-0fb1-4c36-b5db-6eaf0fe05cb7"></script>
 
-  <title>Step Sequencer: build rhythms and melodies — Jordan Elias</title>
-  <meta name="description" content="An interactive 16-step drum and melody sequencer. Build rhythms, program melodic patterns across four voices, chain loops into arrangements, and export to WAV.">
+  <title>Online Step Sequencer: Beats and Melodies | Jordan Elias</title>
+  <meta name="description" content="Free online step sequencer: 16 steps, drums and melody tracks, loop chaining and WAV export. Made by a music therapist in Berlin.">
   <meta name="author" content="Jordan Elias">
 
   <meta name="robots" content="index, follow">
@@ -20,16 +24,17 @@
   <link rel="canonical" href="https://jordanelias.de/blog/sequencer/">
   <link rel="icon" type="image/png" sizes="64x64" href="/images/favicon.png">
 
-  <meta property="og:title" content="Step Sequencer: build rhythms and melodies — Jordan Elias">
-  <meta property="og:description" content="An interactive 16-step drum and melody sequencer. Build rhythms, program melodic patterns, chain loops, and export to WAV.">
+  <meta property="og:title" content="Online Step Sequencer: Beats and Melodies | Jordan Elias">
+  <meta property="og:description" content="Free online step sequencer: 16 steps, drums and melody tracks, loop chaining and WAV export. Made by a music therapist in Berlin.">
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="Jordan Elias Music Therapy">
-  <meta property="og:locale" content="en_DE">
+  <meta property="og:locale" content="en_US">
   <meta property="og:url" content="https://jordanelias.de/blog/sequencer/">
   <meta property="og:image" content="https://jordanelias.de/images/hero.jpg">
-  <meta property="og:image:alt" content="Jordan Elias — Board-Certified Music Therapist in Berlin">
+  <meta property="og:image:alt" content="Jordan Elias, board-certified music therapist in Berlin">
   <meta property="article:author" content="Jordan Elias">
   <meta property="article:published_time" content="2026-07-01">
+  <meta property="article:modified_time" content="2026-12-11">
   <meta property="article:section" content="Interactive Tools">
   <meta property="article:tag" content="music therapy">
   <meta property="article:tag" content="sequencer">
@@ -37,108 +42,56 @@
   <meta property="article:tag" content="composition">
 
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Step Sequencer: build rhythms and melodies — Jordan Elias">
-  <meta name="twitter:description" content="An interactive 16-step drum and melody sequencer. Build rhythms, program melodic patterns, chain loops, and export to WAV.">
+  <meta name="twitter:title" content="Online Step Sequencer: Beats and Melodies | Jordan Elias">
+  <meta name="twitter:description" content="Free online step sequencer: 16 steps, drums and melody tracks, loop chaining and WAV export. Made by a music therapist in Berlin.">
   <meta name="twitter:image" content="https://jordanelias.de/images/hero.jpg">
 
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Space+Grotesk:wght@500;600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/css/styles.css">
 
-  <!-- CSP: unsafe-inline needed for inline <script> block and LD+JSON -->
+  <!-- CSP: 'unsafe-inline' scripts are needed for the sequencer's inline <script> block -->
   <meta http-equiv="Content-Security-Policy"
-  content="default-src 'self'; img-src 'self' data: https:; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; script-src 'self' 'unsafe-inline' https://cloud.umami.is; connect-src 'self' https://api-gateway.umami.dev; object-src 'none'; base-uri 'self';">
-  <meta http-equiv="X-Content-Type-Options" content="nosniff">
+  content="default-src 'self'; img-src 'self' data: https:; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; script-src 'self' 'unsafe-inline' https://cloud.umami.is; connect-src 'self' https://gateway.umami.is https://api-gateway.umami.dev https://newsletter.jordanphilipelias.workers.dev; object-src 'none'; base-uri 'self';">
   <meta http-equiv="Referrer-Policy" content="strict-origin-when-cross-origin">
-  <meta http-equiv="Permissions-Policy" content="camera=(), microphone=(), geolocation=()">
 
- <script type="application/ld+json">
+  <!-- Structured data: shared graph (Person, service, website, blog, breadcrumbs) plus this page's article and app -->
+  {% capture page_schema %}
 {
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "Person",
-      "@id": "https://jordanelias.de/#person",
-      "name": "Jordan Elias",
-      "honorificSuffix": "MT-BC",
-      "jobTitle": "Board-Certified Music Therapist",
-      "url": "https://jordanelias.de/",
-      "image": "https://jordanelias.de/images/hero.jpg",
-      "email": "jordanelias@proton.me",
-      "address": { "@type": "PostalAddress", "addressLocality": "Berlin", "postalCode": "12047", "addressCountry": "DE" },
-      "worksFor": { "@id": "https://jordanelias.de/#service" },
-      "alumniOf": [
-        { "@type": "EducationalOrganization", "name": "Freie Universität Berlin", "sameAs": "https://www.fu-berlin.de/" },
-        { "@type": "EducationalOrganization", "name": "Berklee College of Music", "sameAs": "https://www.berklee.edu/" }
-      ],
-      "hasCredential": {
-        "@type": "EducationalOccupationalCredential",
-        "name": "Board Certified Music Therapist (MT-BC)",
-        "credentialCategory": "Professional Certification",
-        "recognizedBy": { "@type": "Organization", "name": "Certification Board for Music Therapists", "url": "https://www.cbmt.org/" }
-      },
-      "knowsAbout": ["Music Therapy","Neurodiversity","Autism","ADHD","Anxiety","Burnout","Emotional Regulation","Neuroscience of Music","Creative Therapy","Trauma-Informed Practice","Music and Neuroplasticity","Queer Affirming Therapy"],
-      "sameAs": ["https://www.instagram.com/music_therapy_berlin/"]
-    },
-    {
-      "@type": "ProfessionalService",
-      "@id": "https://jordanelias.de/#service",
-      "name": "Jordan Elias Music Therapy",
-      "url": "https://jordanelias.de/",
-      "founder": { "@id": "https://jordanelias.de/#person" }
-    },
-    {
-      "@type": "Blog",
-      "@id": "https://jordanelias.de/blog/#blog",
-      "name": "Jordan Elias Music Therapy Blog",
-      "url": "https://jordanelias.de/blog/",
-      "publisher": { "@id": "https://jordanelias.de/#service" },
-      "inLanguage": "en"
-    },
-    {
-      "@type": "BlogPosting",
-      "@id": "https://jordanelias.de/blog/sequencer/#article",
-      "headline": "Step Sequencer: build rhythms and melodies",
-      "description": "An interactive 16-step drum and melody sequencer.",
-      "url": "https://jordanelias.de/blog/sequencer/",
-      "mainEntityOfPage": "https://jordanelias.de/blog/sequencer/",
-      "image": "https://jordanelias.de/images/blog/sequencer-cover.jpg",
-      "datePublished": "2026-07-01",
-      "dateModified": "2026-07-01",
-      "author": { "@id": "https://jordanelias.de/#person" },
-      "publisher": { "@id": "https://jordanelias.de/#service" },
-      "inLanguage": "en",
-      "isPartOf": { "@id": "https://jordanelias.de/blog/#blog" },
-      "keywords": "music sequencer, rhythm, melody, interactive music tool, music therapy",
-      "mentions": { "@id": "https://jordanelias.de/blog/sequencer/#app" },
-      "about": [
-        { "@type": "Thing", "name": "Music Sequencer", "sameAs": "https://en.wikipedia.org/wiki/Music_sequencer" },
-        { "@type": "Thing", "name": "Rhythm", "sameAs": "https://en.wikipedia.org/wiki/Rhythm" },
-        { "@type": "Thing", "name": "Music Therapy", "sameAs": "https://en.wikipedia.org/wiki/Music_therapy" }
-      ]
-    },
-    {
-      "@type": "WebApplication",
-      "@id": "https://jordanelias.de/blog/sequencer/#app",
-      "name": "Step Sequencer",
-      "url": "https://jordanelias.de/blog/sequencer/",
-      "applicationCategory": "MusicApplication",
-      "operatingSystem": "Any (Web Browser)",
-      "isAccessibleForFree": true,
-      "description": "An interactive 16-step drum and melody sequencer for building rhythms and melodies in the browser.",
-      "creator": { "@id": "https://jordanelias.de/#person" }
-    },
-    {
-      "@type": "BreadcrumbList",
-      "@id": "https://jordanelias.de/blog/sequencer/#breadcrumb",
-      "itemListElement": [
-        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://jordanelias.de/" },
-        { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://jordanelias.de/blog/" },
-        { "@type": "ListItem", "position": 3, "name": "Sequencer", "item": "https://jordanelias.de/blog/sequencer/" }
-      ]
-    }
+  "@type": "BlogPosting",
+  "@id": "https://jordanelias.de/blog/sequencer/#article",
+  "headline": "Online Step Sequencer: Beats and Melodies",
+  "description": "A free online 16-step drum and melody sequencer with loop chaining and WAV export, made by a music therapist.",
+  "url": "https://jordanelias.de/blog/sequencer/",
+  "mainEntityOfPage": "https://jordanelias.de/blog/sequencer/",
+  "image": "https://jordanelias.de/images/hero.jpg",
+  "datePublished": "2026-07-01",
+  "dateModified": "2026-12-11",
+  "author": { "@id": "https://jordanelias.de/#person" },
+  "publisher": { "@id": "https://jordanelias.de/#service" },
+  "inLanguage": "en",
+  "isPartOf": { "@id": "https://jordanelias.de/blog/#blog" },
+  "keywords": "online step sequencer, step sequencer, 16 step sequencer, drum machine, rhythm, melody, music therapy",
+  "mentions": { "@id": "https://jordanelias.de/blog/sequencer/#app" },
+  "about": [
+    { "@type": "Thing", "name": "Music Sequencer", "sameAs": "https://en.wikipedia.org/wiki/Music_sequencer" },
+    { "@type": "Thing", "name": "Rhythm", "sameAs": "https://en.wikipedia.org/wiki/Rhythm" }
   ]
+},
+{
+  "@type": "WebApplication",
+  "@id": "https://jordanelias.de/blog/sequencer/#app",
+  "name": "Online Step Sequencer",
+  "url": "https://jordanelias.de/blog/sequencer/",
+  "applicationCategory": "MusicApplication",
+  "operatingSystem": "Any (web browser)",
+  "isAccessibleForFree": true,
+  "description": "A free online 16-step drum and melody sequencer for building rhythms and melodies in the browser, with four loop slots, chaining and WAV export.",
+  "creator": { "@id": "https://jordanelias.de/#person" }
 }
-</script>
+  {% endcapture %}
+  {% include schema.html extra=page_schema %}
 
   <style>
     /* ── PAGE LAYOUT
@@ -772,7 +725,13 @@
 
     
 
-    <p>A 16-step drum and melody sequencer. Select a track on the left, tap squares to toggle steps on or off, then press play. Each loop slot stores a different pattern — chain them to build a full arrangement. If you're on mobile and don't hear anything, try turning off silent mode.</p>
+    <p>A free online step sequencer for building drum and melody patterns in your browser. Select a track on the left, tap squares to toggle steps on or off, then press play. Each loop slot stores a different pattern, and you can chain them into a full arrangement. If you're on mobile and don't hear anything, try turning off silent mode.</p>
+
+    <p class="made-by">Made by <a href="/about/">Jordan Elias</a>, a board-certified <a href="/music-therapy/">music therapist</a> in Berlin.</p>
+
+    <h2>What is a step sequencer?</h2>
+    <p>A step sequencer is a grid that divides time into equal steps. Each square is one step, and you switch it on to play a sound at that moment. Because you place sounds on a grid, you can build a rhythm without reading notation or playing an instrument. The idea comes from hardware drum machines and synthesisers. The Roland TR-808, released in 1980, made the row of 16 step buttons a standard sight in electronic music, and it is still how most beat-making software works.</p>
+    <p>This one has eight tracks: four for drums and four for melodies, in a key and scale you choose. Sixteen steps make one bar of 4/4, which is why you often hear "16 step sequencer" as the default grid.</p>
 
 
     <h2>How to use the sequencer</h2>
@@ -792,6 +751,14 @@
     <h2>Loop slots and chaining</h2>
     <p>The sequencer has four loop slots, each storing a completely independent set of patterns across all eight tracks. The copy button duplicates the current loop to the next slot. The chain section lets you combine loops into an arrangement — choose a loop and a repeat count, then add it to the chain. Export WAV renders the result as a stereo audio file.</p>
 
+    <h2>Patterns to try</h2>
+    <p>Steps are numbered 1 to 16 from left to right. Try these on the kick track, then add a snare and hi-hat.</p>
+    <ul>
+      <li><strong>Four on the floor:</strong> kick on steps 1, 5, 9 and 13, with hi-hats on steps 3, 7, 11 and 15 for the off-beat pulse of house and techno.</li>
+      <li><strong>Tresillo (3+3+2):</strong> kick on steps 1, 7 and 13. This long-short rhythm is at the heart of much Latin, funk and hip-hop.</li>
+      <li><strong>Son clave (3-2):</strong> steps 1, 4, 7, 11 and 13. Put it on the snare or a lead track and build everything else around it.</li>
+    </ul>
+
    <h2>Go deeper</h2>
     <p>Explore more tools for sound, perception, and experimental music like <a href="/blog/timbre-lab/">timbre lab</a>, <a href="/blog/binaural-beats-generator/">binaural beats generator</a>, <a href="/blog/generative-music/">generative systems</a>, and the <a href="/blog/indeterminacy-in-music-and-life/">indeterminacy post</a> exploring the role of uncertainty in our lives.</p>
 
@@ -801,14 +768,110 @@
         <a href="/contact/" class="cta-btn">Book an intro call</a>
       </div>
 
+
+    <section id="newsletter" class="newsletter" aria-labelledby="newsletter-title">
+      <h2 id="newsletter-title">Get new tools by email</h2>
+      <p>Join the newsletter to get updates about new online tools and resources. I also occasionally send articles and events in Berlin. Unsubscribe anytime.</p>
+
+      <form id="newsletter-form" class="newsletter__form" method="post" novalidate>
+        <label for="newsletter-email" class="newsletter__sr">Email address</label>
+        <input id="newsletter-email" name="email" type="email" inputmode="email" autocomplete="email" placeholder="you@example.com" maxlength="254" required />
+
+        <!-- Honeypot: hidden from real visitors, bots tend to fill it in. -->
+        <div class="newsletter__hp" aria-hidden="true">
+          <label>Website <input type="text" name="website" tabindex="-1" autocomplete="off" /></label>
+        </div>
+
+        <label class="newsletter__consent">
+          <input id="newsletter-consent" name="consent" type="checkbox" required />
+          <span>
+            I agree to receive occasional email updates from Jordan Elias and understand
+            I can unsubscribe at any time.
+          </span>
+        </label>
+
+        <button id="newsletter-submit" class="cta-btn" type="submit">Subscribe</button>
+        <p id="newsletter-status" class="newsletter__status" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+
+    <style>
+
+  /* Keeps the heading visible below the fixed 64px header when linking to #newsletter */
+  .newsletter { scroll-margin-top: 88px; }
+  /* Uses the site's own variables (--bg, --text, --accent-hover) from your stylesheet. */
+  .newsletter__form { display: grid; gap: 1rem; max-width: 32rem; }
+
+  /* Email field: page background, text-coloured border, square corners */
+  .newsletter__form input[type="email"] {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 0.6em 0.8em;
+    font-family: 'Inter', sans-serif;
+    font-size: 1rem;
+    color: var(--text);
+    background-color: var(--bg);
+    border: 2px solid var(--text);
+    border-radius: 0;
+    -webkit-appearance: none;
+    appearance: none;
+  }
+  .newsletter__form input[type="email"]::placeholder { color: var(--text); opacity: 0.6; }
+  .newsletter__form input[type="email"]:-webkit-autofill {
+    -webkit-box-shadow: 0 0 0 1000px var(--bg) inset;
+    -webkit-text-fill-color: var(--text);
+    caret-color: var(--text);
+  }
+
+  /* Checkbox: square, page background, text-coloured border and check mark */
+  .newsletter__consent { display: flex; gap: 0.7rem; align-items: flex-start; cursor: pointer; }
+  .newsletter__consent input[type="checkbox"] {
+    -webkit-appearance: none;
+    appearance: none;
+    flex-shrink: 0;
+    display: grid;
+    place-content: center;
+    width: 1.35rem;
+    height: 1.35rem;
+    margin: 0.2rem 0 0;
+    background-color: var(--bg);
+    border: 2px solid var(--text);
+    border-radius: 0;
+    cursor: pointer;
+  }
+  .newsletter__consent input[type="checkbox"]::after {
+    content: "";
+    width: 0.7rem;
+    height: 0.7rem;
+    background-color: var(--text);
+    clip-path: polygon(14% 44%, 0 65%, 50% 100%, 100% 16%, 80% 0%, 43% 62%);
+    transform: scale(0);
+  }
+  .newsletter__consent input[type="checkbox"]:checked::after { transform: scale(1); }
+
+  .newsletter__form input:focus-visible { outline: 2px solid var(--accent-hover); outline-offset: 2px; }
+
+  /* Button: styled by the site's .cta-btn class, so only layout and disabled state here */
+  .newsletter__form button { justify-self: start; }
+  .newsletter__form button:disabled { opacity: 0.6; cursor: progress; }
+
+  /* Status text: same colour as the rest of the text */
+  .newsletter__status { min-height: 1.6em; margin: 0; color: var(--text); }
+
+  .newsletter__hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+  .newsletter__sr {
+    position: absolute; width: 1px; height: 1px; overflow: hidden;
+    clip: rect(0 0 0 0); white-space: nowrap;
+  }
+</style>
+
   </div><!-- /page-content -->
 </div><!-- /page-wrap -->
 
-<footer>
-  <p>© 2025–2026 Jordan Elias</p>
-</footer>
+{% include footer.html %}
 
 <script src="/js/header.js"></script>
+<script src="/js/newsletter.js" defer></script>
 
 <script>
 (function () {
