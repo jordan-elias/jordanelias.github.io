@@ -1,4 +1,8 @@
 ---
+breadcrumbs:
+  - name: "Music Therapy"
+    url: /music-therapy/
+  - name: "ADHD"
 ---
 
 <!DOCTYPE html>
@@ -11,7 +15,7 @@
   <script defer src="https://cloud.umami.is/script.js" data-website-id="b465c3e2-0fb1-4c36-b5db-6eaf0fe05cb7"></script>
 
   <title>Music Therapy for Adults with ADHD | Jordan Elias</title>
-  <meta name="description" content="Neurodiversity-affirming music therapy for adults and young people with ADHD in Berlin and online. Explore self-expression, identity and emotional wellbeing.">
+  <meta name="description" content="Neurodiversity-affirming music therapy for adults with ADHD, in Berlin and online. Explore attention, shame and meaning. Not a medical treatment.">
   <meta name="author" content="Jordan Elias">
 
   <!-- SEARCH & AI DISCOVERY -->
@@ -28,17 +32,17 @@
   <!-- OPEN GRAPH -->
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Jordan Elias Music Therapy">
-  <meta property="og:locale" content="en_DE">
+  <meta property="og:locale" content="en_US">
   <meta property="og:url" content="https://jordanelias.de/music-therapy/adhd/">
-  <meta property="og:title" content="Music Therapy for ADHD | Jordan Elias, Berlin & Online">
-  <meta property="og:description" content="Neurodiversity-affirming music therapy for adults and young people with ADHD in Berlin and online. Explore self-expression, identity and emotional wellbeing.">
+  <meta property="og:title" content="Music Therapy for Adults with ADHD | Jordan Elias">
+  <meta property="og:description" content="Neurodiversity-affirming music therapy for adults with ADHD, in Berlin and online. Explore attention, shame and meaning. Not a medical treatment.">
   <meta property="og:image" content="https://jordanelias.de/images/hero.jpg">
-  <meta property="og:image:alt" content="Jordan Elias — Board-Certified Music Therapist in Berlin">
+  <meta property="og:image:alt" content="Jordan Elias, board-certified music therapist in Berlin">
 
   <!-- TWITTER/X CARD -->
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Music Therapy for ADHD | Jordan Elias, Berlin & Online">
-  <meta name="twitter:description" content="Neurodiversity-affirming music therapy for adults and young people with ADHD in Berlin and online. Explore self-expression, identity and emotional wellbeing.">
+  <meta name="twitter:title" content="Music Therapy for Adults with ADHD | Jordan Elias">
+  <meta name="twitter:description" content="Neurodiversity-affirming music therapy for adults with ADHD, in Berlin and online. Explore attention, shame and meaning. Not a medical treatment.">
   <meta name="twitter:image" content="https://jordanelias.de/images/hero.jpg">
 
   <!-- SECURITY -->
@@ -49,224 +53,183 @@
     style-src 'self' 'unsafe-inline' https://fonts.googleapis.com;
     font-src 'self' https://fonts.gstatic.com;
     script-src 'self' https://cloud.umami.is;
-    connect-src 'self' https://api-gateway.umami.dev;
-    frame-src https://complicated.life;
+    connect-src 'self' https://gateway.umami.is https://api-gateway.umami.dev;
     object-src 'none';
     base-uri 'self';
-    frame-ancestors 'none';
   ">
-  <meta http-equiv="X-Content-Type-Options" content="nosniff">
-  <meta http-equiv="Referrer-Policy" content="strict-origin-when-cross-origin">
-  <meta http-equiv="Permissions-Policy" content="camera=(), microphone=(), geolocation=()">
 
   <!-- FONTS -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Space+Grotesk:wght@500;600&display=swap" rel="stylesheet">
 
   <!-- MAIN STYLESHEET -->
   <link rel="stylesheet" href="/css/styles.css">
 
-  <!-- Structured Data -->
-<script type="application/ld+json">
+  <!-- Structured data: shared graph plus this page's service, page and FAQ -->
+  {% capture page_schema %}
 {
-  "@context": "https://schema.org",
-  "@graph": [
+  "@type": "Service",
+  "@id": "https://jordanelias.de/music-therapy/adhd/#service-adhd",
+  "name": "Music Therapy for Adults with ADHD",
+  "description": "Individual, neurodiversity-affirming music therapy sessions for adults with ADHD, offered alongside medical care and psychotherapy. Explores attention, identity, shame and meaning through music, in Berlin and online. Not a medical treatment.",
+  "url": "https://jordanelias.de/music-therapy/adhd/",
+  "provider": {
+    "@id": "https://jordanelias.de/#person"
+  },
+  "serviceType": "Music Therapy",
+  "availableChannel": [
     {
-      "@type": "Person",
-      "@id": "https://jordanelias.de/#person",
-      "name": "Jordan Elias",
-      "honorificSuffix": "MT-BC",
-      "jobTitle": "Board-Certified Music Therapist",
-      "url": "https://jordanelias.de/",
-      "image": "https://jordanelias.de/images/headshot.jpg",
-      "email": "jordanelias@proton.me",
-      "address": { "@type": "PostalAddress", "addressLocality": "Berlin", "postalCode": "12047", "addressCountry": "DE" },
-      "worksFor": { "@id": "https://jordanelias.de/#service" },
-      "alumniOf": [
-        { "@type": "EducationalOrganization", "name": "Freie Universität Berlin", "sameAs": "https://www.fu-berlin.de/" },
-        { "@type": "EducationalOrganization", "name": "Berklee College of Music", "sameAs": "https://www.berklee.edu/" }
+      "@type": "ServiceChannel",
+      "name": "In-person sessions in Berlin",
+      "availableLanguage": [
+        "English"
       ],
-      "hasCredential": {
-        "@type": "EducationalOccupationalCredential",
-        "name": "Board Certified Music Therapist (MT-BC)",
-        "credentialCategory": "Professional Certification",
-        "recognizedBy": { "@type": "Organization", "name": "Certification Board for Music Therapists", "url": "https://www.cbmt.org/" }
-      },
-      "knowsAbout": ["Music Therapy","Neurodiversity","Autism","ADHD","Anxiety","Burnout","Emotional Regulation","Neuroscience of Music","Creative Therapy","Trauma-Informed Practice","Music and Neuroplasticity","Queer Affirming Therapy"],
-      "sameAs": ["https://www.instagram.com/music_therapy_berlin/"]
-    },
-    {
-      "@type": "ProfessionalService",
-      "@id": "https://jordanelias.de/#service",
-      "name": "Jordan Elias Music Therapy",
-      "url": "https://jordanelias.de/",
-      "founder": { "@id": "https://jordanelias.de/#person" }
-    },
-    {
-      "@type": "WebSite",
-      "@id": "https://jordanelias.de/#website",
-      "url": "https://jordanelias.de/",
-      "name": "Jordan Elias Music Therapy",
-      "publisher": { "@id": "https://jordanelias.de/#service" }
-    },
-    {
-      "@type": "Service",
-      "@id": "https://jordanelias.de/music-therapy/adhd/#service-adhd",
-      "name": "Music Therapy for ADHD",
-      "description": "Neurodiversity-affirming individual music therapy for adults and teens with ADHD. Supporting focus, emotional regulation, rejection sensitivity, executive functioning, and authentic self-expression in Berlin and online.",
-      "url": "https://jordanelias.de/music-therapy/adhd/",
-      "provider": { "@id": "https://jordanelias.de/#person" },
-      "isPartOf": { "@id": "https://jordanelias.de/#service" },
-      "serviceType": "Music Therapy",
-      "availableChannel": [
-        {
-          "@type": "ServiceChannel",
-          "name": "In-Person Sessions in Berlin",
-          "availableLanguage": ["English"],
-          "serviceLocation": {
-            "@type": "Place",
-            "address": { "@type": "PostalAddress", "addressLocality": "Berlin", "addressCountry": "DE" }
-          }
-        },
-        {
-          "@type": "ServiceChannel",
-          "name": "Online via Video Call",
-          "availableLanguage": ["English"],
-          "serviceUrl": "https://jordanelias.de/online-sessions/",
-          "serviceLocation": {
-            "@type": "VirtualLocation",
-            "url": "https://jordanelias.de/online-sessions/"
-          }
+      "serviceLocation": {
+        "@type": "Place",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Berlin",
+          "addressCountry": "DE"
         }
-      ],
-      "areaServed": [
-        { "@type": "City", "name": "Berlin" },
-        { "@type": "Country", "name": "Germany" },
-        { "@type": "Place", "name": "Global" }
-      ],
-      "audience": {
-        "@type": "Audience",
-        "audienceType": "Adults and teenagers with ADHD, AuDHD individuals, Late-diagnosed ADHD people, Queer and LGBTQ+ individuals with ADHD"
-      },
-      "offers": {
-        "@type": "Offer",
-        "priceCurrency": "EUR",
-        "description": "Session pricing available on request. Sliding scale available.",
-        "seller": { "@id": "https://jordanelias.de/#service" }
       }
     },
     {
-      "@type": "WebPage",
-      "@id": "https://jordanelias.de/music-therapy/adhd/#webpage",
-      "url": "https://jordanelias.de/music-therapy/adhd/",
-      "name": "Music Therapy for ADHD — Jordan Elias",
-      "description": "Neurodiversity-affirming music therapy for adults and teens with ADHD in Berlin and online. Supporting focus, emotional regulation, rejection sensitivity, and authentic self-expression.",
-      "about": { "@id": "https://jordanelias.de/music-therapy/adhd/#service-adhd" },
-      "author": { "@id": "https://jordanelias.de/#person" },
-      "primaryImageOfPage": { "@type": "ImageObject", "url": "https://jordanelias.de/images/hero.jpg" },
-      "isPartOf": { "@id": "https://jordanelias.de/#website" }
+      "@type": "ServiceChannel",
+      "name": "Online via video call",
+      "availableLanguage": [
+        "English"
+      ],
+      "serviceUrl": "https://jordanelias.de/online-sessions/",
+      "serviceLocation": {
+        "@type": "VirtualLocation",
+        "url": "https://jordanelias.de/online-sessions/"
+      }
+    }
+  ],
+  "areaServed": [
+    {
+      "@type": "City",
+      "name": "Berlin"
     },
     {
-      "@type": "BreadcrumbList",
-      "@id": "https://jordanelias.de/music-therapy/adhd/#breadcrumb",
-      "itemListElement": [
-        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://jordanelias.de/" },
-        { "@type": "ListItem", "position": 2, "name": "Music Therapy", "item": "https://jordanelias.de/music-therapy/" },
-        { "@type": "ListItem", "position": 3, "name": "ADHD", "item": "https://jordanelias.de/music-therapy/adhd/" }
-      ]
+      "@type": "Country",
+      "name": "Germany"
+    }
+  ],
+  "audience": {
+    "@type": "Audience",
+    "audienceType": "Adults with ADHD, including those diagnosed late"
+  }
+},
+{
+  "@type": "WebPage",
+  "@id": "https://jordanelias.de/music-therapy/adhd/#webpage",
+  "url": "https://jordanelias.de/music-therapy/adhd/",
+  "name": "Music Therapy for Adults with ADHD | Jordan Elias",
+  "description": "Neurodiversity-affirming music therapy for adults with ADHD, in Berlin and online. Explore attention, shame and meaning. Not a medical treatment.",
+  "inLanguage": "en",
+  "about": {
+    "@id": "https://jordanelias.de/music-therapy/adhd/#service-adhd"
+  },
+  "author": {
+    "@id": "https://jordanelias.de/#person"
+  },
+  "dateModified": "2026-12-12",
+  "primaryImageOfPage": {
+    "@type": "ImageObject",
+    "url": "https://jordanelias.de/images/hero.jpg"
+  },
+  "isPartOf": {
+    "@id": "https://jordanelias.de/#website"
+  },
+  "hasPart": {
+    "@id": "https://jordanelias.de/music-therapy/adhd/#faq-schema"
+  }
+},
+{
+  "@type": "FAQPage",
+  "@id": "https://jordanelias.de/music-therapy/adhd/#faq-schema",
+  "isPartOf": {
+    "@id": "https://jordanelias.de/music-therapy/adhd/#webpage"
+  },
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Is music therapy suitable for adults with ADHD?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It can be a good fit for adults who find it hard to stay with words alone. Music gives a concrete, immediate way into reflection, and sessions can move between listening, conversation and creative work. It is not a treatment for ADHD, and I do not diagnose or offer medical advice. No musical experience is required."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What does neurodiversity-affirming mean here?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It means I start from the view that ADHD is a way of having a mind that struggles in environments built for other minds, and that people with ADHD also face real difficulties. The aim is not to make you look more neurotypical. It is to understand yourself, ease the shame you may carry, and shape a life that fits you better."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "I was diagnosed late. Can we work on that?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, if you want to. A late diagnosis often brings relief and grief together. Sessions can be a place to look back at your history with this new information, at your own pace, using songs, conversation and creative work. Questions about the diagnosis itself belong with your doctor or psychiatrist."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do you offer help with attention and executive functioning?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Not as training or treatment. We can explore how music affects your attention and energy, what helps you start, switch or wind down, and how to build your own routines with sound. The evidence on music and attention in ADHD is limited and mixed, so I treat this as exploration and not as a technique that is guaranteed to work."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What about rejection sensitivity?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Many people with ADHD describe intense pain around criticism or rejection. It is not a formal diagnosis, but it is a real experience. Sessions give a place to explore it without judgement, to find words or sounds for it and to look at where it comes from."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I come while taking ADHD medication or seeing a psychiatrist?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Sessions work alongside medical care and psychotherapy. I do not give medical advice, including about medication. Those questions belong with your doctor."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What if I cannot sit still or stay on topic?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "That is fine. There is no expectation to sit still, hold eye contact or stay on one thread. Sessions can change format and follow your energy. If your attention moves, we can work with where it goes."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do I need to make or perform music in sessions?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. No musical experience or ability is required, and you will never be asked to perform. Music enters the work in whatever way is useful to you."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Are sessions available online?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Online sessions are available for English-speaking clients, and in-person sessions are available in Berlin."
+      }
     }
   ]
 }
-</script>
-
-  <!-- SCHEMA: FAQ -->
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    "mainEntity": [
-      {
-        "@type": "Question",
-        "name": "Is music therapy suitable for adults with ADHD?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Yes. Music therapy can be a particularly good fit for people with ADHD because it engages the brain in ways that support attention and regulation without relying on the kind of sustained verbal focus that many ADHD people find difficult. Sessions are adapted entirely to each person — their energy, interests, communication style, and goals. No musical experience is required."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "What does neurodiversity-affirming music therapy mean for ADHD?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Neurodiversity-affirming therapy starts from the position that ADHD is a natural variation in how human brains work, not a deficit to be overcome. The goal is not to help you function more like a neurotypical person or to eliminate traits that are a fundamental part of how you think. Instead, the work focuses on understanding yourself more fully, building on your genuine strengths, and developing strategies that fit how your brain actually operates."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "Can music therapy help with ADHD and emotional regulation?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Yes. Emotional dysregulation is one of the most significant but least talked-about aspects of ADHD. Music therapy offers practical tools for understanding and working with intense emotional responses — including rejection sensitive dysphoria — and for building a more conscious relationship with your own emotional states."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "How can music therapy support executive functioning?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Music has a direct effect on attention, motivation, and the ability to initiate and sustain tasks. In sessions, this might involve building personalised playlists for different functional states, exploring how rhythm and structure support sequencing and planning, or using music as a tool for transitions and task initiation. These are practical strategies grounded in how music actually affects the ADHD brain."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "I was diagnosed late with ADHD. Can music therapy help me process that?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Absolutely. A late diagnosis often brings relief alongside grief — finally having language for a lifetime of experiences, while also reckoning with years of self-blame, missed support, and environments that were never designed for you. Music therapy can offer a space to work through that at your own pace."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "Do I need to make or perform music in sessions?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "No. There is no expectation to perform, improvise on command, or demonstrate musical ability. Music enters the work in whatever way feels comfortable — through listening, discussing songs that matter to you, working on creative projects between sessions, or using music as a reference point in conversation. You are never put on the spot."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "What if I struggle to sit still or stay focused during sessions?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Sessions are structured to work with your attention, not against it. There is no expectation to sit still, maintain eye contact, or sustain a single line of conversation. Sessions can move between topics, shift format, and follow your energy. The goal is a space that feels genuinely workable for how your brain operates."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "Do you work with teenagers with ADHD as well as adults?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Yes. Sessions for teens are adapted to their developmental context, communication preferences, and goals, always with the young person's own perspective and autonomy at the centre."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "Can music therapy help with ADHD and rejection sensitive dysphoria?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Yes. Rejection sensitive dysphoria — the intense emotional pain triggered by perceived rejection or criticism — is common in ADHD and can be one of the most debilitating aspects of it. Music therapy can offer a space to explore those responses without judgment, develop a better understanding of what triggers them, and build more sustainable ways of relating to yourself when they arise."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "Are sessions available online for clients with ADHD outside Berlin?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Yes. Online sessions are available for English-speaking individuals across Europe and internationally, including the United States."
-        }
-      }
-    ]
-  }
-  </script>
+  {% endcapture %}
+  {% include schema.html extra=page_schema %}
 
 </head>
 
@@ -276,293 +239,228 @@
 
 <main>
 
-  <h1>Music Therapy for ADHD</h1>
+  <h1>Music therapy for adults with ADHD: attention, shame and meaning</h1>
 
   <p>
-    I offer individual music therapy for adults and teenagers with ADHD in Berlin and online.
-    This work is grounded in a neurodiversity-affirming perspective — the starting point is not
-    that something needs to be fixed, but that you deserve support that actually fits how your
-    brain works.
+    Most advice about ADHD is about getting more done. Fewer people ask what it is like to live
+    with a mind that works this way, what it has cost you, and what kind of life you actually
+    want. That second set of questions is where I work.
   </p>
 
   <p>
-    Sessions are flexible, low-pressure, and shaped around your attention, energy, communication
-    style, and goals. No musical experience is required. Learn more about
-    <a href="/music-therapy/">music therapy</a> and how it works, or read about
-    <a href="/online-sessions/">online sessions</a> if you are outside Berlin.
+    I offer individual music therapy for adults with ADHD, in Berlin and online. Sessions are
+    neurodiversity-affirming, meaning the aim is not to make you look more neurotypical. We use
+    music, conversation and creative work, shaped around your attention, energy and interests.
+    It sits alongside medical care and psychotherapy and does not replace them, and I do not
+    diagnose or treat ADHD. No musical experience is required. You can read more about
+    <a href="/music-therapy/">music therapy</a> or <a href="/online-sessions/">online sessions</a>.
   </p>
 
   <div class="cta-wrap">
     <a href="/contact/" class="cta-btn">Book a free intro call</a>
   </div>
 
-  <h2>A Neurodiversity-Affirming Approach</h2>
+  <h2>Beyond managing symptoms</h2>
 
   <p>
-    Neurodiversity-affirming therapy begins from the position that ADHD is a natural variation
-    in human neurology. The goal is not to help you function more like a neurotypical person,
-    suppress the parts of yourself that don't fit conventional expectations, or feel permanently
-    broken for struggling in environments that were not built with you in mind.
+    I work from an existential-humanistic perspective. In plain terms, that means I am interested
+    in how you experience your own life: what matters to you, where you feel free and where you
+    feel stuck, and whether the way you live feels like yours. Productivity systems rarely ask
+    those questions. For many adults with ADHD, the struggle is not only getting started or
+    staying organised. It is the sense of living a smaller life than you imagined, or of never
+    being quite the person you were supposed to be.
   </p>
 
   <p>
-    The goal is to understand yourself more fully, build genuine self-acceptance, and find ways
-    of living and working that fit how your brain actually operates. That might mean identifying
-    what conditions allow you to thrive rather than just cope, developing a less punishing
-    relationship with yourself, or simply having a space where your attention is allowed to move
-    the way it naturally does.
+    That is where music can help. It engages feeling and attention directly, and it does not ask
+    you to explain yourself first. A song can say what you cannot yet say. Playing, even badly,
+    can feel like a way of being yourself and not a task you are failing.
+  </p>
+
+  <h2>Shame, rejection and the long shadow of masking</h2>
+
+  <p>
+    Years of being told to try harder, of missed deadlines, lost things and unfinished
+    projects, leave a mark. Many adults with ADHD carry a background feeling of being too much
+    or not enough, even when things are going well. Many also describe intense pain around
+    criticism or perceived rejection. It is often called rejection sensitivity. It is not a
+    formal diagnosis, but it is a real and common experience.
   </p>
 
   <p>
-    Music therapy is particularly well suited to this kind of work. Music engages attention in
-    a direct, immediate way that doesn't depend on verbal discipline or the ability to sit with
-    abstract concepts. For many people with ADHD, it offers a channel into emotional and
-    reflective work that feels more natural and less effortful than traditional talk therapy.
+    Many people respond by masking: over-preparing, hiding the chaos under a polished surface,
+    performing competence. It works, at a price. Sessions are a place to put some of that down,
+    notice what is yours underneath it, and look at where the harsh beliefs about yourself came
+    from. We do not try to think positively. We try to be honest about what those beliefs are
+    based on.
   </p>
 
-  <h2>Emotional Regulation and Rejection Sensitive Dysphoria</h2>
+  <h2>Time, attention and choosing what matters</h2>
 
   <p>
-    Emotional dysregulation is one of the most significant — and least discussed — features of
-    ADHD. It shows up in many ways: rapid mood shifts, difficulty calming down once activated,
-    a low threshold for frustration, and the particular intensity of rejection sensitive dysphoria.
-  </p>
-
-  <p>
-    Rejection sensitive dysphoria, or RSD, is the experience of acute emotional pain in response
-    to perceived criticism, failure, or rejection. It can be overwhelmingly intense, difficult
-    to explain to others, and often mistaken for something else entirely. Many people with ADHD
-    describe it as one of the most disruptive aspects of their daily life, shaping decisions,
-    relationships, and self-perception in ways that are hard to disentangle.
+    ADHD is not simply a lack of attention. Many people can focus intensely on what grips them and
+    find it close to impossible on what does not, however much it matters. Time is often felt
+    differently too: the present is vivid, and the future is hard to feel. That is not a moral
+    failing, and it shapes how you plan, wait, rest and commit.
   </p>
 
   <p>
-    Music therapy can offer a space to explore these responses without judgment. We might use
-    music to map different emotional states, to identify what activation and deregulation
-    actually feel like in the body, or to build a more flexible repertoire for moving between
-    states. Over time, this can support a less reactive relationship with intense feelings —
-    not by suppressing them, but by developing a richer understanding of what is happening and
-    why.
+    In sessions we look at how music affects your attention and energy, and which sounds help you
+    start, switch or wind down. I treat it as exploration and not as a technique that is
+    guaranteed to work. What helps one person can be wrong for another. And underneath the
+    practical questions is a bigger one: given the mind you have, what do you want to make room
+    for?
   </p>
 
-  <h2>Late Diagnosis and Reframing Your History</h2>
+  <h3>What the research says</h3>
 
   <p>
-    A late ADHD diagnosis often brings a complicated mix of feelings. Relief at finally having
-    language for experiences that never quite made sense. Grief for the years spent struggling
-    without support, being told to try harder, or blaming yourself for things that were never
-    simply a matter of effort. And the significant work of looking back at your life and
-    understanding it differently.
-  </p>
-
-  <p>
-    Many people describe seeing their history through a completely new lens after a diagnosis:
-    the jobs that didn't work out, the relationships that were exhausting, the things they
-    excelled at and the things they couldn't make themselves do no matter how much they wanted
-    to. It is a lot to hold at once.
-  </p>
-
-  <p>
-    Music therapy can offer a space to work through that process without rushing it. Songs tied
-    to particular periods of life can serve as anchors for memory and feeling. Creative work can
-    give form to experiences that are hard to put into words. The work can move between
-    reflection and practical support, at whatever pace feels right.
-  </p>
-
-  <h2>Attention, Focus, and the ADHD Brain</h2>
-
-  <p>
-    ADHD is not a straightforward deficit of attention. It is a different relationship with
-    attention — one characterised by difficulty regulating it rather than simply lacking it.
-    People with ADHD can hyperfocus intensely on things that genuinely engage them, and
-    struggle enormously with tasks that don't, regardless of how important those tasks are.
+    A 2025 review in World Psychiatry describes adult ADHD as a valid and common condition, with
+    around 2.5% of adults affected worldwide, and says that evidence for non-drug interventions
+    is still an area of unresolved uncertainty
+    (<a href="https://pubmed.ncbi.nlm.nih.gov/40948064/" target="_blank" rel="noopener noreferrer">Cortese and colleagues, 2025</a>).
+    A 2025 systematic review of music and ADHD found studies that mostly reported benefits from
+    music therapy and listening, but the studies were small, varied a lot and could not be
+    combined, so the authors treat it as groundwork and not as proof
+    (<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11762814/" target="_blank" rel="noopener noreferrer">Saville and colleagues, 2025</a>).
+    It also found that rhythmic improvisation and musical expression were not notably impaired in
+    people with ADHD, even though timing and complex listening tasks can be harder.
+    In a survey of 434 young adults, those who screened positive for ADHD reported listening to
+    more background music while studying and preferring more stimulating music, although this
+    relied on self-report
+    (<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11797425/" target="_blank" rel="noopener noreferrer">Lachance and colleagues, 2025</a>).
   </p>
 
   <p>
-    Music has a direct and well-documented effect on attention. The right music at the right
-    time can support focus, help with task initiation, make transitions less aversive, and
-    create a more workable internal environment for sustained effort. But this is highly
-    individual — what works powerfully for one person may be completely wrong for another.
+    In short: music is worth taking seriously, and the evidence is early and mixed. I would
+    rather tell you that than oversell it.
+  </p>
+
+  <h2>Late diagnosis and rereading your story</h2>
+
+  <p>
+    A late diagnosis often brings relief and grief together: finally having language for a
+    lifetime of experiences, and also grieving the years of self-blame and missed support. Many
+    people look back at jobs, friendships and choices and see them differently. It is a lot to
+    hold. Songs tied to particular periods of life can anchor memory and feeling, and creative
+    work can give shape to what is hard to put into words. There is no timetable for this.
+  </p>
+
+  <h2>Whose problem is it? A wider lens</h2>
+
+  <p>
+    Another thread in my thinking comes from radical therapy, a movement of the 1960s and 70s
+    associated with Claude Steiner and Hogie Wyckoff. It argued that much distress is shaped by
+    alienation and by the conditions people live and work in, and not only by something inside
+    the individual (see
+    <a href="https://en.wikipedia.org/wiki/Claude_Steiner" target="_blank" rel="noopener noreferrer">Claude Steiner</a>
+    and <a href="https://www.baatn.org.uk/the-premise-of-alienation/" target="_blank" rel="noopener noreferrer">this overview</a>).
+    I do not use that to say that ADHD is not real, or that medication and support do not help.
+    I use it as a question worth asking: how much of what you struggle with is you, and how much
+    is a school, workplace or culture built around one narrow kind of attention?
   </p>
 
   <p>
-    Part of the work here is developing a more conscious and personalised understanding of your
-    own relationship with sound and attention. What kinds of music support focus for you
-    specifically? What is happening when you use music to regulate your state, and how can you
-    use that more intentionally? This is practical work, and it is grounded in how your brain
-    actually responds rather than in general advice.
+    Asking it can loosen the shame a little. It can also show where you want something to change,
+    in how you work, how you ask for what you need, or what you stop apologising for. I write
+    more about this approach in the post on
+    <a href="/blog/neurodiversity-affirming-music-therapy/">neurodiversity-affirming music therapy</a>.
   </p>
 
-  <h2>Executive Functioning and Daily Life</h2>
+  <h2>Working with music in sessions</h2>
 
   <p>
-    Executive functioning difficulties are central to ADHD and affect almost every domain of
-    daily life. Task initiation, time perception, working memory, planning, follow-through —
-    these are areas where ADHD creates genuine and persistent challenge, in ways that are rarely
-    proportionate to ability or intelligence.
-  </p>
-
-  <p>
-    Therapy can offer space to examine those challenges honestly and develop approaches that
-    actually fit how your brain works, rather than strategies borrowed from neurotypical
-    productivity frameworks that assume a fundamentally different kind of attention. Music-based
-    tools — from structured listening practices to rhythm-based approaches to sequencing —
-    can support specific areas of executive functioning in concrete ways.
-  </p>
-
-  <p>
-    This work can also involve processing the emotional weight of executive functioning
-    difficulties: the shame, the frustration, the exhaustion of having to work so much harder
-    than it looks like things should require. Understanding why something is hard is often an
-    important part of being able to approach it differently.
-  </p>
-
-  <p>
-    If you're interested in more self-directed work, I've built a space with these ideas in mind. The Sensory Intelligence Lab is a web app with journaling prompts, custom soundscapes, interactive music composition tools, ear training exercises, and playlist building. Music therapy tools I use in my practice, available to you at any time.
-  </p>
-
-  <div class="cta-wrap">
-    <a href="https://lab.jordanelias.de" target="_blank" rel="noopener noreferrer" class="cta-btn">Explore the lab</a>
-  </div>
-
-  <h2>Identity, Self-Worth, and the Long Shadow of Masking</h2>
-
-  <p>
-    Many people with ADHD spend years developing elaborate strategies to appear more organised,
-    more consistent, and more in control than they actually feel. This takes many forms: over-preparing to compensate for anticipated failure, hiding the chaos beneath a polished surface,
-    performing competence in ways that are exhausting to maintain. It is its own kind of masking,
-    and like autistic masking, it comes at a significant cost.
-  </p>
-
-  <p>
-    The cumulative effect of years of this — alongside a history of criticism, underperformance
-    relative to perceived potential, and internalised messages about being lazy, flaky, or
-    unreliable — can leave deep marks on self-worth. Many adults with ADHD carry a chronic
-    background sense of inadequacy that persists even when external circumstances improve.
-  </p>
-
-  <p>
-    Therapy here is not about positive thinking or reframing. It is about genuinely examining
-    where those beliefs came from, what they are actually based on, and what a more honest and
-    accurate relationship with yourself might look like. Music can support this in multiple ways:
-    as a way of accessing emotional material that is hard to approach directly, as a domain where
-    many people with ADHD experience flow and competence, and as something that carries identity
-    and personal history in ways that words sometimes cannot.
-  </p>
-
-  <h2>Relationships and Social Experience</h2>
-
-  <p>
-    ADHD affects relationships in ways that are often poorly understood — both by the people
-    around someone with ADHD, and sometimes by the person themselves. Difficulty with sustained
-    attention in conversation, time blindness that reads as unreliability, emotional intensity
-    that can be overwhelming, and the particular pain of RSD in the context of close
-    relationships all create real challenges that conventional advice doesn't always address well.
-  </p>
-
-  <p>
-    Therapy here is not about learning to perform neurotypical social norms more convincingly.
-    It is about understanding your own patterns honestly, developing clarity about what you
-    actually need from relationships, and finding ways of communicating that feel authentic
-    rather than constantly corrective.
-  </p>
-
-  <p>
-    For some people this might involve processing specific relational experiences — a pattern
-    that keeps repeating, a friendship that didn't survive, a dynamic that was damaging. For
-    others it is more about building a clearer sense of what sustainable relationships look like
-    for them. Music can support both: as a subject of shared meaning, as a way of processing
-    what has been difficult, or as a starting point for exploring how you connect and communicate.
-  </p>
-
-  <h2>Working with Music in Sessions</h2>
-
-  <p>
-    Sessions draw on several approaches depending on what is most useful for you at a given
-    time. These might include:
+    Sessions draw on different approaches depending on what is useful for you at the time. For
+    example:
   </p>
 
   <ul>
     <li>
-      <strong>Listening and playlist work:</strong> Building intentional playlists for focus,
-      regulation, transitions, or emotional processing. Developing a conscious and personalised
-      understanding of how different music affects your attention and internal state.
+      <strong>Listening and playlists:</strong> Noticing what different music does for your
+      attention and mood, and building playlists for starting, switching, resting or feeling.
     </li>
     <li>
-      <strong>Verbal processing with music as anchor:</strong> Using songs, albums, or musical
-      experiences as starting points for reflection and conversation. Particularly useful for
-      accessing emotional material that is hard to approach directly, and for people who engage
-      more easily with ideas when there is something concrete to attach them to.
+      <strong>Conversation with music as an anchor:</strong> Bringing a song or album you care
+      about and using it as a way into reflection, for people who think better with something
+      concrete in front of them.
     </li>
     <li>
-      <strong>Songwriting and composition:</strong> Using creative work to give form to
-      experiences, feelings, or parts of identity that resist verbal expression. Projects
-      can be as structured or as open as you prefer, and can draw on any level of musical
-      experience.
+      <strong>Songwriting and composition:</strong> Giving shape to experiences and parts of your
+      identity that resist words, as structured or open as you like.
     </li>
     <li>
-      <strong>Improvisation:</strong> Exploring sound freely as a way of externalising internal
-      states, practising sustained attention, or simply playing without outcome. This is always
-      optional and introduced gradually, never on demand.
+      <strong>Improvisation and rhythm:</strong> Playing freely with no right answer, or working with
+      beat and structure. Always optional and introduced gradually.
     </li>
     <li>
-      <strong>Creative projects between sessions:</strong> Prompts and exercises to continue
-      the work outside of sessions — listening with specific intentions, sound experiments,
-      or longer creative projects that connect to your therapeutic goals.
+      <strong>Between sessions:</strong> Short experiments and prompts, including the free
+      <a href="/blog/sequencer/">step sequencer</a> and the
+      <a href="https://lab.jordanelias.de" target="_blank" rel="noopener noreferrer">Sensory Intelligence Lab</a>.
     </li>
   </ul>
 
   <p>
-    You will never be required to perform, share creative work, or engage with music in a way
-    that feels uncomfortable. Everything is optional and paced by you.
+    You will never be required to perform or share anything. Everything is optional and paced by you.
   </p>
 
-  <h2>Who This Work Is For</h2>
+  <h2>Who this work is for</h2>
 
   <p>
     This may be a good fit if you are:
   </p>
 
   <ul>
-    <li>An adult or teenager with ADHD looking for affirming, flexible therapeutic support</li>
-    <li>Recently or late-diagnosed and processing what that means for your sense of self</li>
-    <li>Struggling with emotional regulation, rejection sensitivity, or intense mood responses</li>
-    <li>Tired of productivity advice that assumes a neurotypical brain</li>
-    <li>Navigating the shame, self-blame, or low self-worth that can accumulate alongside ADHD</li>
-    <li>Finding it hard to access or sustain traditional talk therapy</li>
-    <li>An AuDHD person looking for support that holds both parts of your neurology</li>
-    <li>A person with ADHD who also identifies as queer or LGBTQIA+ and wants affirming care</li>
+    <li>An adult with ADHD, diagnosed or self-identifying, looking for affirming support</li>
+    <li>Recently or late-diagnosed and making sense of what it means for your story</li>
+    <li>Carrying shame, self-blame or a sense of falling short</li>
+    <li>Tired of productivity advice that assumes a different kind of mind</li>
+    <li>Finding it hard to stay with traditional talk therapy</li>
+    <li>AuDHD, and looking for space for both (see <a href="/music-therapy/autism/">autism</a>)</li>
+    <li>Dealing with anxiety alongside ADHD (see <a href="/music-therapy/anxiety/">anxiety</a>)</li>
+    <li>A musician or creative person (see <a href="/music-therapy/creative-professionals/">creative professionals</a>)</li>
+    <li>Queer or LGBTQIA+ and looking for an affirming space</li>
     <li>Someone who connects more easily through music than through words alone</li>
   </ul>
 
-  <h2>In Berlin and Online</h2>
+  <h2>Practical information</h2>
+
+  <h3>What this work is and is not</h3>
 
   <p>
-    Sessions are available in person in Berlin and online for English-speaking clients across
-    Europe and internationally, including the United States. Online sessions work particularly
-    well for many people with ADHD — being in your own environment removes several layers of
-    logistical and social demand, and gives you more control over how you set up your space.
+    I do not diagnose or treat ADHD or any other condition, and I do not give medical advice,
+    including about medication. These sessions do not replace a doctor, psychiatrist or
+    psychotherapy. If you would like an assessment, or you are struggling with your mood,
+    please see a doctor. If you are working with one, I am glad to work alongside them, with your
+    permission.
   </p>
 
   <p>
-    A sliding scale is available. Cost is not intended to be a barrier to accessing support.
+    If you need help now: in an emergency call 112. In Germany, the Telefonseelsorge (0800 111 0 111
+    or 0800 111 0 222, free and open 24 hours) offers someone to talk to in a crisis.
   </p>
 
-  <h2>Getting Started</h2>
+  <h3>In Berlin and online</h3>
 
   <p>
-    The first step is a free 30-minute consultation — a conversation to talk about what brought
-    you here, what you are hoping for, and whether working together feels like a good fit.
-    There is no pressure and no assessment involved. You do not need to arrive with a clear
-    articulation of your goals. We can figure that out together.
+    Sessions are available in person in Berlin and online for English-speaking clients. Many
+    people with ADHD find online easier, because you are in your own space and there is less
+    travel and logistics. A sliding scale is available, because cost should not be a barrier.
+  </p>
+
+  <h3>Getting started</h3>
+
+  <p>
+    The first step is a free 30-minute conversation about what brought you here, what you hope
+    for and whether working together feels like a good fit. There is no assessment and no
+    pressure, and you do not need clear goals before we talk.
   </p>
 
   <div class="cta-wrap">
     <a href="https://cal.com/jordan-elias/intro" target="_blank" rel="noopener noreferrer" class="cta-btn">Book a free intro call</a>
   </div>
 
-  <section id="faq" aria-label="Frequently Asked Questions">
-    <h2>Frequently Asked Questions</h2>
+  <section id="faq" aria-label="Frequently asked questions">
+    <h2>Frequently asked questions</h2>
     <ul class="faq-list">
 
       <li class="faq-item">
@@ -573,55 +471,79 @@
           </span>
         </button>
         <div class="faq-answer" role="region">
-          <p>Yes. Music therapy can be a particularly good fit for people with ADHD because it engages the brain in ways that support attention and regulation without relying on the kind of sustained verbal focus that many ADHD people find difficult. Sessions are adapted entirely to each person — their energy, interests, communication style, and goals. No musical experience is required.</p>
+          <p>It can be a good fit for adults who find it hard to stay with words alone. Music gives a concrete, immediate way into reflection, and sessions can move between listening, conversation and creative work. It is not a treatment for ADHD, and I do not diagnose or offer medical advice. No musical experience is required.</p>
         </div>
       </li>
 
       <li class="faq-item">
         <button class="faq-question" aria-expanded="false">
-          What does neurodiversity-affirming music therapy mean for ADHD?
+          What does neurodiversity-affirming mean here?
           <span class="faq-icon" aria-hidden="true">
             <svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
           </span>
         </button>
         <div class="faq-answer" role="region">
-          <p>Neurodiversity-affirming therapy starts from the position that ADHD is a natural variation in how human brains work, not a deficit to be overcome. The goal is not to help you function more like a neurotypical person or to eliminate traits that are a fundamental part of how you think. Instead, the work focuses on understanding yourself more fully, building on your genuine strengths, and developing strategies that fit how your brain actually operates.</p>
+          <p>It means I start from the view that ADHD is a way of having a mind that struggles in environments built for other minds, and that people with ADHD also face real difficulties. The aim is not to make you look more neurotypical. It is to understand yourself, ease the shame you may carry, and shape a life that fits you better.</p>
         </div>
       </li>
 
       <li class="faq-item">
         <button class="faq-question" aria-expanded="false">
-          Can music therapy help with ADHD and emotional regulation?
+          I was diagnosed late. Can we work on that?
           <span class="faq-icon" aria-hidden="true">
             <svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
           </span>
         </button>
         <div class="faq-answer" role="region">
-          <p>Yes. Emotional dysregulation is one of the most significant but least talked-about aspects of ADHD. Music therapy offers practical tools for understanding and working with intense emotional responses — including rejection sensitive dysphoria — and for building a more conscious relationship with your own emotional states.</p>
+          <p>Yes, if you want to. A late diagnosis often brings relief and grief together. Sessions can be a place to look back at your history with this new information, at your own pace, using songs, conversation and creative work. Questions about the diagnosis itself belong with your doctor or psychiatrist.</p>
         </div>
       </li>
 
       <li class="faq-item">
         <button class="faq-question" aria-expanded="false">
-          How can music therapy support executive functioning?
+          Do you offer help with attention and executive functioning?
           <span class="faq-icon" aria-hidden="true">
             <svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
           </span>
         </button>
         <div class="faq-answer" role="region">
-          <p>Music has a direct effect on attention, motivation, and the ability to initiate and sustain tasks. In sessions, this might involve building personalised playlists for different functional states, exploring how rhythm and structure support sequencing and planning, or using music as a tool for transitions and task initiation. These are practical strategies grounded in how music actually affects the ADHD brain.</p>
+          <p>Not as training or treatment. We can explore how music affects your attention and energy, what helps you start, switch or wind down, and how to build your own routines with sound. The evidence on music and attention in ADHD is limited and mixed, so I treat this as exploration and not as a technique that is guaranteed to work.</p>
         </div>
       </li>
 
       <li class="faq-item">
         <button class="faq-question" aria-expanded="false">
-          I was diagnosed late with ADHD. Can music therapy help me process that?
+          What about rejection sensitivity?
           <span class="faq-icon" aria-hidden="true">
             <svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
           </span>
         </button>
         <div class="faq-answer" role="region">
-          <p>Absolutely. A late diagnosis often brings relief alongside grief — finally having language for a lifetime of experiences, while also reckoning with years of self-blame, missed support, and environments that were never designed for you. Music therapy can offer a space to work through that at your own pace.</p>
+          <p>Many people with ADHD describe intense pain around criticism or rejection. It is not a formal diagnosis, but it is a real experience. Sessions give a place to explore it without judgement, to find words or sounds for it and to look at where it comes from.</p>
+        </div>
+      </li>
+
+      <li class="faq-item">
+        <button class="faq-question" aria-expanded="false">
+          Can I come while taking ADHD medication or seeing a psychiatrist?
+          <span class="faq-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+          </span>
+        </button>
+        <div class="faq-answer" role="region">
+          <p>Yes. Sessions work alongside medical care and psychotherapy. I do not give medical advice, including about medication. Those questions belong with your doctor.</p>
+        </div>
+      </li>
+
+      <li class="faq-item">
+        <button class="faq-question" aria-expanded="false">
+          What if I cannot sit still or stay on topic?
+          <span class="faq-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+          </span>
+        </button>
+        <div class="faq-answer" role="region">
+          <p>That is fine. There is no expectation to sit still, hold eye contact or stay on one thread. Sessions can change format and follow your energy. If your attention moves, we can work with where it goes.</p>
         </div>
       </li>
 
@@ -633,55 +555,19 @@
           </span>
         </button>
         <div class="faq-answer" role="region">
-          <p>No. There is no expectation to perform, improvise on command, or demonstrate musical ability. Music enters the work in whatever way feels comfortable — through listening, discussing songs that matter to you, working on creative projects between sessions, or using music as a reference point in conversation. You are never put on the spot.</p>
+          <p>No. No musical experience or ability is required, and you will never be asked to perform. Music enters the work in whatever way is useful to you.</p>
         </div>
       </li>
 
       <li class="faq-item">
         <button class="faq-question" aria-expanded="false">
-          What if I struggle to sit still or stay focused during sessions?
+          Are sessions available online?
           <span class="faq-icon" aria-hidden="true">
             <svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
           </span>
         </button>
         <div class="faq-answer" role="region">
-          <p>Sessions are structured to work with your attention, not against it. There is no expectation to sit still, maintain eye contact, or sustain a single line of conversation. Sessions can move between topics, shift format, and follow your energy. The goal is a space that feels genuinely workable for how your brain operates.</p>
-        </div>
-      </li>
-
-      <li class="faq-item">
-        <button class="faq-question" aria-expanded="false">
-          Do you work with teenagers with ADHD as well as adults?
-          <span class="faq-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
-          </span>
-        </button>
-        <div class="faq-answer" role="region">
-          <p>Yes. Sessions for teens are adapted to their developmental context, communication preferences, and goals, always with the young person's own perspective and autonomy at the centre.</p>
-        </div>
-      </li>
-
-      <li class="faq-item">
-        <button class="faq-question" aria-expanded="false">
-          Can music therapy help with rejection sensitive dysphoria?
-          <span class="faq-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
-          </span>
-        </button>
-        <div class="faq-answer" role="region">
-          <p>Yes. Rejection sensitive dysphoria — the intense emotional pain triggered by perceived rejection or criticism — is common in ADHD and can be one of the most debilitating aspects of it. Music therapy can offer a space to explore those responses without judgment, develop a better understanding of what triggers them, and build more sustainable ways of relating to yourself when they arise.</p>
-        </div>
-      </li>
-
-      <li class="faq-item">
-        <button class="faq-question" aria-expanded="false">
-          Are sessions available online for clients with ADHD outside Berlin?
-          <span class="faq-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
-          </span>
-        </button>
-        <div class="faq-answer" role="region">
-          <p>Yes. Online sessions are available for English-speaking individuals across Europe and internationally, including the United States.</p>
+          <p>Yes. Online sessions are available for English-speaking clients, and in-person sessions are available in Berlin.</p>
         </div>
       </li>
 
@@ -690,9 +576,7 @@
 
 </main>
 
-<footer>
-  <p>© 2025-2026 Jordan Elias</p>
-</footer>
+{% include footer.html %}
 
 <script src="/js/header.js"></script>
 <script src="/js/faq.js"></script>
