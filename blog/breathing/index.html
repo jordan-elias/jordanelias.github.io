@@ -1,4 +1,8 @@
 ---
+breadcrumbs:
+  - name: "Blog"
+    url: /blog/
+  - name: "Breathing exercises"
 ---
 
 <!DOCTYPE html>
@@ -7,8 +11,11 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <title>Breath Regulation: four guided patterns | Jordan Elias</title>
-  <meta name="description" content="Four guided breathing patterns — 4-7-8, Box, Physiological Sigh, and Resonant — with visual animation and generative soundscape. No login required.">
+  <!-- Umami data analytics tag -->
+  <script defer src="https://cloud.umami.is/script.js" data-website-id="b465c3e2-0fb1-4c36-b5db-6eaf0fe05cb7"></script>
+
+  <title>Guided Breathing Exercises with Sound | Jordan Elias</title>
+  <meta name="description" content="Four guided breathing patterns (4-7-8, box, physiological sigh, resonant) with animation and generative sound. Free, no login. By a music therapist.">
   <meta name="author" content="Jordan Elias">
 
   <meta name="robots" content="index, follow">
@@ -16,30 +23,35 @@
   <meta name="bingbot" content="index, follow">
 
   <link rel="canonical" href="https://jordanelias.de/blog/breathing/">
-
   <link rel="icon" type="image/png" sizes="64x64" href="/images/favicon.png">
 
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="Jordan Elias Music Therapy">
-  <meta property="og:locale" content="en_DE">
+  <meta property="og:locale" content="en_US">
   <meta property="og:url" content="https://jordanelias.de/blog/breathing/">
-  <meta property="og:title" content="Breath Regulation: four guided patterns">
-  <meta property="og:description" content="Four guided breathing patterns — 4-7-8, Box, Physiological Sigh, and Resonant — with visual animation and generative soundscape. No login required.">
+  <meta property="og:title" content="Guided Breathing Exercises with Sound | Jordan Elias">
+  <meta property="og:description" content="Four guided breathing patterns (4-7-8, box, physiological sigh, resonant) with animation and generative sound. Free, no login. By a music therapist.">
   <meta property="og:image" content="https://jordanelias.de/images/hero.jpg">
-  <meta property="og:image:alt" content="Jordan Elias, music therapist">
+  <meta property="og:image:alt" content="Jordan Elias, board-certified music therapist in Berlin">
   <meta property="article:published_time" content="2026-06-25">
-  <meta property="article:author" content="https://jordanelias.de/about/">
-  <meta property="article:section" content="Music Therapy">
-  <meta property="article:tag" content="Breath regulation">
+  <meta property="article:modified_time" content="2026-12-14">
+  <meta property="article:author" content="Jordan Elias">
+  <meta property="article:section" content="Interactive Tools">
+  <meta property="article:tag" content="breathing exercises">
+  <meta property="article:tag" content="music therapy">
 
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Breath Regulation: four guided patterns">
-  <meta name="twitter:description" content="Four guided breathing patterns with visual animation and generative soundscape.">
+  <meta name="twitter:title" content="Guided Breathing Exercises with Sound | Jordan Elias">
+  <meta name="twitter:description" content="Four guided breathing patterns (4-7-8, box, physiological sigh, resonant) with animation and generative sound. Free, no login. By a music therapist.">
   <meta name="twitter:image" content="https://jordanelias.de/images/hero.jpg">
 
-  <meta http-equiv="X-Content-Type-Options" content="nosniff">
-  <meta http-equiv="Referrer-Policy" content="strict-origin-when-cross-origin">
+  <!-- CSP: 'unsafe-inline' scripts are needed for the page's inline <script> block -->
+  <meta http-equiv="Content-Security-Policy"
+  content="default-src 'self'; img-src 'self' data: https:; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; script-src 'self' 'unsafe-inline' https://cloud.umami.is; connect-src 'self' https://gateway.umami.is https://api-gateway.umami.dev https://newsletter.jordanphilipelias.workers.dev; object-src 'none'; base-uri 'self';">
 
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Space+Grotesk:wght@500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/css/styles.css">
 
   <style>
@@ -65,6 +77,8 @@
       padding-top: 2rem;
       overflow: hidden;
     }
+    .page-content h1 { font-size: 2.4rem; margin: 0 0 .4em; }
+    .made-by { margin: 0 0 1.5em; }
     .vertical-title span {
       font-family: var(--font-heading);
       font-size: 1.1rem;
@@ -422,111 +436,53 @@
     }
   </style>
 
- <script type="application/ld+json">
+  <!-- Structured data: shared graph plus this page's article, app and page -->
+  {% capture page_schema %}
 {
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "Person",
-      "@id": "https://jordanelias.de/#person",
-      "name": "Jordan Elias",
-      "honorificSuffix": "MT-BC",
-      "jobTitle": "Board-Certified Music Therapist",
-      "url": "https://jordanelias.de/",
-      "image": "https://jordanelias.de/images/headshot.jpg",
-      "email": "jordanelias@proton.me",
-      "address": { "@type": "PostalAddress", "addressLocality": "Berlin", "postalCode": "12047", "addressCountry": "DE" },
-      "worksFor": { "@id": "https://jordanelias.de/#service" },
-      "alumniOf": [
-        { "@type": "EducationalOrganization", "name": "Freie Universität Berlin", "sameAs": "https://www.fu-berlin.de/" },
-        { "@type": "EducationalOrganization", "name": "Berklee College of Music", "sameAs": "https://www.berklee.edu/" }
-      ],
-      "hasCredential": {
-        "@type": "EducationalOccupationalCredential",
-        "name": "Board Certified Music Therapist (MT-BC)",
-        "credentialCategory": "Professional Certification",
-        "recognizedBy": { "@type": "Organization", "name": "Certification Board for Music Therapists", "url": "https://www.cbmt.org/" }
-      },
-      "knowsAbout": ["Music Therapy","Neurodiversity","Autism","ADHD","Anxiety","Burnout","Emotional Regulation","Neuroscience of Music","Creative Therapy","Trauma-Informed Practice","Music and Neuroplasticity","Queer Affirming Therapy"],
-      "sameAs": ["https://www.instagram.com/music_therapy_berlin/"]
-    },
-    {
-      "@type": "ProfessionalService",
-      "@id": "https://jordanelias.de/#service",
-      "name": "Jordan Elias Music Therapy",
-      "url": "https://jordanelias.de/",
-      "founder": { "@id": "https://jordanelias.de/#person" }
-    },
-    {
-      "@type": "WebSite",
-      "@id": "https://jordanelias.de/#website",
-      "url": "https://jordanelias.de/",
-      "name": "Jordan Elias Music Therapy",
-      "publisher": { "@id": "https://jordanelias.de/#service" }
-    },
-    {
-      "@type": "Blog",
-      "@id": "https://jordanelias.de/blog/#blog",
-      "name": "Jordan Elias Music Therapy Blog",
-      "url": "https://jordanelias.de/blog/",
-      "publisher": { "@id": "https://jordanelias.de/#service" },
-      "inLanguage": "en"
-    },
-    {
-      "@type": "BlogPosting",
-      "@id": "https://jordanelias.de/blog/breathing/#post",
-      "headline": "Breath Regulation: four guided patterns",
-      "description": "Four guided breathing patterns — 4-7-8, Box, Physiological Sigh, and Resonant — with visual animation and generative soundscape.",
-      "url": "https://jordanelias.de/blog/breathing/",
-      "datePublished": "2026-06-25",
-      "dateModified": "2026-06-25",
-      "inLanguage": "en",
-      "author": { "@id": "https://jordanelias.de/#person" },
-      "publisher": { "@id": "https://jordanelias.de/#service" },
-      "image": { "@type": "ImageObject", "url": "https://jordanelias.de/images/hero.jpg" },
-      "isPartOf": { "@id": "https://jordanelias.de/blog/#blog" },
-      "mainEntityOfPage": { "@id": "https://jordanelias.de/blog/breathing/#webpage" },
-      "mentions": { "@id": "https://jordanelias.de/blog/breathing/#app" },
-      "about": [
-        { "@type": "Thing", "name": "Breathwork", "sameAs": "https://en.wikipedia.org/wiki/Breathwork" },
-        { "@type": "Thing", "name": "Autonomic nervous system", "sameAs": "https://en.wikipedia.org/wiki/Autonomic_nervous_system" }
-      ],
-      "keywords": "breathing exercises, breath regulation, 4-7-8, box breathing, physiological sigh, resonant breathing, music therapy, nervous system"
-    },
-    {
-      "@type": "WebApplication",
-      "@id": "https://jordanelias.de/blog/breathing/#app",
-      "name": "Breath Regulation",
-      "url": "https://jordanelias.de/blog/breathing/",
-      "applicationCategory": "HealthApplication",
-      "operatingSystem": "Any (Web Browser)",
-      "isAccessibleForFree": true,
-      "description": "An interactive guided breathing tool offering four patterns — 4-7-8, Box, Physiological Sigh, and Resonant — with inhale/exhale prompts, a timer, visual animation, and a matching generative soundscape.",
-      "creator": { "@id": "https://jordanelias.de/#person" }
-    },
-    {
-      "@type": "WebPage",
-      "@id": "https://jordanelias.de/blog/breathing/#webpage",
-      "url": "https://jordanelias.de/blog/breathing/",
-      "name": "Breath Regulation: four guided patterns | Jordan Elias",
-      "description": "Four guided breathing patterns — 4-7-8, Box, Physiological Sigh, and Resonant — with visual animation and generative soundscape.",
-      "author": { "@id": "https://jordanelias.de/#person" },
-      "primaryImageOfPage": { "@type": "ImageObject", "url": "https://jordanelias.de/images/hero.jpg" },
-      "isPartOf": { "@id": "https://jordanelias.de/#website" }
-    },
-    {
-      "@type": "BreadcrumbList",
-      "@id": "https://jordanelias.de/blog/breathing/#breadcrumb",
-      "itemListElement": [
-        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://jordanelias.de/" },
-        { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://jordanelias.de/blog/" },
-        { "@type": "ListItem", "position": 3, "name": "Breath Regulation", "item": "https://jordanelias.de/blog/breathing/" }
-      ]
-    }
-  ]
+  "@type": "BlogPosting",
+  "@id": "https://jordanelias.de/blog/breathing/#post",
+  "headline": "Guided Breathing Exercises with Sound",
+  "description": "Four guided breathing patterns (4-7-8, box, physiological sigh, resonant) with animation and generative sound. Free, no login. By a music therapist.",
+  "url": "https://jordanelias.de/blog/breathing/",
+  "datePublished": "2026-06-25",
+  "dateModified": "2026-12-14",
+  "inLanguage": "en",
+  "author": { "@id": "https://jordanelias.de/#person" },
+  "publisher": { "@id": "https://jordanelias.de/#service" },
+  "image": { "@type": "ImageObject", "url": "https://jordanelias.de/images/hero.jpg" },
+  "isPartOf": { "@id": "https://jordanelias.de/blog/#blog" },
+  "mainEntityOfPage": { "@id": "https://jordanelias.de/blog/breathing/#webpage" },
+  "mentions": { "@id": "https://jordanelias.de/blog/breathing/#app" },
+  "about": [
+    { "@type": "Thing", "name": "Breathwork", "sameAs": "https://en.wikipedia.org/wiki/Breathwork" },
+    { "@type": "Thing", "name": "Autonomic nervous system", "sameAs": "https://en.wikipedia.org/wiki/Autonomic_nervous_system" }
+  ],
+  "keywords": "breathing exercises, guided breathing, 4-7-8, box breathing, physiological sigh, resonant breathing, music therapy"
+},
+{
+  "@type": "WebApplication",
+  "@id": "https://jordanelias.de/blog/breathing/#app",
+  "name": "Guided breathing exercises with sound",
+  "url": "https://jordanelias.de/blog/breathing/",
+  "applicationCategory": "LifestyleApplication",
+  "operatingSystem": "Any (web browser)",
+  "isAccessibleForFree": true,
+  "description": "An interactive guided breathing tool with four patterns (4-7-8, box, physiological sigh and resonant), a timer, visual animation and a matching generative soundscape.",
+  "creator": { "@id": "https://jordanelias.de/#person" }
+},
+{
+  "@type": "WebPage",
+  "@id": "https://jordanelias.de/blog/breathing/#webpage",
+  "url": "https://jordanelias.de/blog/breathing/",
+  "name": "Guided Breathing Exercises with Sound | Jordan Elias",
+  "description": "Four guided breathing patterns (4-7-8, box, physiological sigh, resonant) with animation and generative sound. Free, no login. By a music therapist.",
+  "dateModified": "2026-12-14",
+  "inLanguage": "en",
+  "primaryImageOfPage": { "@type": "ImageObject", "url": "https://jordanelias.de/images/hero.jpg" },
+  "isPartOf": { "@id": "https://jordanelias.de/#website" }
 }
-</script>
-  
+  {% endcapture %}
+  {% include schema.html extra=page_schema %}
 </head>
 
 <body>
@@ -535,9 +491,9 @@
 
 <div class="page-wrap">
 
-  <h1 class="vertical-title" aria-hidden="true">
+  <div class="vertical-title" aria-hidden="true">
     <span>Breathing Exercises</span>
-  </h1>
+  </div>
 
   <main class="page-content">
   <article>
@@ -553,22 +509,22 @@
           <button class="pb" data-p="478" onclick="selectPattern('478',this)">
             <span class="pname">4–7–8 Breath</span>
             <span class="ptiming">Inhale 4 · Hold 7 · Exhale 8</span>
-            <span class="pdesc">Extended exhale activates the parasympathetic nervous system. 8 breaths · ~4 min.</span>
+            <span class="pdesc">A long exhale that many people find settling. 8 breaths · ~4 min.</span>
           </button>
           <button class="pb" data-p="box" onclick="selectPattern('box',this)">
             <span class="pname">Box Breathing</span>
             <span class="ptiming">Inhale 4 · Hold 4 · Exhale 4 · Hold 4</span>
-            <span class="pdesc">Symmetric four-phase cycle used for nervous system regulation. 10 breaths · ~3 min.</span>
+            <span class="pdesc">An even four-part cycle that gives attention a steady shape. 10 breaths · ~3 min.</span>
           </button>
           <button class="pb" data-p="physiological" onclick="selectPattern('physiological',this)">
             <span class="pname">Physiological Sigh</span>
             <span class="ptiming">Double inhale · Long exhale</span>
-            <span class="pdesc">Two-part inhale followed by extended exhale rapidly down-regulates stress. 10 breaths · ~3 min.</span>
+            <span class="pdesc">Two-part inhale followed by a long exhale, a quick reset. 10 breaths · ~3 min.</span>
           </button>
           <button class="pb" data-p="resonant" onclick="selectPattern('resonant',this)">
             <span class="pname">Resonant Breathing</span>
             <span class="ptiming">Inhale 5 · Exhale 5</span>
-            <span class="pdesc">~6 cycles per minute synchronises heart rate variability. 18 breaths · ~3 min.</span>
+            <span class="pdesc">About 6 breaths a minute, a pace studied in heart rate variability research. 18 breaths · ~3 min.</span>
           </button>
         </div>
 
@@ -616,37 +572,38 @@
          ARTICLE COPY
     ══════════════════════════════════════ -->
     <section>
-      <h2>Breath regulation</h2>
+      <h1>Guided breathing exercises with sound</h1>
       <p class="post-meta"><time datetime="2026-06-25">June 25, 2026</time></p>
-      <p>Written by Jordan Elias, MT-BC</p>
       <p class="post-intro">
-        Voluntary breath control is one of the few levers we can pull in real time on the autonomic nervous system. Each pattern here works through a distinct physiological mechanism. The circle and sound will guide you — no counting required.
+        Breath is one of the few body processes we can steer on purpose, and it is closely tied to the autonomic nervous system. Choose one of four patterns above, press Begin, and follow the circle and the sound. No counting is needed.
       </p>
+      <p class="made-by">Made by <a href="/about/">Jordan Elias</a>, a board-certified <a href="/music-therapy/">music therapist</a> in Berlin.</p>
+      <p>These are relaxation exercises, not medical treatment. If you feel dizzy or unwell, stop and breathe normally. If you have a breathing or heart condition, check with your doctor first.</p>
     </section>
 
     <section>
       <h2>How these patterns work</h2>
 
-      <p>Every pattern here is drawn from clinical and research contexts where breath control has been shown to influence the balance between sympathetic (activating) and parasympathetic (calming) responses.</p>
+      <p>These patterns come from research and practice around breath control, where slower breathing is linked to changes in the balance between sympathetic (activating) and parasympathetic (settling) activity. The evidence varies from pattern to pattern, and individual experience varies too.</p>
 
       <div class="lab-exercise">
         <h3>4–7–8 breath</h3>
-        <p>The extended exhale and breath retention increase vagal tone — the activity of the vagus nerve, which mediates parasympathetic responses. A long exhale slows the heart rate; holding after exhale prolongs that state and shifts the nervous system away from stress arousal.</p>
+        <p>Long exhales are linked to vagal tone, the activity of the vagus nerve, which supports parasympathetic responses. A long exhale tends to slow the heart rate, and many people find that the pauses help them let go of tension.</p>
       </div>
 
       <div class="lab-exercise">
         <h3>box breathing</h3>
-        <p>The symmetric four-phase structure keeps the breath under deliberate cognitive control throughout each cycle. This pattern is used in high-performance and clinical settings for sustained regulation, partly because the attentional demand of holding a symmetric structure leaves limited bandwidth for rumination.</p>
+        <p>The even four-phase structure keeps attention on the breath throughout each cycle. It is popular with athletes, performers and many others who want a steady rhythm, and many people find that following an even pattern gives a busy mind something simple to hold.</p>
       </div>
 
       <div class="lab-exercise">
         <h3>physiological sigh</h3>
-        <p>The double inhale — a second short breath layered on top of the first — recruits collapsed alveoli, the tiny air sacs in the lungs, and temporarily maximises lung volume. The subsequent long exhale offloads carbon dioxide more completely than a normal breath, rapidly shifting blood gas ratios toward relaxation. Research from the Huberman Lab found this pattern to be among the fastest-acting breath interventions for acute stress.</p>
+        <p>The double inhale — a second short breath layered on top of the first — is thought to reopen collapsed alveoli, the tiny air sacs in the lungs, and temporarily increase lung volume. The long exhale then releases carbon dioxide more completely than a normal breath. A 2023 randomised study (Balban et al., Cell Reports Medicine) found that five minutes a day of cyclic sighing was associated with improved mood, but this is early research and individual experience varies.</p>
       </div>
 
       <div class="lab-exercise">
         <h3>resonant breathing</h3>
-        <p>At approximately six breath cycles per minute, respiratory rhythm aligns with the natural oscillation frequency of heart rate variability. This synchronisation — sometimes called cardiac-respiratory resonance — is associated with measurable coherence between the cardiovascular and respiratory systems, and with increases in HRV that are considered markers of parasympathetic activity.</p>
+        <p>At approximately six breath cycles per minute, respiratory rhythm aligns with the natural oscillation frequency of heart rate variability. This pattern, sometimes called resonant or coherent breathing, is studied in heart rate variability research, where it is associated with greater coherence between the heart and the breath.</p>
       </div>
 
       <div class="physics-chain">
@@ -658,9 +615,7 @@
         <span class="chain-arrow">→</span>
         <span class="chain-step">heart rate</span>
         <span class="chain-arrow">→</span>
-        <span class="chain-step">arousal state</span>
-        <span class="chain-arrow">→</span>
-        <span class="chain-step">felt experience</span>
+        <span class="chain-step">how you feel</span>
       </div>
     </section>
 
@@ -669,7 +624,7 @@
 
       <p>Each session generates a unique soundscape built from sine wave oscillators tuned to a fundamental frequency and its harmonics. The sound follows the shape of the breath: harmonic richness and filter brightness expand on inhale and contract on exhale. A sub-drone holds the low register throughout. A noise texture layers briefly onto each inhalation.</p>
 
-      <p>The sound is designed to entrain the body gently rather than instruct it consciously. You do not need to track the pattern actively; the animation and sound carry it. Headphones are recommended.</p>
+      <p>The sound is there to carry the rhythm so you do not have to count. You can follow the animation and sound without tracking the pattern actively. Headphones are recommended.</p>
 
       <p>If you are working with sound perception or embodied listening more deliberately, the <a href="/blog/timbre-lab/">Timbre Lab</a> offers a more granular exploration of how overtone structure shapes what we hear and feel.</p>
     </section>
@@ -679,12 +634,12 @@
 
       <p>What is there to say about the importance of breath? Not only is it fundamental to living it is fundamental to music. Musicians regulate breath to shape phrase, dynamics, and tone. Singers, wind players, and percussionists all work with the breath as a primary instrument. Breath is a point of contact between voluntary control and the involuntary systems that govern arousal, emotion, and physical sensation.</p>
 
-      <p>Breathing exercises can be an easy way of settling into the body before any active music-making begins, during a moment of stress or disregulation, or as a meditation.</p>
+      <p>Breathing exercises can be an easy way of settling into the body before music-making begins, in a stressful moment, or as a short meditation.</p>
 
-      <p>Explore more tools for sound, perception, and experimental music like <a href="/blog/timbre-lab/">timbre lab</a>, <a href="/blog/sequencer/">a free step sequencer</a>, <a href="/blog/ear-training/">ear training exercises</a>, <a href="/blog/generative-music/">generative systems</a>, and the <a href="/blog/indeterminacy-in-music-and-life/">indeterminacy post</a> exploring the role of uncertainty in our lives.</p>
+      <p>Explore more tools for sound, perception, and experimental music like <a href="/blog/timbre-lab/">timbre lab</a>, <a href="/blog/binaural-beats-generator/">binaural beats generator</a>, <a href="/blog/sequencer/">a free step sequencer</a>, <a href="/blog/ear-training/">ear training exercises</a>, <a href="/blog/generative-music/">generative systems</a>, and the <a href="/blog/indeterminacy-in-music-and-life/">indeterminacy post</a> exploring the role of uncertainty in our lives.</p>
 
       
-      <p>If you are curious about working with breath, sound, and regulation in a music therapy context, I work with individuals navigating anxiety, burnout, and chronic illness. No musical experience is required.</p>
+      <p>If you are curious about working with breath and sound in music therapy, I work with adults in Berlin and online, including people carrying anxiety and burnout. See <a href="/music-therapy/anxiety/">music therapy for anxiety</a>. No musical experience is required, and sessions are not a medical treatment.</p>
 
       <div class="cta-wrap">
         <a href="/contact/" class="cta-btn">Book an intro call</a>
@@ -698,15 +653,110 @@
       </ul>
     </section>
 
+    <section id="newsletter" class="newsletter" aria-labelledby="newsletter-title">
+      <h2 id="newsletter-title">Get new tools by email</h2>
+      <p>Join the newsletter to get updates about new online tools and resources. I also occasionally send articles and events in Berlin. Unsubscribe anytime.</p>
+
+      <form id="newsletter-form" class="newsletter__form" method="post" novalidate>
+        <label for="newsletter-email" class="newsletter__sr">Email address</label>
+        <input id="newsletter-email" name="email" type="email" inputmode="email" autocomplete="email" placeholder="you@example.com" maxlength="254" required />
+
+        <!-- Honeypot: hidden from real visitors, bots tend to fill it in. -->
+        <div class="newsletter__hp" aria-hidden="true">
+          <label>Website <input type="text" name="website" tabindex="-1" autocomplete="off" /></label>
+        </div>
+
+        <label class="newsletter__consent">
+          <input id="newsletter-consent" name="consent" type="checkbox" required />
+          <span>
+            I agree to receive occasional email updates from Jordan Elias and understand
+            I can unsubscribe at any time.
+          </span>
+        </label>
+
+        <button id="newsletter-submit" class="cta-btn" type="submit">Subscribe</button>
+        <p id="newsletter-status" class="newsletter__status" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+
+    <style>
+
+  /* Keeps the heading visible below the fixed 64px header when linking to #newsletter */
+  .newsletter { scroll-margin-top: 88px; }
+  /* Uses the site's own variables (--bg, --text, --accent-hover) from your stylesheet. */
+  .newsletter__form { display: grid; gap: 1rem; max-width: 32rem; }
+
+  /* Email field: page background, text-coloured border, square corners */
+  .newsletter__form input[type="email"] {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 0.6em 0.8em;
+    font-family: 'Inter', sans-serif;
+    font-size: 1rem;
+    color: var(--text);
+    background-color: var(--bg);
+    border: 2px solid var(--text);
+    border-radius: 0;
+    -webkit-appearance: none;
+    appearance: none;
+  }
+  .newsletter__form input[type="email"]::placeholder { color: var(--text); opacity: 0.6; }
+  .newsletter__form input[type="email"]:-webkit-autofill {
+    -webkit-box-shadow: 0 0 0 1000px var(--bg) inset;
+    -webkit-text-fill-color: var(--text);
+    caret-color: var(--text);
+  }
+
+  /* Checkbox: square, page background, text-coloured border and check mark */
+  .newsletter__consent { display: flex; gap: 0.7rem; align-items: flex-start; cursor: pointer; }
+  .newsletter__consent input[type="checkbox"] {
+    -webkit-appearance: none;
+    appearance: none;
+    flex-shrink: 0;
+    display: grid;
+    place-content: center;
+    width: 1.35rem;
+    height: 1.35rem;
+    margin: 0.2rem 0 0;
+    background-color: var(--bg);
+    border: 2px solid var(--text);
+    border-radius: 0;
+    cursor: pointer;
+  }
+  .newsletter__consent input[type="checkbox"]::after {
+    content: "";
+    width: 0.7rem;
+    height: 0.7rem;
+    background-color: var(--text);
+    clip-path: polygon(14% 44%, 0 65%, 50% 100%, 100% 16%, 80% 0%, 43% 62%);
+    transform: scale(0);
+  }
+  .newsletter__consent input[type="checkbox"]:checked::after { transform: scale(1); }
+
+  .newsletter__form input:focus-visible { outline: 2px solid var(--accent-hover); outline-offset: 2px; }
+
+  /* Button: styled by the site's .cta-btn class, so only layout and disabled state here */
+  .newsletter__form button { justify-self: start; }
+  .newsletter__form button:disabled { opacity: 0.6; cursor: progress; }
+
+  /* Status text: same colour as the rest of the text */
+  .newsletter__status { min-height: 1.6em; margin: 0; color: var(--text); }
+
+  .newsletter__hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+  .newsletter__sr {
+    position: absolute; width: 1px; height: 1px; overflow: hidden;
+    clip: rect(0 0 0 0); white-space: nowrap;
+  }
+</style>
+
   </article>
   </main>
 </div>
 
-<footer>
-  <p>© 2025–2026 Jordan Elias</p>
-</footer>
+{% include footer.html %}
 
 <script src="/js/header.js"></script>
+<script src="/js/newsletter.js" defer></script>
 
 <script>
 // ─────────────────────────────────────────────────────────
