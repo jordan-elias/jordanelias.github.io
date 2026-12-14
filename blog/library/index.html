@@ -1,4 +1,8 @@
 ---
+breadcrumbs:
+  - name: "Blog"
+    url: /blog/
+  - name: "Resource library"
 ---
 
 <!DOCTYPE html>
@@ -9,8 +13,8 @@
   <!-- Umami data analytics tag -->
   <script defer src="https://cloud.umami.is/script.js" data-website-id="b465c3e2-0fb1-4c36-b5db-6eaf0fe05cb7"></script>
 
-  <title>Resource Library</title>
-  <meta name="description" content="A curated collection of freely accessible resources for exploring sound, listening, creativity, regulation, and wellbeing. Updated regularly.">
+  <title>Free Sound, Music and Wellbeing Resources | Jordan Elias</title>
+  <meta name="description" content="A curated list of free tools, sound libraries, books, courses and community resources on sound, listening, creativity and neurodiversity.">
   <meta name="author" content="Jordan Elias">
 
   <!-- SEARCH & AI DISCOVERY -->
@@ -27,42 +31,30 @@
   <!-- OPEN GRAPH -->
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="Jordan Elias Music Therapy">
-  <meta property="og:locale" content="en_DE">
+  <meta property="og:locale" content="en_US">
   <meta property="og:url" content="https://jordanelias.de/blog/library/">
-  <meta property="og:title" content="Resource Library">
-  <meta property="og:description" content="A curated collection of freely accessible resources for exploring sound, listening, creativity, regulation, and wellbeing. Updated regularly.">
+  <meta property="og:title" content="Free Sound, Music and Wellbeing Resources | Jordan Elias">
+  <meta property="og:description" content="A curated list of free tools, sound libraries, books, courses and community resources on sound, listening, creativity and neurodiversity.">
   <meta property="og:image" content="https://jordanelias.de/images/hero.jpg">
-  <meta property="og:image:alt" content="Jordan Elias, music therapist">
+  <meta property="og:image:alt" content="Jordan Elias, board-certified music therapist in Berlin">
   <meta property="article:published_time" content="2026-02-18">
-  <meta property="article:author" content="https://jordanelias.de/about/">
-  <meta property="article:section" content="Music Therapy">
-  <meta property="article:tag" content="Music and mental health resources">
+  <meta property="article:modified_time" content="2026-06-23">
+  <meta property="article:author" content="Jordan Elias">
+  <meta property="article:section" content="Resources">
 
   <!-- TWITTER/X CARD -->
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Resource Library">
-  <meta name="twitter:description" content="A curated collection of freely accessible resources for exploring sound, listening, creativity, regulation, and wellbeing. Updated regularly.">
+  <meta name="twitter:title" content="Free Sound, Music and Wellbeing Resources | Jordan Elias">
+  <meta name="twitter:description" content="A curated list of free tools, sound libraries, books, courses and community resources on sound, listening, creativity and neurodiversity.">
   <meta name="twitter:image" content="https://jordanelias.de/images/hero.jpg">
 
   <!-- SECURITY -->
   <meta http-equiv="Content-Security-Policy"
-  content="
-    default-src 'self';
-    img-src 'self' data: https:;
-    style-src 'self' 'unsafe-inline' https://fonts.googleapis.com;
-    font-src 'self' https://fonts.gstatic.com;
-    script-src 'self' https://cloud.umami.is;
-    connect-src 'self' https://api-gateway.umami.dev;
-    frame-src https://complicated.life;
-    object-src 'none';
-    base-uri 'self';
-    frame-ancestors 'none';
-  ">
-  <meta http-equiv="X-Content-Type-Options" content="nosniff">
-  <meta http-equiv="Referrer-Policy" content="strict-origin-when-cross-origin">
-  <meta http-equiv="Permissions-Policy" content="camera=(), microphone=(), geolocation=()">
+  content="default-src 'self'; img-src 'self' data: https:; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; script-src 'self' https://cloud.umami.is; connect-src 'self' https://gateway.umami.is https://api-gateway.umami.dev; object-src 'none'; base-uri 'self';">
 
   <!-- FONTS -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Space+Grotesk:wght@500;600&display=swap" rel="stylesheet">
   <!-- MAIN STYLESHEET -->
   <link rel="stylesheet" href="/css/styles.css">
@@ -98,6 +90,10 @@
       padding-top: 2rem;
       overflow: hidden;
     }
+    .page-content h1 { font-size: 2.4rem; margin: 0 0 .4em; }
+    .made-by { margin: 0 0 1.5em; }
+    .toc { margin: 0 0 1em; }
+    .toc a { white-space: nowrap; }
     .vertical-title span {
       font-family: 'Space Grotesk', sans-serif;
       font-size: 1.1rem;
@@ -147,85 +143,25 @@
 
     </style>
 
-  <!-- STRUCTURED DATA -->
-<script type="application/ld+json">
+  <!-- Structured data: shared graph plus this page -->
+  {% capture page_schema %}
 {
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "Person",
-      "@id": "https://jordanelias.de/#person",
-      "name": "Jordan Elias",
-      "honorificSuffix": "MT-BC",
-      "jobTitle": "Board-Certified Music Therapist",
-      "url": "https://jordanelias.de/",
-      "image": "https://jordanelias.de/images/headshot.jpg",
-      "email": "jordanelias@proton.me",
-      "address": { "@type": "PostalAddress", "addressLocality": "Berlin", "postalCode": "12047", "addressCountry": "DE" },
-      "worksFor": { "@id": "https://jordanelias.de/#service" },
-      "alumniOf": [
-        { "@type": "EducationalOrganization", "name": "Freie Universität Berlin", "sameAs": "https://www.fu-berlin.de/" },
-        { "@type": "EducationalOrganization", "name": "Berklee College of Music", "sameAs": "https://www.berklee.edu/" }
-      ],
-      "hasCredential": {
-        "@type": "EducationalOccupationalCredential",
-        "name": "Board Certified Music Therapist (MT-BC)",
-        "credentialCategory": "Professional Certification",
-        "recognizedBy": { "@type": "Organization", "name": "Certification Board for Music Therapists", "url": "https://www.cbmt.org/" }
-      },
-      "knowsAbout": ["Music Therapy","Neurodiversity","Autism","ADHD","Anxiety","Burnout","Emotional Regulation","Neuroscience of Music","Creative Therapy","Trauma-Informed Practice","Music and Neuroplasticity","Queer Affirming Therapy"],
-      "sameAs": ["https://www.instagram.com/music_therapy_berlin/"]
-    },
-    {
-      "@type": "ProfessionalService",
-      "@id": "https://jordanelias.de/#service",
-      "name": "Jordan Elias Music Therapy",
-      "url": "https://jordanelias.de/",
-      "founder": { "@id": "https://jordanelias.de/#person" }
-    },
-    {
-      "@type": "WebSite",
-      "@id": "https://jordanelias.de/#website",
-      "url": "https://jordanelias.de/",
-      "name": "Jordan Elias Music Therapy",
-      "publisher": { "@id": "https://jordanelias.de/#service" }
-    },
-    {
-      "@type": "Blog",
-      "@id": "https://jordanelias.de/blog/#blog",
-      "name": "Jordan Elias Music Therapy Blog",
-      "url": "https://jordanelias.de/blog/",
-      "publisher": { "@id": "https://jordanelias.de/#service" },
-      "inLanguage": "en"
-    },
-    {
-      "@type": "CollectionPage",
-      "@id": "https://jordanelias.de/blog/library/#webpage",
-      "url": "https://jordanelias.de/blog/library/",
-      "name": "Resource Library | Jordan Elias",
-      "description": "A curated collection of freely accessible resources for exploring sound, listening, creativity, regulation, and wellbeing. Updated regularly.",
-      "inLanguage": "en",
-      "datePublished": "2026-06-23",
-      "dateModified": "2026-06-23",
-      "author": { "@id": "https://jordanelias.de/#person" },
-      "publisher": { "@id": "https://jordanelias.de/#service" },
-      "primaryImageOfPage": { "@type": "ImageObject", "url": "https://jordanelias.de/images/hero.jpg" },
-      "isPartOf": { "@id": "https://jordanelias.de/#website" },
-      "keywords": "music resources, sound and listening, creativity, emotional regulation, wellbeing, music therapy resources, mental health tools"
-    },
-    {
-      "@type": "BreadcrumbList",
-      "@id": "https://jordanelias.de/blog/library/#breadcrumb",
-      "itemListElement": [
-        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://jordanelias.de/" },
-        { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://jordanelias.de/blog/" },
-        { "@type": "ListItem", "position": 3, "name": "Resource Library", "item": "https://jordanelias.de/blog/library/" }
-      ]
-    }
-  ]
+  "@type": "CollectionPage",
+  "@id": "https://jordanelias.de/blog/library/#webpage",
+  "url": "https://jordanelias.de/blog/library/",
+  "name": "Free Sound, Music and Wellbeing Resources | Jordan Elias",
+  "description": "A curated list of free tools, sound libraries, books, courses and community resources on sound, listening, creativity and neurodiversity.",
+  "inLanguage": "en",
+  "datePublished": "2026-02-18",
+  "dateModified": "2026-06-23",
+  "author": { "@id": "https://jordanelias.de/#person" },
+  "publisher": { "@id": "https://jordanelias.de/#service" },
+  "primaryImageOfPage": { "@type": "ImageObject", "url": "https://jordanelias.de/images/hero.jpg" },
+  "isPartOf": { "@id": "https://jordanelias.de/blog/#blog" },
+  "keywords": "free music resources, sound libraries, listening, creativity, neurodiversity resources, music therapy resources"
 }
-</script>
-  
+  {% endcapture %}
+  {% include schema.html extra=page_schema %}
 </head>
 
 <body>
@@ -234,9 +170,9 @@
 
 <div class="page-wrap">
 
-  <h1 class="vertical-title" aria-hidden="true">
+  <div class="vertical-title" aria-hidden="true">
     <span>Resource Library</span>
-  </h1>
+  </div>
 
   <main class="page-content">
 
@@ -247,13 +183,15 @@
     <section>
       
 
+      <h1>Free resources for sound, listening and wellbeing</h1>
       <p class="post-intro">
-        A curated collection of freely accessible resources for exploring sound, listening, creativity, regulation, and wellbeing.
+        A curated collection of freely accessible tools, sound libraries, books, courses and community resources for exploring sound, listening, creativity and wellbeing.
       </p>
+      <p class="made-by">Curated by <a href="/about/">Jordan Elias</a>, a board-certified <a href="/music-therapy/">music therapist</a> in Berlin. Jump to: <a href="#tools">Free music and audio tools</a> · <a href="#sound">Sound libraries</a> · <a href="#radio">Internet radio and music discovery</a> · <a href="#books-open">Books: open access</a> · <a href="#books-library">Books: find in your local library</a> · <a href="#listening">Listening and experimental audio</a> · <a href="#film">Film, video art and moving image</a> · <a href="#courses">Free courses and learning</a> · <a href="#mental-health">Mental health and self-regulation</a> · <a href="#gender">Gender and identity</a> · <a href="#neurodiversity">Neurodiversity</a> · <a href="#publications">Independent publications</a>.</p>
     </section>
 
 
-    <h2>Free music &amp; audio tools</h2>
+    <h2 id="tools">Free music and audio tools</h2>
           
     <p>
       <a href="https://www.audacityteam.org/" target="_blank" rel="noopener noreferrer">Audacity</a> - Free, open-source audio recording and editing software. Cross-platform.
@@ -286,7 +224,7 @@
 
     
 
-    <h2>Sound Libraries</h2>
+    <h2 id="sound">Sound libraries</h2>
 
 <p>
   <a href="https://freesound.org/" target="_blank" rel="noopener noreferrer">Freesound</a> - Community sound library with hundreds of thousands of Creative Commons audio samples.
@@ -308,7 +246,7 @@
   <a href="https://www.wildsanctuary.com/" target="_blank" rel="noopener noreferrer">Wild Sanctuary</a> - Nature sound archives and soundscape ecology research by Bernie Krause.
 </p>
 
-<h2>Internet Radio &amp; Music Discovery</h2>
+<h2 id="radio">Internet radio and music discovery</h2>
 
 <p>
   <a href="https://www.nts.live/" target="_blank" rel="noopener noreferrer">NTS Radio</a> - A global radio platform broadcasting music from over 50 cities around the globe, live 24/7.
@@ -339,7 +277,7 @@
 
 
 
-<h2>Books — Open Access</h2>
+<h2 id="books-open">Books: open access</h2>
 
 <h3>Perception &amp; Aesthetics</h3>
 
@@ -398,7 +336,7 @@
 </p>
 
 
-<h2>Books — Find in Your Local Library</h2>
+<h2 id="books-library">Books: find in your local library</h2>
 
 <p>
   <a href="https://www.worldcat.org/search?q=Unmasking+Autism+Devon+Price" target="_blank" rel="noopener noreferrer">Unmasking Autism</a> - Devon Price.
@@ -436,7 +374,7 @@
   <a href="https://www.worldcat.org/search?q=Interaction+of+Color+Josef+Albers" target="_blank" rel="noopener noreferrer">Interaction of Color</a> - Josef Albers.
 </p>
 
-<h2>Listening &amp; Experimental Audio</h2>
+<h2 id="listening">Listening and experimental audio</h2>
 
 <p>
   <a href="https://ubu.com/sound/" target="_blank" rel="noopener noreferrer">UbuWeb — Sound</a> - Archive of experimental and avant-garde audio: Cage, Oliveros, Xenakis, Nono, and hundreds more.
@@ -455,7 +393,7 @@
 </p>
 
 
-<h2>Film, Video Art &amp; Moving Image</h2>
+<h2 id="film">Film, video art and moving image</h2>
 
 <p>
   <a href="https://ubu.com/film/" target="_blank" rel="noopener noreferrer">UbuWeb — Film</a> - Experimental film and video art archive. Hundreds of works freely available to stream.
@@ -473,7 +411,7 @@
   <a href="https://lightcone.org/en" target="_blank" rel="noopener noreferrer">Light Cone</a> - Experimental film distribution and archive based in Paris.
 </p>
 
-<h2>Free Courses &amp; Learning</h2>
+<h2 id="courses">Free courses and learning</h2>
 
 <p>
   <a href="https://www.coursera.org/learn/audio-signal-processing" target="_blank" rel="noopener noreferrer">Audio Signal Processing — Coursera</a> - Free audit available. Covers spectral analysis, filtering, and synthesis.
@@ -488,7 +426,9 @@
 </p>
 
 
-<h2>Mental Health &amp; Self-Regulation</h2>
+<h2 id="mental-health">Mental health and self-regulation</h2>
+
+<p>These are self-help and educational resources, not a substitute for professional care. In an emergency in Germany, call 112. For someone to talk to at any hour, the Telefonseelsorge is free on 0800 111 0 111 or 0800 111 0 222.</p>
 
 <p>
   <a href="https://www.cci.health.wa.gov.au/Resources/Looking-After-Yourself" target="_blank" rel="noopener noreferrer">Centre for Clinical Interventions — Self-help Resources</a> - Evidence-based self-help worksheets covering anxiety, mood, perfectionism, and more. Free to download.
@@ -499,7 +439,7 @@
 </p>
 
 
-<h2>Gender &amp; Identity</h2>
+<h2 id="gender">Gender and identity</h2>
 
 <p>
   <a href="https://genderdysphoria.fyi/" target="_blank" rel="noopener noreferrer">The Gender Dysphoria Bible</a> - Comprehensive educational resource on gender dysphoria and trans experiences.
@@ -510,7 +450,7 @@
 </p>
 
 <p>
-  <a href="https://www.thetrevorproject.org/resources/" target="_blank" rel="noopener noreferrer">The Trevor Project — Resources</a> - Crisis support and educational LGBTQ+ resources, focused on young people.
+  <a href="https://www.thetrevorproject.org/resources/" target="_blank" rel="noopener noreferrer">The Trevor Project — Resources</a> - Crisis support and educational LGBTQ+ resources, based in the US and focused on young people.
 </p>
 
 <p>
@@ -521,7 +461,7 @@
   <a href="https://transreads.org/wp-content/uploads/2022/02/2022-02-08_6202a3228bf3f_TheQueerandTransgenderResilienceWorkbookSkillsforNavigatingSexualOrientationandGenderExpressionbyAnnelieseSinghz-lib.org_.pdf" target="_blank" rel="noopener noreferrer">The Queer Transgender Resilience Workbook</a> - Skills for navigating sexual orientation and gender expression.
 </p>
 
-<h2>Neurodiversity</h2>
+<h2 id="neurodiversity">Neurodiversity</h2>
 
 <p>
   <a href="https://neurodiversity.fandom.com" target="_blank" rel="noopener noreferrer">Neurodiversity Wiki</a> - Accessible information about neurodiversity topics.
@@ -540,7 +480,7 @@
 </p>
 
 
-<h2>Independent Publications</h2>
+<h2 id="publications">Independent publications</h2>
 
 <p>
   <a href="https://thequietus.com/" target="_blank" rel="noopener noreferrer">The Quietus</a> - Independent music and culture magazine. Strong coverage of experimental and underground music.
@@ -557,7 +497,7 @@
 <p> <a href="https://neuroclastic.com/" target="_blank" rel="noopener noreferrer">Neuroclastic</a> - Publication offering lived-experience perspectives, critical writing, and advocacy focused on autism and neurodivergent communities. 
 </p>
 
-<h2>Get in Touch</h2>
+<h2 id="suggest">Suggest a resource</h2>
 <p>
   If there is a resource you want to see added to this list, get in touch at
       <strong><a href="mailto:jordanelias@proton.me">jordanelias@proton.me</a></strong>.
@@ -571,9 +511,7 @@
 
 </div>
 
-<footer>
-  <p>© 2025-2026 Jordan Elias</p>
-</footer>
+{% include footer.html %}
 
   <script src="/js/header.js"></script>
 
