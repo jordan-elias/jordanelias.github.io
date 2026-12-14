@@ -1,4 +1,6 @@
 ---
+breadcrumbs:
+  - name: "About"
 ---
 
 <!DOCTYPE html>
@@ -9,8 +11,8 @@
   <!-- Umami data analytics tag -->
   <script defer src="https://cloud.umami.is/script.js" data-website-id="b465c3e2-0fb1-4c36-b5db-6eaf0fe05cb7"></script>
 
-  <title>About Jordan Elias | Music Therapist, MT-BC, MSc</title>
-  <meta name="description" content="Meet Jordan Elias, a Berlin-based board-certified music therapist with a background in cognitive neuroscience, clinical practice and experimental music.">
+  <title>About Jordan Elias | Music Therapist</title>
+  <meta name="description" content="Jordan Elias is a board-certified music therapist in Berlin and online, with a background in cognitive neuroscience and experimental music.">
   <meta name="author" content="Jordan Elias">
 
   <!-- SEARCH & AI DISCOVERY -->
@@ -26,196 +28,123 @@
 
   <!-- OPEN GRAPH -->
   <meta property="og:type" content="profile">
+  <meta property="profile:first_name" content="Jordan">
+  <meta property="profile:last_name" content="Elias">
   <meta property="og:site_name" content="Jordan Elias Music Therapy">
-  <meta property="og:locale" content="en_DE">
+  <meta property="og:locale" content="en_US">
   <meta property="og:url" content="https://jordanelias.de/about/">
-  <meta property="og:title" content="About Jordan Elias | Board-Certified Music Therapist">
-  <meta property="og:description" content="Jordan Elias is a board-certified music therapist working with musicians, creative professionals, and neurodivergent adults, in Berlin and online.">
+  <meta property="og:title" content="About Jordan Elias | Music Therapist">
+  <meta property="og:description" content="Jordan Elias is a board-certified music therapist in Berlin and online, with a background in cognitive neuroscience and experimental music.">
   <meta property="og:image" content="https://jordanelias.de/images/headshot.jpg">
-  <meta property="og:image:alt" content="Jordan Elias — Board-Certified Music Therapist in Berlin">
+  <meta property="og:image:alt" content="Jordan Elias, board-certified music therapist in Berlin">
 
   <!-- TWITTER/X CARD -->
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="About Jordan Elias | Board-Certified Music Therapist">
-  <meta name="twitter:description" content="Jordan Elias is a board-certified music therapist working with musicians, creative professionals, and neurodivergent adults, in Berlin and online.">
+  <meta name="twitter:title" content="About Jordan Elias | Music Therapist">
+  <meta name="twitter:description" content="Jordan Elias is a board-certified music therapist in Berlin and online, with a background in cognitive neuroscience and experimental music.">
   <meta name="twitter:image" content="https://jordanelias.de/images/headshot.jpg">
 
+  <!-- SECURITY -->
+  <meta http-equiv="Content-Security-Policy"
+  content="
+    default-src 'self';
+    img-src 'self' data: https:;
+    style-src 'self' 'unsafe-inline' https://fonts.googleapis.com;
+    font-src 'self' https://fonts.gstatic.com;
+    script-src 'self' https://cloud.umami.is;
+    connect-src 'self' https://gateway.umami.is https://api-gateway.umami.dev;
+    frame-src https://complicated.life;
+    object-src 'none';
+    base-uri 'self';
+  ">
+
   <!-- FONTS -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Space+Grotesk:wght@500;600&display=swap" rel="stylesheet">
 
   <!-- MAIN STYLESHEET -->
   <link rel="stylesheet" href="/css/styles.css">
 
-
-<meta http-equiv="Content-Security-Policy"
-content="
-default-src 'self';
-img-src 'self' data: https:;
-style-src 'self' 'unsafe-inline' https://fonts.googleapis.com;
-font-src 'self' https://fonts.gstatic.com;
-script-src 'self' https://analytics.umami.is https://cdn.credly.com;
-connect-src 'self' https://api-gateway.umami.dev;
-frame-src https://complicated.life https://www.credly.com;
-object-src 'none';
-base-uri 'self';
-frame-ancestors 'none';
-">
-<meta http-equiv="X-Content-Type-Options" content="nosniff">
-<meta http-equiv="X-Frame-Options" content="DENY">
-<meta http-equiv="Referrer-Policy" content="strict-origin-when-cross-origin">
-<meta http-equiv="Permissions-Policy" content="camera=(), microphone=(), geolocation=()">
-
-<!-- Structured Data: Person + Service + WebPage + FAQ -->
-<script type="application/ld+json">
+  <!-- Structured data: shared graph plus this page and its FAQ -->
+  {% capture page_schema %}
 {
-  "@context": "https://schema.org",
-  "@graph": [
+  "@type": "AboutPage",
+  "@id": "https://jordanelias.de/about/#webpage",
+  "url": "https://jordanelias.de/about/",
+  "name": "About Jordan Elias | Music Therapist",
+  "description": "Jordan Elias is a board-certified music therapist in Berlin and online, with a background in cognitive neuroscience and experimental music.",
+  "dateModified": "2026-12-14",
+  "inLanguage": "en",
+  "about": { "@id": "https://jordanelias.de/#person" },
+  "mainEntity": { "@id": "https://jordanelias.de/#person" },
+  "primaryImageOfPage": { "@type": "ImageObject", "url": "https://jordanelias.de/images/headshot.jpg" },
+  "isPartOf": { "@id": "https://jordanelias.de/#website" }
+},
+{
+  "@type": "FAQPage",
+  "@id": "https://jordanelias.de/about/#faq-schema",
+  "mainEntity": [
     {
-      "@type": "Person",
-      "@id": "https://jordanelias.de/#person",
-      "name": "Jordan Elias",
-      "honorificSuffix": "MT-BC",
-      "jobTitle": "Board-Certified Music Therapist",
-      "url": "https://jordanelias.de/",
-      "image": "https://jordanelias.de/images/headshot.jpg",
-      "email": "jordanelias@proton.me",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Okerstraße 38",
-        "addressLocality": "Berlin",
-        "postalCode": "12049",
-        "addressCountry": "DE"
-      },
-      "worksFor": {
-        "@type": "ProfessionalService",
-        "name": "Jordan Elias Music Therapy",
-        "url": "https://jordanelias.de/"
-      },
-      "alumniOf": [
-        {
-          "@type": "EducationalOrganization",
-          "name": "Freie Universität Berlin",
-          "sameAs": "https://www.fu-berlin.de/"
-        },
-        {
-          "@type": "EducationalOrganization",
-          "name": "Berklee College of Music",
-          "sameAs": "https://www.berklee.edu/"
-        }
-      ],
-      "hasCredential": {
-        "@type": "EducationalOccupationalCredential",
-        "name": "Board Certified Music Therapist (MT-BC)",
-        "credentialCategory": "Professional Certification",
-        "recognizedBy": {
-          "@type": "Organization",
-          "name": "Certification Board for Music Therapists",
-          "url": "https://www.cbmt.org/"
-        }
-      },
-      "knowsAbout": [
-        "Music Therapy",
-        "Neurodiversity",
-        "Autism",
-        "ADHD",
-        "Anxiety",
-        "Burnout",
-        "Emotional Regulation",
-        "Neuroscience of Music",
-        "Creative Therapy",
-        "Trauma-Informed Practice",
-        "Music and Neuroplasticity",
-        "Queer Affirming Therapy",
-        "Experimental Composition",
-        "Indeterminacy and Chance Operations",
-        "Electronic and Generative Music"
-      ],
-      "sameAs": [
-        "https://www.instagram.com/music_therapy_berlin/"
-      ]
-    },
-    {
-      "@type": "ProfessionalService",
-      "@id": "https://jordanelias.de/#service",
-      "name": "Jordan Elias Music Therapy",
-      "url": "https://jordanelias.de/",
-      "founder": {
-        "@id": "https://jordanelias.de/#person"
+      "@type": "Question",
+      "name": "Who does Jordan work with?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Jordan works with musicians, writers and other creative people, with autistic and ADHD adults, and with adults carrying anxiety, burnout, grief or a major life change. No diagnosis is needed. Sessions are neurodiversity-affirming and queer-affirming."
       }
     },
     {
-      "@type": "WebPage",
-      "@id": "https://jordanelias.de/about/#webpage",
-      "url": "https://jordanelias.de/about/",
-      "name": "About Jordan Elias — Board-Certified Music Therapist in Berlin",
-      "description": "Jordan Elias is a board-certified music therapist working with musicians, creative professionals, and neurodivergent adults, in Berlin and online.",
-      "about": { "@id": "https://jordanelias.de/#person" },
-      "author": { "@id": "https://jordanelias.de/#person" },
-      "primaryImageOfPage": {
-        "@type": "ImageObject",
-        "url": "https://jordanelias.de/images/headshot.jpg"
-      },
-      "isPartOf": {
-        "@type": "WebSite",
-        "@id": "https://jordanelias.de/#website"
+      "@type": "Question",
+      "name": "What does Jordan offer?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Individual music therapy sessions in person in Berlin or online, community music programs, creative arts work in healthcare settings, and adapted music lessons. Sessions are not medical treatment and sit alongside any medical care or psychotherapy you have."
       }
     },
     {
-      "@type": "FAQPage",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "Who does Jordan work with?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Musicians, writers, and other creative professionals navigating creative block, performance anxiety, or career instability; autistic and ADHD adults; and anyone experiencing burnout, anxiety, depression, grief, or significant life transitions." }
-        },
-        {
-          "@type": "Question",
-          "name": "What types of therapy are offered?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Individual sessions, community music programs, creative arts therapy for patients, and adapted music lessons." }
-        },
-        {
-          "@type": "Question",
-          "name": "Is prior musical experience required?",
-          "acceptedAnswer": { "@type": "Answer", "text": "No, sessions are tailored to each individual's abilities and interests." }
-        },
-        {
-          "@type": "Question",
-          "name": "Does therapy actually help with creative block, or is that something to just push through?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Creative block is rarely a discipline problem. It's usually protecting you from something, and working with what's underneath tends to move things that pushing through cannot." }
-        },
-        {
-          "@type": "Question",
-          "name": "Can I participate online?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Yes, individual therapy sessions are available online for remote clients, including internationally." }
-        }
-      ]
+      "@type": "Question",
+      "name": "Do I need musical experience?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Most clients arrive with little or no background in music. Sessions are built around your comfort and interests, and there is nothing to perform or get right."
+      }
     },
     {
-      "@type": "BreadcrumbList",
-      "@id": "https://jordanelias.de/about/#breadcrumb",
-      "itemListElement": [
-        {
-          "@type": "ListItem",
-          "position": 1,
-          "name": "Home",
-          "item": "https://jordanelias.de/"
-        },
-        {
-          "@type": "ListItem",
-          "position": 2,
-          "name": "About",
-          "item": "https://jordanelias.de/about/"
-        }
-      ]
+      "@type": "Question",
+      "name": "Is creative block something to push through?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Often it is not a discipline problem. A block can be protecting something, such as a fear of being judged or grief about the creative life you expected to have. Looking at that together can change how the block feels."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I have sessions online?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Individual sessions can take place online by video. Jordan is based in Berlin and sees clients in person there."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is Jordan's training?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Jordan holds a master's in cognitive neuroscience from Freie Universität Berlin and a bachelor's in psychology and music therapy from Berklee College of Music. Jordan is board-certified by the Certification Board for Music Therapists (MT-BC), which requires a supervised internship of over 1,000 hours and a national board exam, plus ongoing continuing education."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I get started?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Book a free 30-minute call through the contact page. You can ask questions and see whether working together feels right, with no obligation."
+      }
     }
   ]
 }
-</script>
-
- 
-
-
-  
+  {% endcapture %}
+  {% include schema.html extra=page_schema %}
 </head>
 
 <body>
@@ -224,89 +153,91 @@ frame-ancestors 'none';
 
 <main>
 
-  <h1>About Jordan Elias: Music Therapy, Neuroscience and Creative Practice</h1>
+  <h1>About Jordan Elias: music therapist</h1>
 
   <section class="content-block">
-    <img src="../images/headshot.jpg" alt="Jordan Elias, board-certified music therapist based in Berlin" class="inline-img">
+    <img src="/images/headshot.jpg" alt="Jordan Elias, board-certified music therapist based in Berlin" class="inline-img">
     <div class="hero-text">
       <p>
-        I work with musicians, writers, and other creative people building a life around their work. With autistic and ADHD adults. With people carrying anxiety, grief, or burnout.
-
-I'm based in Berlin. I see clients here in person, and online for anyone further afield.
+        I work with musicians, writers and other creative people building a life around their work, with autistic and ADHD adults, and with people carrying anxiety, grief or burnout.
+      </p>
+      <p>
+        I'm based in Berlin. I see clients here in person, and online by video.
       </p>
     </div>
   </section>
 
   <div class="cta-wrap">
-        <a href="/contact/" class="cta-btn">Book a free intro call</a>
-      </div>
+    <a href="/contact/" class="cta-btn">Book a free intro call</a>
+  </div>
 
   <section class="content-block">
-  <p>
-  I've lived and worked in Boston and Berlin, and building a life in a new country has shaped how I think about my work. I started my career teaching music at a community youth center, and seeing how lessons, ensembles, songwriting, and recording could build confidence, connection, and self-expression. That led me to become a board-certified music therapist in 2017.
-</p>
-  <p>
-I began my clinical work in a behavioral health hospital, running group sessions for adults living with depression, bipolar disorder, and other mental health conditions. From there I expanded into starting music programs in youth centers and recovery groups centered on creative expression, and eventually developed a creative arts therapy program for an outpatient cancer center. Each of these settings taught me how to structure a session around someone's actual needs rather than fitting a model onto a unique situation.
-</p>
-
-  <p>
-The question of how our environment shapes us eventually brought me to Berlin, where I pursued studies in cognitive neuroscience, researching how our surroundings and the sounds within them influence brain development and stress response. Today, I have my own private practice in Berlin, working with individuals one-on-one and hosting community music workshops, listening sessions, and arts programming. I'm especially drawn to experimental composition, the work of Cage, Reich, Lucier, and Radigue, and exploring how their approaches to sound can inform the therapeutic process.
-</p>
- </section>
-
-
-  <section class="content-block" aria-label="Therapy Approach">
-    <h2>Therapeutic Approach</h2>
-     <p>
-Sessions are collaborative and trauma-informed, built around each person's pace rather than a fixed model. Alongside talk-based work, I draw on music-making, lyric analysis, songwriting, and improvisation as tools for exploring what's harder to reach in words alone. We start by naming goals together, and the work stays process oriented, music in service of those goals, session by session.
+    <p>
+      I've lived and worked in Boston and Berlin, and building a life in a new country has shaped how I think about my work. I started my career teaching music at a community youth center, and saw how lessons, ensembles, songwriting and recording could build confidence, connection and self-expression. That led me to become a board-certified music therapist in 2017.
     </p>
     <p>
-With musicians and creative professionals, this often goes further into experimental territory: chance operations, indeterminacy, Deep Listening, constraint-based exercises, drawing on my own years as a composer working across Boston and Berlin.
+      I began in a behavioral health hospital, running group sessions for adults living with depression, bipolar disorder and other mental health conditions. From there I started music programs in youth centers and recovery groups built around creative expression, and later developed a creative arts therapy program for an outpatient cancer center. Each setting taught me to shape a session around the person in front of me instead of fitting a model onto them.
     </p>
     <p>
-My practice is neurodivergent-affirming and queer-affirming. Sessions adapt to each person's sensory, cognitive, and communication needs, whether that means adjusting pacing, lighting, or how we talk through something.
+      The question of how our environment shapes us eventually brought me to Berlin, where I studied cognitive neuroscience and researched how the sounds around us influence brain development and stress response. Today I have my own private practice in Berlin, working with individuals one-on-one and hosting community music workshops, listening sessions and arts programming. I'm especially drawn to experimental composition, the work of Cage, Reich, Lucier and Radigue, and to how their approaches to sound can inform the way we work together.
     </p>
-    <p>Learn more about services on the <a href="/online-sessions/">online sessions page</a>.</p>
   </section>
 
-  <section class="content-block" aria-label="Education & Credentials">
-    <h2>Education & Credentials</h2>
-<p>
-    I hold a master's in cognitive neuroscience from Freie Universität Berlin and a bachelor's in psychology and music therapy from Berklee College of Music. I'm board-certified by the Certification Board for Music Therapists (MT-BC), which required a supervised clinical internship of over 1,000 hours and a national board exam, and requires ongoing continuing education to maintain. My graduate research looked at the impact of sound on stress using behavioral and neuroimaging methods, which grounds the clinical work in a direct understanding of how music affects the brain and nervous system.  </section>
-</p>
+  <section class="content-block" aria-label="Approach">
+    <h2>My approach</h2>
+    <p>
+      Sessions are collaborative and trauma-informed, built around each person's pace rather than a fixed model. Alongside talk-based work, I draw on music-making, lyric analysis, songwriting and improvisation to explore what is harder to reach in words alone. We start by naming goals together, and the music stays in service of those goals, session by session.
+    </p>
+    <p>
+      With musicians and creative professionals, this often goes further into experimental territory: chance operations, indeterminacy, Deep Listening and constraint-based exercises, drawing on my own years as a composer in Boston and Berlin. See <a href="/music-therapy/creative-professionals/">music therapy for creative professionals</a>.
+    </p>
+    <p>
+      My practice is neurodivergent-affirming and queer-affirming. Sessions adapt to each person's sensory, cognitive and communication needs, whether that means changing the pacing, the lighting or how we talk something through. More on <a href="/music-therapy/autism/">autism</a> and <a href="/music-therapy/adhd/">ADHD</a>.
+    </p>
+    <p>
+      Music therapy with me is not medical treatment and does not replace medical care or psychotherapy. It can sit alongside both. For the full picture, see <a href="/music-therapy/">music therapy in Berlin</a> and the <a href="/online-sessions/">online sessions page</a>.
+    </p>
+  </section>
+
+  <section class="content-block" aria-label="Education and credentials">
+    <h2>Education and credentials</h2>
+    <p>
+      I hold a master's in cognitive neuroscience from Freie Universität Berlin and a bachelor's in psychology and music therapy from Berklee College of Music. I'm board-certified by the Certification Board for Music Therapists (MT-BC), which required a supervised clinical internship of over 1,000 hours and a national board exam, and requires ongoing continuing education to maintain. My graduate research looked at the impact of sound on stress using behavioral and neuroimaging methods, which shapes how I think about sound and the nervous system.
+    </p>
+  </section>
+
   <section style="display: flex; justify-content: center; align-items: center; gap: 20px; flex-wrap: wrap;">
+    <a href="https://www.credly.com/badges/c4fd16da-a61f-42f3-8aa2-bede38d11126/public_url"
+       target="_blank"
+       rel="noopener noreferrer"
+       aria-label="Verify my Board Certified Music Therapist credential on Credly">
+      <img
+        src="/images/music-therapist-board-certified.png"
+        alt="Board Certified Music Therapist (MT-BC)"
+        width="140">
+    </a>
 
-<a href="https://www.credly.com/badges/c4fd16da-a61f-42f3-8aa2-bede38d11126/public_url"
-   target="_blank"
-   rel="noopener noreferrer"
-   aria-label="Verify my Board Certified Music Therapist credential on Credly">
-  <img
-    src="/images/music-therapist-board-certified.png"
-    alt="Board Certified Music Therapist (MT-BC)"
-    width="140">
-</a>
-    
-  <iframe
-    src="https://complicated.life/embed/music-therapist-jordan-elias/badge/g"
-    frameborder="0"
-    width="198"
-    height="48">
-  </iframe>
+    <iframe
+      src="https://complicated.life/embed/music-therapist-jordan-elias/badge/g"
+      title="Verified practitioner badge from complicated.life"
+      frameborder="0"
+      width="198"
+      height="48">
+    </iframe>
 
-  <a href="https://neurodiversity.directory/listing/jordan-elias-music-therapy/"
-     target="_blank"
-     rel="noopener">
-    <img
-      src="https://neurodiversity.directory/wp-content/uploads/2025/01/verified-badge.png"
-      alt="Verified by The Neurodiversity Directory"
-      width="262"
-      height="84">
-  </a>
-
+    <a href="https://neurodiversity.directory/listing/jordan-elias-music-therapy/"
+       target="_blank"
+       rel="noopener">
+      <img
+        src="https://neurodiversity.directory/wp-content/uploads/2025/01/verified-badge.png"
+        alt="Verified by The Neurodiversity Directory"
+        width="262"
+        height="84">
+    </a>
   </section>
 
-  <section aria-label="Frequently Asked Questions">
-    <h2>Frequently Asked Questions</h2>
+  <section aria-label="Frequently asked questions">
+    <h2>Frequently asked questions</h2>
     <ul class="faq-list">
 
       <li class="faq-item">
@@ -317,79 +248,79 @@ My practice is neurodivergent-affirming and queer-affirming. Sessions adapt to e
           </span>
         </button>
         <div class="faq-answer" role="region">
-          <p>Jordan works primarily with musicians, writers, and other creative professionals navigating creative block, performance anxiety, or career instability, and with autistic and ADHD adults. He also works more broadly with people navigating anxiety, burnout, depression, grief, chronic illness, or significant life transitions. No diagnosis is required — many clients simply want a more creative or embodied approach to emotional wellbeing than traditional talk therapy offers. Sessions are neurodiversity-affirming and queer-affirming.</p>
+          <p>Jordan works with musicians, writers and other creative people, with autistic and ADHD adults, and with adults carrying anxiety, burnout, grief or a major life change. No diagnosis is needed. Sessions are neurodiversity-affirming and queer-affirming.</p>
         </div>
       </li>
 
       <li class="faq-item">
         <button class="faq-question" aria-expanded="false">
-          What types of therapy and services are offered?
+          What does Jordan offer?
           <span class="faq-icon" aria-hidden="true">
             <svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
           </span>
         </button>
         <div class="faq-answer" role="region">
-          <p>Jordan offers individual music therapy sessions on a weekly or bi-weekly basis, community music therapy groups for anyone in Berlin, and creative arts therapy for clinical settings. Adapted music lessons — guitar and small group ensembles tailored for neurodivergent learners — are also available. Individual sessions can be held in person in Berlin or online.</p>
+          <p>Individual music therapy sessions in person in Berlin or online, community music programs, creative arts work in healthcare settings, and adapted music lessons. Sessions are not medical treatment and sit alongside any medical care or psychotherapy you have.</p>
         </div>
       </li>
 
       <li class="faq-item">
         <button class="faq-question" aria-expanded="false">
-          Is prior musical experience required?
+          Do I need musical experience?
           <span class="faq-icon" aria-hidden="true">
             <svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
           </span>
         </button>
         <div class="faq-answer" role="region">
-          <p>No musical experience is needed at all. Most clients come with little or no background in music. Sessions are built entirely around you — your comfort level, your interests, and your therapeutic goals. There are no right or wrong notes, and nothing to perform or get right. The music is a means, not an end.</p>
+          <p>No. Most clients arrive with little or no background in music. Sessions are built around your comfort and interests, and there is nothing to perform or get right.</p>
         </div>
       </li>
 
       <li class="faq-item">
         <button class="faq-question" aria-expanded="false">
-          Does therapy actually help with creative block, or is that something to just push through?
+          Is creative block something to push through?
           <span class="faq-icon" aria-hidden="true">
             <svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
           </span>
         </button>
         <div class="faq-answer" role="region">
-          <p>In most cases it isn't a discipline problem, even though it tends to get treated as one. Creative block is usually protecting you from something — the risk of being judged, a fear that the work won't be good enough, sometimes grief about a version of your creative life you thought you'd have by now. Once that's clearer, the block often loosens on its own, without needing to be attacked directly.</p>
+          <p>Often it is not a discipline problem. A block can be protecting something, such as a fear of being judged or grief about the creative life you expected to have. Looking at that together can change how the block feels.</p>
         </div>
       </li>
 
       <li class="faq-item">
         <button class="faq-question" aria-expanded="false">
-          Are sessions available online?
+          Can I have sessions online?
           <span class="faq-icon" aria-hidden="true">
             <svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
           </span>
         </button>
         <div class="faq-answer" role="region">
-          <p>Yes. All individual music therapy sessions are available online via a secure video platform, making them accessible from anywhere in the world. Online sessions are equally effective as in-person work for most clients. Jordan works with clients across Berlin, Germany, and internationally.</p>
+          <p>Yes. Individual sessions can take place online by video. Jordan is based in Berlin and sees clients in person there.</p>
         </div>
       </li>
 
       <li class="faq-item">
         <button class="faq-question" aria-expanded="false">
-          What is Jordan's professional background and training?
+          What is Jordan's training?
           <span class="faq-icon" aria-hidden="true">
             <svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
           </span>
         </button>
         <div class="faq-answer" role="region">
-          <p>Jordan holds a master's in cognitive neuroscience from Freie Universität Berlin and a bachelor's in psychology and music therapy from Berklee College of Music. He is board-certified by the Certification Board for Music Therapists (MT-BC), a credential that requires a supervised clinical internship of over 1,000 hours and passing the national board exam. He maintains the credential through ongoing continuing education in music therapy, neurodiversity, and trauma-informed care.</p>
+          <p>Jordan holds a master's in cognitive neuroscience from Freie Universität Berlin and a bachelor's in psychology and music therapy from Berklee College of Music. Jordan is board-certified by the Certification Board for Music Therapists (MT-BC), which requires a supervised internship of over 1,000 hours and a national board exam, plus ongoing continuing education.</p>
         </div>
       </li>
 
       <li class="faq-item">
         <button class="faq-question" aria-expanded="false">
-          How do I book a session or get started?
+          How do I get started?
           <span class="faq-icon" aria-hidden="true">
             <svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
           </span>
         </button>
         <div class="faq-answer" role="region">
-          <p>The first step is a free 30-minute consultation, which you can book via the <a href="/contact/">contact page</a> directly. This call is an opportunity to ask questions, share what you're looking for, and get a sense of whether working together feels like a good fit, with no pressure or obligation to continue.</p>
+          <p>Book a free 30-minute call through the contact page. You can ask questions and see whether working together feels right, with no obligation.</p>
         </div>
       </li>
 
@@ -398,12 +329,10 @@ My practice is neurodivergent-affirming and queer-affirming. Sessions adapt to e
 
 </main>
 
-<footer>
-  <p>© 2025-2026 Jordan Elias</p>
-</footer>
+{% include footer.html %}
 
-  <script src="/js/faq.js"></script>
   <script src="/js/header.js"></script>
-  
+  <script src="/js/faq.js"></script>
+
 </body>
 </html>
