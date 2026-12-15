@@ -1,4 +1,8 @@
 ---
+breadcrumbs:
+  - name: "Blog"
+    url: /blog/
+  - name: "Indeterminacy in music and life"
 ---
 
 <!DOCTYPE html>
@@ -9,8 +13,8 @@
   <!-- Umami data analytics tag -->
   <script defer src="https://cloud.umami.is/script.js" data-website-id="b465c3e2-0fb1-4c36-b5db-6eaf0fe05cb7"></script>
 
-  <title>Indeterminacy in music and life</title>
-  <meta name="description" content="How can experimental music teach us to tolerate uncertainty? Explore John Cage, chance operations and the relationship between indeterminacy, anxiety and creativity.">
+  <title>Indeterminacy in Music: John Cage and Chance | Jordan Elias</title>
+  <meta name="description" content="How can experimental music teach us to tolerate uncertainty? Explore John Cage, chance operations, and how indeterminacy relates to anxiety and creativity.">
   <meta name="author" content="Jordan Elias">
 
   <!-- SEARCH & AI DISCOVERY -->
@@ -27,154 +31,74 @@
   <!-- OPEN GRAPH -->
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="Jordan Elias Music Therapy">
-  <meta property="og:locale" content="en_DE">
+  <meta property="og:locale" content="en_US">
   <meta property="og:url" content="https://jordanelias.de/blog/indeterminacy-in-music-and-life/">
-  <meta property="og:title" content="Indeterminacy in music and life">
-  <meta property="og:description" content="An exploration of uncertainty, taking inspiration from the works of Cage, Oliveros, and Reich. Thoughts on therapeutic applications. Instructions for a sound experiment you can try at home.">
+  <meta property="og:title" content="Indeterminacy in Music: John Cage and Chance | Jordan Elias">
+  <meta property="og:description" content="How can experimental music teach us to tolerate uncertainty? Explore John Cage, chance operations, and how indeterminacy relates to anxiety and creativity.">
   <meta property="og:image" content="https://jordanelias.de/images/hero.jpg">
-  <meta property="og:image:alt" content="Jordan Elias, music therapist">
+  <meta property="og:image:alt" content="Jordan Elias, board-certified music therapist in Berlin">
   <meta property="article:published_time" content="2026-02-18">
-  <meta property="article:author" content="https://jordanelias.de/about/">
-  <meta property="article:section" content="Music Therapy">
-  <meta property="article:tag" content="Indeterminate music">
+  <meta property="article:modified_time" content="2026-12-14">
+  <meta property="article:author" content="Jordan Elias">
+  <meta property="article:section" content="Essays">
+  <meta property="article:tag" content="indeterminacy">
+  <meta property="article:tag" content="John Cage">
+  <meta property="article:tag" content="experimental music">
 
   <!-- TWITTER/X CARD -->
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Indeterminacy in music and life">
-  <meta name="twitter:description" content="An exploration of uncertainty, taking inspiration from the works of Cage, Oliveros, and Reich. Thoughts on therapeutic applications. Instructions for a sound experiment you can try at home.">
+  <meta name="twitter:title" content="Indeterminacy in Music: John Cage and Chance | Jordan Elias">
+  <meta name="twitter:description" content="How can experimental music teach us to tolerate uncertainty? Explore John Cage, chance operations, and how indeterminacy relates to anxiety and creativity.">
   <meta name="twitter:image" content="https://jordanelias.de/images/hero.jpg">
 
   <!-- SECURITY -->
   <meta http-equiv="Content-Security-Policy"
-  content="
-    default-src 'self';
-    img-src 'self' data: https:;
-    style-src 'self' 'unsafe-inline' https://fonts.googleapis.com;
-    font-src 'self' https://fonts.gstatic.com;
-    script-src 'self' https://cloud.umami.is;
-    connect-src 'self' https://api-gateway.umami.dev;
-    frame-src https://complicated.life;
-    object-src 'none';
-    base-uri 'self';
-    frame-ancestors 'none';
-  ">
-  <meta http-equiv="X-Content-Type-Options" content="nosniff">
-  <meta http-equiv="Referrer-Policy" content="strict-origin-when-cross-origin">
-  <meta http-equiv="Permissions-Policy" content="camera=(), microphone=(), geolocation=()">
+  content="default-src 'self'; img-src 'self' data: https:; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; script-src 'self' https://cloud.umami.is; connect-src 'self' https://gateway.umami.is https://api-gateway.umami.dev; object-src 'none'; base-uri 'self';">
 
   <!-- FONTS -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Space+Grotesk:wght@500;600&display=swap" rel="stylesheet">
   <!-- MAIN STYLESHEET -->
   <link rel="stylesheet" href="/css/styles.css">
 
-  <!-- STRUCTURED DATA -->
-<script type="application/ld+json">
+  <!-- Structured data: shared graph plus this page's article and page -->
+  {% capture page_schema %}
 {
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "Person",
-      "@id": "https://jordanelias.de/#person",
-      "name": "Jordan Elias",
-      "honorificSuffix": "MT-BC",
-      "jobTitle": "Board-Certified Music Therapist",
-      "url": "https://jordanelias.de/",
-      "image": "https://jordanelias.de/images/headshot.jpg",
-      "email": "jordanelias@proton.me",
-      "address": { "@type": "PostalAddress", "addressLocality": "Berlin", "postalCode": "12047", "addressCountry": "DE" },
-      "worksFor": { "@id": "https://jordanelias.de/#service" },
-      "alumniOf": [
-        { "@type": "EducationalOrganization", "name": "Freie Universität Berlin", "sameAs": "https://www.fu-berlin.de/" },
-        { "@type": "EducationalOrganization", "name": "Berklee College of Music", "sameAs": "https://www.berklee.edu/" }
-      ],
-      "hasCredential": {
-        "@type": "EducationalOccupationalCredential",
-        "name": "Board Certified Music Therapist (MT-BC)",
-        "credentialCategory": "Professional Certification",
-        "recognizedBy": { "@type": "Organization", "name": "Certification Board for Music Therapists", "url": "https://www.cbmt.org/" }
-      },
-      "knowsAbout": ["Music Therapy","Neurodiversity","Autism","ADHD","Anxiety","Burnout","Emotional Regulation","Neuroscience of Music","Creative Therapy","Trauma-Informed Practice","Music and Neuroplasticity","Queer Affirming Therapy"],
-      "sameAs": ["https://www.instagram.com/music_therapy_berlin/"]
-    },
-    {
-      "@type": "ProfessionalService",
-      "@id": "https://jordanelias.de/#service",
-      "name": "Jordan Elias Music Therapy",
-      "url": "https://jordanelias.de/",
-      "founder": { "@id": "https://jordanelias.de/#person" }
-    },
-    {
-      "@type": "WebSite",
-      "@id": "https://jordanelias.de/#website",
-      "url": "https://jordanelias.de/",
-      "name": "Jordan Elias Music Therapy",
-      "publisher": { "@id": "https://jordanelias.de/#service" }
-    },
-    {
-      "@type": "Blog",
-      "@id": "https://jordanelias.de/blog/#blog",
-      "name": "Music Therapy and Mental Health — Jordan Elias",
-      "description": "A blog exploring music therapy, mental health, neurodiversity, and creative wellbeing. Written by a board-certified music therapist based in Berlin.",
-      "url": "https://jordanelias.de/blog/",
-      "author": { "@id": "https://jordanelias.de/#person" },
-      "publisher": { "@id": "https://jordanelias.de/#service" },
-      "inLanguage": "en",
-      "audience": {
-        "@type": "Audience",
-        "audienceType": "Neurodivergent individuals, LGBTQIA+ community, musicians, creatives seeking mental health support"
-      },
-      "about": [
-        { "@type": "Thing", "name": "Music Therapy", "sameAs": "https://en.wikipedia.org/wiki/Music_therapy" },
-        { "@type": "Thing", "name": "Neurodiversity", "sameAs": "https://en.wikipedia.org/wiki/Neurodiversity" },
-        { "@type": "Thing", "name": "Mental Health", "sameAs": "https://en.wikipedia.org/wiki/Mental_health" }
-      ],
-      "isPartOf": { "@id": "https://jordanelias.de/#website" }
-    },
-    {
-      "@type": "BlogPosting",
-      "@id": "https://jordanelias.de/blog/indeterminacy-in-music-and-life/#post",
-      "headline": "Indeterminacy in music and life",
-      "description": "An exploration of uncertainty, taking inspiration from the works of Cage, Oliveros, and Reich. Thoughts on therapeutic applications. Instructions for a sound experiment you can try at home.",
-      "url": "https://jordanelias.de/blog/indeterminacy-in-music-and-life/",
-      "datePublished": "2026-02-18",
-      "dateModified": "2026-02-18",
-      "inLanguage": "en",
-      "author": { "@id": "https://jordanelias.de/#person" },
-      "publisher": { "@id": "https://jordanelias.de/#service" },
-      "image": { "@type": "ImageObject", "url": "https://jordanelias.de/images/hero.jpg" },
-      "isPartOf": { "@id": "https://jordanelias.de/blog/#blog" },
-      "mainEntityOfPage": { "@id": "https://jordanelias.de/blog/indeterminacy-in-music-and-life/#webpage" },
-      "about": [
-        { "@type": "Thing", "name": "Indeterminacy", "sameAs": "https://en.wikipedia.org/wiki/Indeterminacy_(music)" },
-        { "@type": "Person", "name": "John Cage", "sameAs": "https://en.wikipedia.org/wiki/John_Cage" },
-        { "@type": "Person", "name": "Pauline Oliveros", "sameAs": "https://en.wikipedia.org/wiki/Pauline_Oliveros" },
-        { "@type": "Person", "name": "Steve Reich", "sameAs": "https://en.wikipedia.org/wiki/Steve_Reich" }
-      ],
-      "keywords": "indeterminacy, chance operations, John Cage, Pauline Oliveros, Steve Reich, uncertainty, deep listening, process music, music therapy"
-    },
-    {
-      "@type": "WebPage",
-      "@id": "https://jordanelias.de/blog/indeterminacy-in-music-and-life/#webpage",
-      "url": "https://jordanelias.de/blog/indeterminacy-in-music-and-life/",
-      "name": "Indeterminacy | Jordan Elias",
-      "description": "An exploration of uncertainty, taking inspiration from the works of Cage, Oliveros, and Reich. Thoughts on therapeutic applications. Instructions for a sound experiment you can try at home.",
-      "author": { "@id": "https://jordanelias.de/#person" },
-      "primaryImageOfPage": { "@type": "ImageObject", "url": "https://jordanelias.de/images/hero.jpg" },
-      "isPartOf": { "@id": "https://jordanelias.de/#website" }
-    },
-    {
-      "@type": "BreadcrumbList",
-      "@id": "https://jordanelias.de/blog/indeterminacy-in-music-and-life/#breadcrumb",
-      "itemListElement": [
-        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://jordanelias.de/" },
-        { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://jordanelias.de/blog/" },
-        { "@type": "ListItem", "position": 3, "name": "Indeterminacy", "item": "https://jordanelias.de/blog/indeterminacy-in-music-and-life/" }
-      ]
-    }
-  ]
+  "@type": "BlogPosting",
+  "@id": "https://jordanelias.de/blog/indeterminacy-in-music-and-life/#post",
+  "headline": "Indeterminacy in music and life",
+  "description": "How can experimental music teach us to tolerate uncertainty? Explore John Cage, chance operations, and how indeterminacy relates to anxiety and creativity.",
+  "url": "https://jordanelias.de/blog/indeterminacy-in-music-and-life/",
+  "datePublished": "2026-02-18",
+  "dateModified": "2026-12-14",
+  "inLanguage": "en",
+  "author": { "@id": "https://jordanelias.de/#person" },
+  "publisher": { "@id": "https://jordanelias.de/#service" },
+  "image": { "@type": "ImageObject", "url": "https://jordanelias.de/images/hero.jpg" },
+  "isPartOf": { "@id": "https://jordanelias.de/blog/#blog" },
+  "mainEntityOfPage": { "@id": "https://jordanelias.de/blog/indeterminacy-in-music-and-life/#webpage" },
+  "about": [
+    { "@type": "Thing", "name": "Indeterminacy", "sameAs": "https://en.wikipedia.org/wiki/Indeterminacy_(music)" },
+    { "@type": "Person", "name": "John Cage", "sameAs": "https://en.wikipedia.org/wiki/John_Cage" },
+    { "@type": "Person", "name": "Pauline Oliveros", "sameAs": "https://en.wikipedia.org/wiki/Pauline_Oliveros" },
+    { "@type": "Person", "name": "Steve Reich", "sameAs": "https://en.wikipedia.org/wiki/Steve_Reich" }
+  ],
+  "keywords": "indeterminacy, John Cage, chance operations, deep listening, Pauline Oliveros, Steve Reich, uncertainty, experimental music"
+},
+{
+  "@type": "WebPage",
+  "@id": "https://jordanelias.de/blog/indeterminacy-in-music-and-life/#webpage",
+  "url": "https://jordanelias.de/blog/indeterminacy-in-music-and-life/",
+  "name": "Indeterminacy in Music: John Cage and Chance | Jordan Elias",
+  "description": "How can experimental music teach us to tolerate uncertainty? Explore John Cage, chance operations, and how indeterminacy relates to anxiety and creativity.",
+  "dateModified": "2026-12-14",
+  "inLanguage": "en",
+  "primaryImageOfPage": { "@type": "ImageObject", "url": "https://jordanelias.de/images/hero.jpg" },
+  "isPartOf": { "@id": "https://jordanelias.de/#website" }
 }
-</script>
-  
+  {% endcapture %}
+  {% include schema.html extra=page_schema %}
 </head>
 
 <body>
@@ -380,14 +304,13 @@ Your recording appears as a waveform. If it's long, you'll want to select and is
   <p>If you're a fellow music therapist interested in the intersection of ‘experimental’ music and clinical practice, I'd genuinely love to hear from you.</p>
 
 
-  <p>Book recommendations if you’d like to discover more on this topic:
+  <p>Book recommendations if you’d like to discover more on this topic:</p>
     <ul>
 <li>Silence – John Cage</li>
       <li>Deep Listening – Pauline Oliveros</li>
       <li>Oblique Strategies – Brian Eno</li>
       
     </ul>
-  </p>
 </section>
 
   </article>
