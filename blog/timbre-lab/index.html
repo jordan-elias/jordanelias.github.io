@@ -1,4 +1,8 @@
 ---
+breadcrumbs:
+  - name: "Blog"
+    url: /blog/
+  - name: "Timbre Lab"
 ---
 
 <!DOCTYPE html>
@@ -6,65 +10,47 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
   <!-- Umami data analytics tag -->
   <script defer src="https://cloud.umami.is/script.js" data-website-id="b465c3e2-0fb1-4c36-b5db-6eaf0fe05cb7"></script>
 
-  <title>Timbre Lab: hearing sound structure</title>
-  <meta name="description" content="An interactive lab for building sound from sine waves and exploring overtone structure directly in your browser.">
+  <title>Timbre Lab: Build Sounds from Sine Waves | Jordan Elias</title>
+  <meta name="description" content="Free online additive synthesizer: layer sine wave overtones, shape attack and release, and hear how timbre works. Made by a music therapist.">
   <meta name="author" content="Jordan Elias">
 
-  <!-- SEARCH & AI DISCOVERY -->
   <meta name="robots" content="index, follow">
   <meta name="googlebot" content="index, follow">
   <meta name="bingbot" content="index, follow">
 
-  <!-- CANONICAL -->
   <link rel="canonical" href="https://jordanelias.de/blog/timbre-lab/">
-
-  <!-- FAVICON -->
   <link rel="icon" type="image/png" sizes="64x64" href="/images/favicon.png">
 
-  <!-- OPEN GRAPH -->
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="Jordan Elias Music Therapy">
-  <meta property="og:locale" content="en_DE">
+  <meta property="og:locale" content="en_US">
   <meta property="og:url" content="https://jordanelias.de/blog/timbre-lab/">
-  <meta property="og:title" content="Timbre Lab: hearing sound structure">
-  <meta property="og:description" content="An interactive lab for building sound from sine waves and exploring overtone structure directly in your browser.">
+  <meta property="og:title" content="Timbre Lab: Build Sounds from Sine Waves | Jordan Elias">
+  <meta property="og:description" content="Free online additive synthesizer: layer sine wave overtones, shape attack and release, and hear how timbre works. Made by a music therapist.">
   <meta property="og:image" content="https://jordanelias.de/images/hero.jpg">
-  <meta property="og:image:alt" content="Jordan Elias, music therapist">
+  <meta property="og:image:alt" content="Jordan Elias, board-certified music therapist in Berlin">
   <meta property="article:published_time" content="2026-03-16">
-  <meta property="article:author" content="https://jordanelias.de/about/">
-  <meta property="article:section" content="Music Therapy">
-  <meta property="article:tag" content="Sound perception">
+  <meta property="article:modified_time" content="2026-12-14">
+  <meta property="article:author" content="Jordan Elias">
+  <meta property=x>
+  <meta property="article:tag" content="Pauline Oliveros">
+  <meta property="article:tag" content="timbre">
 
-  <!-- TWITTER/X CARD -->
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Timbre Lab: hearing sound structure">
-  <meta name="twitter:description" content="An interactive lab for building sound from sine waves and exploring overtone structure directly in your browser.">
+  <meta name="twitter:title" content="Timbre Lab: Build Sounds from Sine Waves | Jordan Elias">
+  <meta name="twitter:description" content="Free online additive synthesizer: layer sine wave overtones, shape attack and release, and hear how timbre works. Made by a music therapist.">
   <meta name="twitter:image" content="https://jordanelias.de/images/hero.jpg">
 
-  <!-- SECURITY -->
   <meta http-equiv="Content-Security-Policy"
-  content="
-    default-src 'self';
-    img-src 'self' data: https:;
-    style-src 'self' 'unsafe-inline' https://fonts.googleapis.com;
-    font-src 'self' https://fonts.gstatic.com;
-    script-src 'self' https://cloud.umami.is;
-    connect-src 'self' https://api-gateway.umami.dev;
-    frame-src https://complicated.life;
-    object-src 'none';
-    base-uri 'self';
-    frame-ancestors 'none';
-  ">
-  <meta http-equiv="X-Content-Type-Options" content="nosniff">
-  <meta http-equiv="Referrer-Policy" content="strict-origin-when-cross-origin">
-  <meta http-equiv="Permissions-Policy" content="camera=(), microphone=(), geolocation=()">
+  content="default-src 'self'; img-src 'self' data: https:; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; script-src 'self' https://cloud.umami.is; connect-src 'self' https://gateway.umami.is https://api-gateway.umami.dev https://newsletter.jordanphilipelias.workers.dev; object-src 'none'; base-uri 'self';">
 
-  <!-- FONTS -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Space+Grotesk:wght@500;600&display=swap" rel="stylesheet">
-  <!-- MAIN STYLESHEET -->
   <link rel="stylesheet" href="/css/styles.css">
 
   <style>
@@ -98,6 +84,8 @@
       padding-top: 2rem;
       overflow: hidden;
     }
+    .page-content h1 { font-size: 2.4rem; margin: 0 0 .4em; }
+    .made-by { margin: 0 0 1.5em; }
     .vertical-title span {
       font-family: 'Space Grotesk', sans-serif;
       font-size: 1.1rem;
@@ -578,124 +566,53 @@
     
   </style>
 
-  <!-- STRUCTURED DATA -->
-<script type="application/ld+json">
+  <!-- Structured data: shared graph plus this page's article, app and page -->
+  {% capture page_schema %}
 {
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "Person",
-      "@id": "https://jordanelias.de/#person",
-      "name": "Jordan Elias",
-      "honorificSuffix": "MT-BC",
-      "jobTitle": "Board-Certified Music Therapist",
-      "url": "https://jordanelias.de/",
-      "image": "https://jordanelias.de/images/headshot.jpg",
-      "email": "jordanelias@proton.me",
-      "address": { "@type": "PostalAddress", "addressLocality": "Berlin", "postalCode": "12047", "addressCountry": "DE" },
-      "worksFor": { "@id": "https://jordanelias.de/#service" },
-      "alumniOf": [
-        { "@type": "EducationalOrganization", "name": "Freie Universität Berlin", "sameAs": "https://www.fu-berlin.de/" },
-        { "@type": "EducationalOrganization", "name": "Berklee College of Music", "sameAs": "https://www.berklee.edu/" }
-      ],
-      "hasCredential": {
-        "@type": "EducationalOccupationalCredential",
-        "name": "Board Certified Music Therapist (MT-BC)",
-        "credentialCategory": "Professional Certification",
-        "recognizedBy": { "@type": "Organization", "name": "Certification Board for Music Therapists", "url": "https://www.cbmt.org/" }
-      },
-      "knowsAbout": ["Music Therapy","Neurodiversity","Autism","ADHD","Anxiety","Burnout","Emotional Regulation","Neuroscience of Music","Creative Therapy","Trauma-Informed Practice","Music and Neuroplasticity","Queer Affirming Therapy"],
-      "sameAs": ["https://www.instagram.com/music_therapy_berlin/"]
-    },
-    {
-      "@type": "ProfessionalService",
-      "@id": "https://jordanelias.de/#service",
-      "name": "Jordan Elias Music Therapy",
-      "url": "https://jordanelias.de/",
-      "founder": { "@id": "https://jordanelias.de/#person" }
-    },
-    {
-      "@type": "WebSite",
-      "@id": "https://jordanelias.de/#website",
-      "url": "https://jordanelias.de/",
-      "name": "Jordan Elias Music Therapy",
-      "publisher": { "@id": "https://jordanelias.de/#service" }
-    },
-    {
-      "@type": "Blog",
-      "@id": "https://jordanelias.de/blog/#blog",
-      "name": "Music Therapy and Mental Health — Jordan Elias",
-      "description": "A blog exploring music therapy, mental health, neurodiversity, and creative wellbeing. Written by a board-certified music therapist based in Berlin.",
-      "url": "https://jordanelias.de/blog/",
-      "author": { "@id": "https://jordanelias.de/#person" },
-      "publisher": { "@id": "https://jordanelias.de/#service" },
-      "inLanguage": "en",
-      "audience": {
-        "@type": "Audience",
-        "audienceType": "Neurodivergent individuals, LGBTQIA+ community, musicians, creatives seeking mental health support"
-      },
-      "about": [
-        { "@type": "Thing", "name": "Music Therapy", "sameAs": "https://en.wikipedia.org/wiki/Music_therapy" },
-        { "@type": "Thing", "name": "Neurodiversity", "sameAs": "https://en.wikipedia.org/wiki/Neurodiversity" },
-        { "@type": "Thing", "name": "Mental Health", "sameAs": "https://en.wikipedia.org/wiki/Mental_health" }
-      ],
-      "isPartOf": { "@id": "https://jordanelias.de/#website" }
-    },
-    {
-      "@type": "BlogPosting",
-      "@id": "https://jordanelias.de/blog/timbre-lab/#post",
-      "headline": "Timbre Lab: hearing sound structure",
-      "description": "An interactive lab for building sound from sine waves and explore overtone structure directly in your browser.",
-      "url": "https://jordanelias.de/blog/timbre-lab/",
-      "datePublished": "2026-03-16",
-      "dateModified": "2026-03-16",
-      "inLanguage": "en",
-      "author": { "@id": "https://jordanelias.de/#person" },
-      "publisher": { "@id": "https://jordanelias.de/#service" },
-      "image": { "@type": "ImageObject", "url": "https://jordanelias.de/images/hero.jpg" },
-      "isPartOf": { "@id": "https://jordanelias.de/blog/#blog" },
-      "mainEntityOfPage": { "@id": "https://jordanelias.de/blog/timbre-lab/#webpage" },
-      "mentions": { "@id": "https://jordanelias.de/blog/timbre-lab/#app" },
-      "about": [
-        { "@type": "Thing", "name": "Timbre", "sameAs": "https://en.wikipedia.org/wiki/Timbre" },
-        { "@type": "Thing", "name": "Psychoacoustics", "sameAs": "https://en.wikipedia.org/wiki/Psychoacoustics" }
-      ],
-      "keywords": "timbre, psychoacoustics, sound perception, sine waves, music therapy, harmonic series"
-    },
-    {
-      "@type": "WebApplication",
-      "@id": "https://jordanelias.de/blog/timbre-lab/#app",
-      "name": "Timbre Lab",
-      "url": "https://jordanelias.de/blog/timbre-lab/",
-      "applicationCategory": "MusicApplication",
-      "operatingSystem": "Any (Web Browser)",
-      "isAccessibleForFree": true,
-      "description": "An interactive lab for building sound from sine waves and exploring overtone structure directly in the browser.",
-      "creator": { "@id": "https://jordanelias.de/#person" }
-    },
-    {
-      "@type": "WebPage",
-      "@id": "https://jordanelias.de/blog/timbre-lab/#webpage",
-      "url": "https://jordanelias.de/blog/timbre-lab/",
-      "name": "Timbre Lab: hearing sound structure | Jordan Elias",
-      "description": "An interactive lab for building sound from sine waves and explore overtone structure directly in your browser.",
-      "author": { "@id": "https://jordanelias.de/#person" },
-      "primaryImageOfPage": { "@type": "ImageObject", "url": "https://jordanelias.de/images/hero.jpg" },
-      "isPartOf": { "@id": "https://jordanelias.de/#website" }
-    },
-    {
-      "@type": "BreadcrumbList",
-      "@id": "https://jordanelias.de/blog/timbre-lab/#breadcrumb",
-      "itemListElement": [
-        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://jordanelias.de/" },
-        { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://jordanelias.de/blog/" },
-        { "@type": "ListItem", "position": 3, "name": "Timbre Lab", "item": "https://jordanelias.de/blog/timbre-lab/" }
-      ]
-    }
-  ]
+  "@type": "BlogPosting",
+  "@id": "https://jordanelias.de/blog/timbre-lab/#post",
+  "headline": "Timbre lab: hearing sound structure",
+  "description": "Free online additive synthesizer: layer sine wave overtones, shape attack and release, and hear how timbre works. Made by a music therapist.",
+  "url": "https://jordanelias.de/blog/timbre-lab/",
+  "datePublished": "2026-03-16",
+  "dateModified": "2026-12-14",
+  "inLanguage": "en",
+  "author": { "@id": "https://jordanelias.de/#person" },
+  "publisher": { "@id": "https://jordanelias.de/#service" },
+  "image": { "@type": "ImageObject", "url": "https://jordanelias.de/images/hero.jpg" },
+  "isPartOf": { "@id": "https://jordanelias.de/blog/#blog" },
+  "mainEntityOfPage": { "@id": "https://jordanelias.de/blog/timbre-lab/#webpage" },
+  "mentions": { "@id": "https://jordanelias.de/blog/timbre-lab/#app" },
+  "about": [
+    { "@type": "Thing", "name": "Timbre", "sameAs": "https://en.wikipedia.org/wiki/Timbre" },
+    { "@type": "Thing", "name": "Psychoacoustics", "sameAs": "https://en.wikipedia.org/wiki/Psychoacoustics" }
+  ],
+  "keywords": "timbre, overtones, harmonics, additive synthesis, sine waves, psychoacoustics, sound perception"
+},
+{
+  "@type": "WebApplication",
+  "@id": "https://jordanelias.de/blog/timbre-lab/#app",
+  "name": "Timbre Lab",
+  "url": "https://jordanelias.de/blog/timbre-lab/",
+  "applicationCategory": "MusicApplication",
+  "operatingSystem": "Any (web browser)",
+  "isAccessibleForFree": true,
+  "description": "A free browser synthesizer with six sine wave oscillators (a fundamental and five overtones), attack and release controls, pink noise and an oscilloscope, for exploring how timbre works.",
+  "creator": { "@id": "https://jordanelias.de/#person" }
+},
+{
+  "@type": "WebPage",
+  "@id": "https://jordanelias.de/blog/timbre-lab/#webpage",
+  "url": "https://jordanelias.de/blog/timbre-lab/",
+  "name": "Timbre Lab: Build Sounds from Sine Waves | Jordan Elias",
+  "description": "Free online additive synthesizer: layer sine wave overtones, shape attack and release, and hear how timbre works. Made by a music therapist.",
+  "dateModified": "2026-12-14",
+  "inLanguage": "en",
+  "primaryImageOfPage": { "@type": "ImageObject", "url": "https://jordanelias.de/images/hero.jpg" },
+  "isPartOf": { "@id": "https://jordanelias.de/#website" }
 }
-</script>
-  
+  {% endcapture %}
+  {% include schema.html extra=page_schema %}
 </head>
 
 <body>
@@ -704,9 +621,9 @@
 
 <div class="page-wrap">
 
-  <h1 class="vertical-title" aria-hidden="true">
+  <div class="vertical-title" aria-hidden="true">
     <span>Timbre Lab</span>
-  </h1>
+  </div>
 
   <main class="page-content">
 
@@ -776,11 +693,11 @@
       <p>This synthesiser runs entirely in your browser. It generates six sine wave oscillators simultaneously: one for the fundamental frequency and one for each of the first five overtones. You can adjust the volume of each overtone independently in real time, mute and unmute them, and watch the composite waveform change shape on the oscilloscope as you do. The attack and release controls shape how the sound fades in and out. Pink noise can be layered over the harmonic tones.</p>
 
       
-      <h2>Timbre lab: hearing sound structure</h2>
+      <h1>Timbre lab: hearing sound structure</h1>
       <p class="post-meta">
         <time datetime="2026-03-16">March 16, 2026</time>
       </p>
-      <p>Written by Jordan Elias, MT-BC</p>
+      <p class="made-by">Made by <a href="/about/">Jordan Elias</a>, a board-certified <a href="/music-therapy/">music therapist</a> in Berlin.</p>
       <p class="post-intro">
         What makes a flute sound like a flute or a violin like a violin, even when they play the same note at the same volume? The unique timbre of a note is the result of the harmonic overtones an instrument generates. Experiment yourself with adding overtones to a pure sine wave and shaping its timbre.
       </p>
@@ -909,16 +826,16 @@
 
 
     <section>
-      <h2>Music as therapy, sound as nervous system data</h2>
+      <h2>Timbre, listening and the body</h2>
 
-      <p>Every spectral structure carries a physiological signal. Warm timbres with strong fundamentals and soft upper harmonics tend to activate parasympathetic responses. Bright, strong upper partials are activating. Inharmonic sounds like the bell create a dissonance that the nervous system notices.</p>
+      <p>Many people find that warm timbres, with strong fundamentals and soft upper harmonics, feel calmer, and that bright, strong upper partials feel more alerting. Inharmonic sounds like the bell can feel dissonant. These responses vary from person to person and with context.</p>
 
       <p>There's also agency in the act of construction itself. When a person shapes a sound, there is a relationship between the person and the sonic material. Exploring this play between the sound imposing itself on the listener, and the listener imposing their own thoughts, memories, and embodied feelings onto the sound I think reveals something about the nature of listening.</p>
 
 
       <p>Try the experiments. Note which timbres feel soothing and which feel activating, and whether those responses are consistent or vary with context and mood.</p>
 
-      <p>If you're curious about working with sound perception, embodied listening, or the therapeutic dimensions of creative sound-making in the context of music therapy, please feel free to request an intro call via the <a href="/contact/">contact page</a>. I work with musicians, neurodivergent individuals, and people navigating trauma, illness, and significant life transitions. Music experience is not required.</p>
+      <p>If you're curious about sound perception and embodied listening in music therapy, you can request a free intro call via the <a href="/contact/">contact page</a>. I work with musicians, neurodivergent adults and people going through big life changes, in Berlin and online. Music experience is not required, and sessions are not a medical treatment.</p>
 
     <div class="cta-wrap">
         <a href="/contact/" class="cta-btn">Book an intro call</a>
@@ -933,6 +850,102 @@
       </ul>
     </section>
 
+    <section id="newsletter" class="newsletter" aria-labelledby="newsletter-title">
+      <h2 id="newsletter-title">Get new tools by email</h2>
+      <p>Join the newsletter to get updates about new online tools and resources. I also occasionally send articles and events in Berlin. Unsubscribe anytime.</p>
+
+      <form id="newsletter-form" class="newsletter__form" method="post" novalidate>
+        <label for="newsletter-email" class="newsletter__sr">Email address</label>
+        <input id="newsletter-email" name="email" type="email" inputmode="email" autocomplete="email" placeholder="you@example.com" maxlength="254" required />
+
+        <!-- Honeypot: hidden from real visitors, bots tend to fill it in. -->
+        <div class="newsletter__hp" aria-hidden="true">
+          <label>Website <input type="text" name="website" tabindex="-1" autocomplete="off" /></label>
+        </div>
+
+        <label class="newsletter__consent">
+          <input id="newsletter-consent" name="consent" type="checkbox" required />
+          <span>
+            I agree to receive occasional email updates from Jordan Elias and understand
+            I can unsubscribe at any time.
+          </span>
+        </label>
+
+        <button id="newsletter-submit" class="cta-btn" type="submit">Subscribe</button>
+        <p id="newsletter-status" class="newsletter__status" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+
+    <style>
+
+  /* Keeps the heading visible below the fixed 64px header when linking to #newsletter */
+  .newsletter { scroll-margin-top: 88px; }
+  /* Uses the site's own variables (--bg, --text, --accent-hover) from your stylesheet. */
+  .newsletter__form { display: grid; gap: 1rem; max-width: 32rem; }
+
+  /* Email field: page background, text-coloured border, square corners */
+  .newsletter__form input[type="email"] {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 0.6em 0.8em;
+    font-family: 'Inter', sans-serif;
+    font-size: 1rem;
+    color: var(--text);
+    background-color: var(--bg);
+    border: 2px solid var(--text);
+    border-radius: 0;
+    -webkit-appearance: none;
+    appearance: none;
+  }
+  .newsletter__form input[type="email"]::placeholder { color: var(--text); opacity: 0.6; }
+  .newsletter__form input[type="email"]:-webkit-autofill {
+    -webkit-box-shadow: 0 0 0 1000px var(--bg) inset;
+    -webkit-text-fill-color: var(--text);
+    caret-color: var(--text);
+  }
+
+  /* Checkbox: square, page background, text-coloured border and check mark */
+  .newsletter__consent { display: flex; gap: 0.7rem; align-items: flex-start; cursor: pointer; }
+  .newsletter__consent input[type="checkbox"] {
+    -webkit-appearance: none;
+    appearance: none;
+    flex-shrink: 0;
+    display: grid;
+    place-content: center;
+    width: 1.35rem;
+    height: 1.35rem;
+    margin: 0.2rem 0 0;
+    background-color: var(--bg);
+    border: 2px solid var(--text);
+    border-radius: 0;
+    cursor: pointer;
+  }
+  .newsletter__consent input[type="checkbox"]::after {
+    content: "";
+    width: 0.7rem;
+    height: 0.7rem;
+    background-color: var(--text);
+    clip-path: polygon(14% 44%, 0 65%, 50% 100%, 100% 16%, 80% 0%, 43% 62%);
+    transform: scale(0);
+  }
+  .newsletter__consent input[type="checkbox"]:checked::after { transform: scale(1); }
+
+  .newsletter__form input:focus-visible { outline: 2px solid var(--accent-hover); outline-offset: 2px; }
+
+  /* Button: styled by the site's .cta-btn class, so only layout and disabled state here */
+  .newsletter__form button { justify-self: start; }
+  .newsletter__form button:disabled { opacity: 0.6; cursor: progress; }
+
+  /* Status text: same colour as the rest of the text */
+  .newsletter__status { min-height: 1.6em; margin: 0; color: var(--text); }
+
+  .newsletter__hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+  .newsletter__sr {
+    position: absolute; width: 1px; height: 1px; overflow: hidden;
+    clip: rect(0 0 0 0); white-space: nowrap;
+  }
+</style>
+
   </article>
 
 </main>
@@ -942,6 +955,7 @@
 {% include footer.html %}
 
 <script src="/js/header.js"></script>
+<script src="/js/newsletter.js" defer></script>
 <script defer src="/js/timbre-lab.js"></script>
 
 </body>
