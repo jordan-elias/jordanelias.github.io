@@ -1,4 +1,8 @@
 ---
+breadcrumbs:
+  - name: "Music Therapy"
+    url: /music-therapy/
+  - name: "Musicians and creative professionals"
 ---
 
 <!DOCTYPE html>
@@ -10,8 +14,8 @@
   <!-- Umami data analytics tag -->
   <script defer src="https://cloud.umami.is/script.js" data-website-id="b465c3e2-0fb1-4c36-b5db-6eaf0fe05cb7"></script>
 
-  <title>Therapy for Musicians & Creative Professionals | Berlin & Online</title>
-  <meta name="description" content="Creative support for musicians, artists and writers navigating creative blocks, perfectionism and performance anxiety. Music therapy in Berlin and online.">
+  <title>Music Therapy for Musicians and Creatives | Jordan Elias</title>
+  <meta name="description" content="Music therapy for musicians and artists exploring creative blocks, perfectionism and performance pressure, in Berlin and online. Not medical treatment.">
   <meta name="author" content="Jordan Elias">
 
   <!-- SEARCH & AI DISCOVERY -->
@@ -28,17 +32,17 @@
   <!-- OPEN GRAPH -->
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Jordan Elias Music Therapy">
-  <meta property="og:locale" content="en_DE">
+  <meta property="og:locale" content="en_US">
   <meta property="og:url" content="https://jordanelias.de/music-therapy/creative-professionals/">
-  <meta property="og:title" content="Therapy for Musicians &amp; Creative Professionals | Jordan Elias">
-  <meta property="og:description" content="Creative support for musicians, artists and writers navigating creative blocks, perfectionism and performance anxiety. Music therapy in Berlin and online.">
+  <meta property="og:title" content="Music Therapy for Musicians and Creatives | Jordan Elias">
+  <meta property="og:description" content="Music therapy for musicians and artists exploring creative blocks, perfectionism and performance pressure, in Berlin and online. Not medical treatment.">
   <meta property="og:image" content="https://jordanelias.de/images/hero.jpg">
-  <meta property="og:image:alt" content="Jordan Elias, music therapist and musician">
+  <meta property="og:image:alt" content="Jordan Elias, board-certified music therapist in Berlin">
 
   <!-- TWITTER/X CARD -->
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Therapy for Musicians &amp; Creative Professionals | Jordan Elias">
-  <meta name="twitter:description" content="Creative support for musicians, artists and writers navigating creative blocks, perfectionism and performance anxiety. Music therapy in Berlin and online.">
+  <meta name="twitter:title" content="Music Therapy for Musicians and Creatives | Jordan Elias">
+  <meta name="twitter:description" content="Music therapy for musicians and artists exploring creative blocks, perfectionism and performance pressure, in Berlin and online. Not medical treatment.">
   <meta name="twitter:image" content="https://jordanelias.de/images/hero.jpg">
 
   <!-- SECURITY -->
@@ -49,162 +53,145 @@
     style-src 'self' 'unsafe-inline' https://fonts.googleapis.com;
     font-src 'self' https://fonts.gstatic.com;
     script-src 'self' https://cloud.umami.is;
-    connect-src 'self' https://api-gateway.umami.dev;
-    frame-src https://complicated.life;
+    connect-src 'self' https://gateway.umami.is https://api-gateway.umami.dev;
     object-src 'none';
     base-uri 'self';
-    frame-ancestors 'none';
   ">
-  <meta http-equiv="X-Content-Type-Options" content="nosniff">
-  <meta http-equiv="Referrer-Policy" content="strict-origin-when-cross-origin">
-  <meta http-equiv="Permissions-Policy" content="camera=(), microphone=(), geolocation=()">
 
   <!-- FONTS -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Space+Grotesk:wght@500;600&display=swap" rel="stylesheet">
 
   <!-- MAIN STYLESHEET -->
   <link rel="stylesheet" href="/css/styles.css">
 
-  <!-- Structured Data -->
-<script type="application/ld+json">
+  <!-- Structured data: shared graph plus this page's service, page and FAQ -->
+  {% capture page_schema %}
 {
-  "@context": "https://schema.org",
-  "@graph": [
+  "@type": "Service",
+  "@id": "https://jordanelias.de/music-therapy/creative-professionals/#service-creatives",
+  "name": "Music Therapy for Musicians and Creative Professionals",
+  "description": "Individual music therapy sessions for musicians, writers and other creative professionals, exploring creative block, perfectionism, performance pressure and the uncertainty of a creative career. In Berlin and online. Not a medical treatment.",
+  "url": "https://jordanelias.de/music-therapy/creative-professionals/",
+  "provider": { "@id": "https://jordanelias.de/#person" },
+  "isPartOf": { "@id": "https://jordanelias.de/#service" },
+  "serviceType": "Music Therapy",
+  "availableChannel": [
     {
-      "@type": "Service",
-      "@id": "https://jordanelias.de/music-therapy/creative-professionals/#service-creatives",
-      "name": "Music Therapy for Musicians and Creative Professionals",
-      "description": "Individual music therapy addressing creative block, performance anxiety, and the psychological weight of a creative career, for musicians, writers, and other creative professionals. Available in Berlin and online, internationally.",
-      "url": "https://jordanelias.de/music-therapy/creative-professionals/",
-      "provider": { "@id": "https://jordanelias.de/#person" },
-      "isPartOf": { "@id": "https://jordanelias.de/#service" },
-      "serviceType": "Music Therapy",
-      "availableChannel": [
-        {
-          "@type": "ServiceChannel",
-          "name": "In-Person Sessions in Berlin",
-          "availableLanguage": ["English"],
-          "serviceLocation": {
-            "@type": "Place",
-            "address": { "@type": "PostalAddress", "addressLocality": "Berlin", "addressCountry": "DE" }
-          }
-        },
-        {
-          "@type": "ServiceChannel",
-          "name": "Online via Video Call",
-          "availableLanguage": ["English"],
-          "serviceUrl": "https://jordanelias.de/online-sessions/",
-          "serviceLocation": {
-            "@type": "VirtualLocation",
-            "url": "https://jordanelias.de/online-sessions/"
-          }
-        }
-      ],
-      "areaServed": [
-        { "@type": "Place", "name": "Global" },
-        { "@type": "City", "name": "Berlin" },
-        { "@type": "Country", "name": "Germany" }
-      ],
-      "audience": {
-        "@type": "Audience",
-        "audienceType": "Musicians, writers, and other creative professionals navigating creative block, performance anxiety, or the identity and instability challenges of creative work"
-      },
-      "offers": {
-        "@type": "Offer",
-        "priceCurrency": "EUR",
-        "description": "Session pricing available on request. Sliding scale available.",
-        "seller": { "@id": "https://jordanelias.de/#service" }
+      "@type": "ServiceChannel",
+      "name": "In-person sessions in Berlin",
+      "availableLanguage": ["English"],
+      "serviceLocation": {
+        "@type": "Place",
+        "address": { "@type": "PostalAddress", "addressLocality": "Berlin", "addressCountry": "DE" }
       }
     },
     {
-      "@type": "WebPage",
-      "@id": "https://jordanelias.de/music-therapy/creative-professionals/#webpage",
-      "url": "https://jordanelias.de/music-therapy/creative-professionals/",
-      "name": "Therapy for Musicians and Creative Professionals — Jordan Elias",
-      "description": "Music therapy for musicians, writers, and other creative professionals, in Berlin and online. Working with creative block, uncertainty, and identity from someone who is also a musician.",
-      "about": { "@id": "https://jordanelias.de/music-therapy/creative-professionals/#service-creatives" },
-      "author": { "@id": "https://jordanelias.de/#person" },
-      "primaryImageOfPage": { "@type": "ImageObject", "url": "https://jordanelias.de/images/hero.jpg" },
-      "isPartOf": { "@id": "https://jordanelias.de/#website" }
+      "@type": "ServiceChannel",
+      "name": "Online via video call",
+      "availableLanguage": ["English"],
+      "serviceUrl": "https://jordanelias.de/online-sessions/",
+      "serviceLocation": {
+        "@type": "VirtualLocation",
+        "url": "https://jordanelias.de/online-sessions/"
+      }
+    }
+  ],
+  "areaServed": [
+    { "@type": "City", "name": "Berlin" },
+    { "@type": "Country", "name": "Germany" }
+  ],
+  "audience": {
+    "@type": "Audience",
+    "audienceType": "Adult musicians, writers and other creative professionals"
+  },
+  "offers": {
+    "@type": "Offer",
+    "priceCurrency": "EUR",
+    "description": "Session pricing available on request. Sliding scale available.",
+    "seller": { "@id": "https://jordanelias.de/#service" }
+  }
+},
+{
+  "@type": "WebPage",
+  "@id": "https://jordanelias.de/music-therapy/creative-professionals/#webpage",
+  "url": "https://jordanelias.de/music-therapy/creative-professionals/",
+  "name": "Music Therapy for Musicians and Creatives | Jordan Elias",
+  "description": "Music therapy for musicians and artists exploring creative blocks, perfectionism and performance pressure, in Berlin and online. Not medical treatment.",
+  "inLanguage": "en",
+  "about": { "@id": "https://jordanelias.de/music-therapy/creative-professionals/#service-creatives" },
+  "author": { "@id": "https://jordanelias.de/#person" },
+  "dateModified": "2026-12-15",
+  "primaryImageOfPage": { "@type": "ImageObject", "url": "https://jordanelias.de/images/hero.jpg" },
+  "isPartOf": { "@id": "https://jordanelias.de/#website" },
+  "hasPart": { "@id": "https://jordanelias.de/music-therapy/creative-professionals/#faq-schema" }
+},
+{
+  "@type": "FAQPage",
+  "@id": "https://jordanelias.de/music-therapy/creative-professionals/#faq-schema",
+  "isPartOf": { "@id": "https://jordanelias.de/music-therapy/creative-professionals/#webpage" },
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Is writer's block or creative block actually a psychological thing, or is it just a discipline problem?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "In my experience it's rarely a discipline problem, even though it often gets treated as one. Research on blocked writers has found associations with self-criticism, perfectionism and fear of judgment, not laziness. The block is often a sign of something underneath it. Working on output alone, without attending to that, tends not to hold."
+      }
     },
     {
-      "@type": "BreadcrumbList",
-      "@id": "https://jordanelias.de/music-therapy/creative-professionals/#breadcrumb",
-      "itemListElement": [
-        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://jordanelias.de/" },
-        { "@type": "ListItem", "position": 2, "name": "Music Therapy", "item": "https://jordanelias.de/music-therapy/" },
-        { "@type": "ListItem", "position": 3, "name": "Creative Professionals", "item": "https://jordanelias.de/music-therapy/creative-professionals/" }
-      ]
+      "@type": "Question",
+      "name": "Can music therapy help with writer's block or creative block?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It may, though probably not in the way people expect. I'm less interested in productivity techniques than in what the block is protecting you from: the risk of being judged, a fear that the work won't be good enough, or grief about a version of your creative life you thought you'd have by now. Once that's clearer, the work itself sometimes starts moving again. I can't promise a result."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why do I lose confidence in my work even when people tell me it's good?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "This usually has less to do with the work itself and more to do with where your sense of worth is sitting. When identity and output are fused, outside reassurance can't really land, because the doubt was never about the piece in front of you. That is slower to shift than a technique, but it is often the more lasting change."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What makes working with you different from other kinds of support, if I'm not a musician myself?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "I'm a musician myself, so some of this isn't abstract to me: what it's like to depend on your own output for income, what it does to you when a piece of work doesn't land, and the particular tiredness of touring or freelancing without a stable structure around you. I don't assume that experience maps exactly onto yours, whatever your medium is, but it changes where the conversation starts."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can uncertainty and lack of control be worked with, rather than just endured?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "I think so. A lot of my own thinking here comes from composers who built uncertainty into the work itself, like John Cage's use of chance operations or Pauline Oliveros's Deep Listening. The idea isn't to get better at controlling outcomes. It's to practise tolerating not knowing what comes next, in a low-stakes way, until it feels less like a threat."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "My struggles are about my career and creative identity, not a diagnosis. Is that still something to bring to music therapy?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Those are legitimate things to bring. When your sense of self is bound up with your creative output, a stalled project or a bad review isn't just a professional setback, it can feel like a verdict on who you are. If you are also struggling with something that needs medical or psychotherapeutic care, I will say so and help you find it."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Are online sessions realistic if I tour or travel a lot for work?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Online sessions are part of the offer for that reason. They work across time zones and irregular schedules, which matters if your work doesn't allow a fixed weekly slot in one place."
+      }
     }
   ]
 }
-</script>
-
-  <!-- SCHEMA: FAQ -->
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    "mainEntity": [
-      {
-        "@type": "Question",
-        "name": "Is writer's block or creative block actually a psychological thing, or is it just a discipline problem?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "In my experience it's rarely a discipline problem, even though it often gets treated as one. Research on blocked writers has found real associations with self-criticism, perfectionism, and fear of judgment, not laziness. The block is usually a symptom pointing at something else. Working on output alone, without attending to what's underneath it, tends not to hold."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "Does therapy actually help with writer's block or creative block?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "It can, though probably not in the way people expect. I'm less interested in productivity techniques than in what the block is protecting you from, whether that's the risk of being judged, a fear that the work won't be good enough, or grief about a version of your creative life you thought you'd have by now. Once that's clearer, the work itself often starts moving again on its own."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "Why do I lose confidence in my work even when people tell me it's good?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "This usually has less to do with the work itself and more to do with where your sense of worth is sitting. When identity and output are fused, external reassurance can't really land, because the doubt was never actually about the piece in front of you. That's slower to shift than a technique, but it's often the more durable change."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "What makes working with you different from a general therapist, if I'm not a musician myself?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "I'm a musician myself, which means some of this isn't abstract to me: what it's like to depend on your own output for income, what it does to you when a piece of work doesn't land, the specific kind of tired that comes from touring or freelancing without a stable structure around you. I don't assume that experience maps exactly onto yours, whatever your medium is, but it changes where the conversation starts."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "Can uncertainty and lack of control actually be worked with, rather than just endured?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "I think so, yes. A lot of my own thinking here comes from composers who built uncertainty into the work itself, like John Cage's use of chance operations, or Pauline Oliveros's Deep Listening practice. The idea isn't to get better at controlling outcomes. It's to practice tolerating not knowing what comes next, in a low-stakes way, until it stops feeling like a threat."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "My struggles are about my career and creative identity, not a diagnosable condition. Is that still something to bring to therapy?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Yes. When your sense of self is bound up with your creative output, a stalled project or a bad review isn't just a professional setback, it can feel like a referendum on who you are. That's a legitimate thing to work through, whether or not it fits neatly into a clinical category."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "Are online sessions realistic if I tour or travel a lot for work?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Yes, that's part of why I offer them. Online sessions work across time zones and irregular schedules, which matters if your work doesn't allow for a fixed weekly slot in one place."
-        }
-      }
-    ]
-  }
-  </script>
+  {% endcapture %}
+  {% include schema.html extra=page_schema %}
 
 </head>
 
@@ -214,24 +201,24 @@
 
 <main>
 
-  <h1>Therapy for Musicians and Creative Professionals: Creativity, Identity and Uncertainty</h1>
+  <h1>Music Therapy for Musicians and Creative Professionals</h1>
 
   <p>
-    I work with musicians, writers, and other creative professionals navigating the
+    I work with musicians, writers and other creative professionals who are carrying the
     particular weight of a creative life, in Berlin and online. I'm a musician myself, and
     I've lived and worked between two very different scenes, in Boston and in Berlin. A lot
-    of what shows up in this work, the instability, the self-doubt, I've lived as well.
+    of what shows up in this work, the instability and the self-doubt, I've lived as well.
   </p>
 
   <p>
-    This isn't only for musicians. A lot of what's
-    underneath, the unpredictable income, the way identity gets tangled up with output, the
-    loneliness of work that depends entirely on you, can look similar across creative
-    fields. No musical experience is required to work with me, and if you're a writer, a
-    visual artist, or a performer, much of this page is written with you in mind too. You
+    This isn't only for musicians. The unpredictable income, the way identity gets tangled
+    up with output and the loneliness of work that depends entirely on you can look similar
+    across creative fields. No musical experience is required, and if you're a writer, a
+    visual artist or a performer, much of this page is written with you in mind too. You
     can read more about <a href="/music-therapy/">music therapy</a> as a whole, or about
-    <a href="/online-sessions/">online sessions</a> if you're not in Berlin, or moving
-    around a lot.
+    <a href="/online-sessions/">online sessions</a> if you're not in Berlin or you move
+    around a lot. Music therapy here is not psychotherapy or medical treatment, and it does
+    not replace either.
   </p>
 
   <div class="cta-wrap">
@@ -241,122 +228,120 @@
   <h2>A Bit About Me</h2>
 
   <p>
-    I have a background in cognitive neuroscience and music therapy, and I also have a
-    background as a musician, one that's taken shape across two countries and two fairly
-    different music scenes. There
-    are things about a creative and international life that are hard to fully understand if you haven't
-    lived them: what it does to your sense of stability to depend on your own output for
-    income, and what that does to your self worth.
-    why it feels impossible to not 'take it personally' when the work is, in a sense, you.
+    I have a background in cognitive neuroscience and music therapy, and I'm a working
+    musician whose career has taken shape across two countries and two fairly different
+    scenes. Some things about a creative and international life are hard to understand
+    unless you've lived them: what it does to your sense of stability to depend on your own
+    output for income, what that does to your sense of worth, and why it feels impossible
+    not to take it personally when the work is, in a sense, you.
   </p>
 
   <p>
-    Everyone's relationship to their own creative life is
-    unique. But I think the starting point of a
-    conversation is different when the person across from you has actually lived
-    some version of this uncertainty.
+    Everyone's relationship to their own creative life is unique. But I think the starting
+    point of a conversation is different when the person across from you has lived some
+    version of this uncertainty.
   </p>
 
   <h2>The Work</h2>
 
   <p>
     Creative work carries pressures that are structural, not personal, even though they
-    tend to get experienced as personal failings. Income is wildly irregular, and that keeps a nervous system in a low-grade state of vigilance for long
-    enough that it can start to feel like a personality trait rather than a response to
-    conditions. Touring and travel disrupt sleep and relationships and any real sense of a
-    stable base. And self-worth has a way of fusing with output, so that a stalled project
-    or a harsh review stops being a professional setback and starts to feel like a
-    reflection of who you are.
+    tend to be experienced as personal failings. Income is wildly irregular, and that can
+    keep a nervous system in a low-grade state of vigilance for long enough that it starts
+    to feel like a personality trait rather than a response to conditions. Touring and
+    travel disrupt sleep, relationships and any real sense of a stable base. And self-worth
+    has a way of fusing with output, so that a stalled project or a harsh review stops
+    being a professional setback and starts to feel like a reflection of who you are.
   </p>
 
   <p>
-    It's a reasonable response to really demanding
-    conditions, and I think one of the more useful early shifts is simply treating it as
-    legitimate rather than something to just quietly push through.
+    That vigilance is a reasonable response to demanding conditions, and one of the more
+    useful early shifts is to treat it as legitimate rather than something to quietly push
+    through.
   </p>
 
   <h2>The Block</h2>
 
   <p>
-    Writer's block, the procrastination, the dread of opening the file or
-    picking up an instrument, is rarely a problem of technique or talent, even though it
-    often gets treated that way. Research on blocked writers has consistently found it
-    associated with things like self-criticism, perfectionism, and fear of judgment, not
-    a lack of discipline. More often the block is a symptom of something else entirely:
-    exhaustion, a fear of being judged that has
-    turned into a fear of trying at all, a nervous system too flooded, or too shut down,
-    to access anything generative.
+    Writer's block, the procrastination, the dread of opening the file or picking up an
+    instrument, is rarely a problem of technique or talent, even though it often gets
+    treated that way. Research on blocked writers has found it associated with
+    self-criticism, perfectionism and fear of judgment, not a lack of discipline. More
+    often the block points at something else: exhaustion, a fear of being judged that has
+    turned into a fear of trying at all, or a nervous system too flooded, or too shut down,
+    to reach anything generative.
   </p>
 
   <p>
     Approaching the block head-on, as if it were a willpower problem, tends not to work,
     because it usually isn't one. Working with what sits underneath it, the fear, the
-    exhaustion, the perfectionism, tends to move things that pushing through cannot.
+    exhaustion and the perfectionism, tends to move things that pushing through cannot.
   </p>
 
   <p>Read more about what's behind <a href="/blog/creative-block/">creative block</a>.</p>
 
-  <h3>Letting Go of Control: Chance, Indeterminacy, and Deep Listening</h3>
+  <h3>Letting Go of Control: Chance, Indeterminacy and Deep Listening</h3>
 
   <p>
-    A lot of my own thinking about creative block comes from composers who think about
-    uncertainty in their work. John Cage used
-    chance operations, dice, the I Ching, to decide what notes would occur and when, partly
-    as a way of removing his own intention and control from the piece. Pauline Oliveros
-    developed Deep Listening, a practice of shifting from focal attention, the spotlight we
-    usually operate in, toward a wider, more global kind of listening that takes in
-    everything at once. Steve Reich's early phase pieces let two identical patterns drift
-    slowly out of sync and back together again, treating the unfolding of the process itself
-    as the composition, rather than something to control toward a fixed outcome.
+    A lot of my own thinking about creative block comes from composers who work with
+    uncertainty. John Cage used chance operations, dice and the I Ching, to decide what
+    notes would occur and when, partly as a way of removing his own intention and control
+    from the piece. Pauline Oliveros developed Deep Listening, a practice of shifting from
+    focal attention, the spotlight we usually operate in, toward a wider, more global kind
+    of listening that takes in everything at once. Steve Reich's early phase pieces let two
+    identical patterns drift slowly out of sync and back together again, treating the
+    unfolding of the process itself as the composition rather than something to control
+    toward a fixed outcome.
   </p>
 
   <p>
-    I think there's something clinically useful in all three of these approaches, and I've
-    written about this at more length on <a href="/blog/indeterminacy-in-music-and-life/">my
-    blog</a>, if you'd like to read further. What they share is a shift away from trying to
-    predict or control the outcome, and toward tolerating, even getting curious about, not
-    knowing what happens next. For a lot of creative block, especially the kind rooted in
-    perfectionism, that shift matters more than any specific technique. In sessions, this
-    might look like using found sounds or voice memos and randomising their order, their
-    volume, or how much they overlap. It might mean bringing in something like Brian Eno's
-    Oblique Strategies, a deck of cards with prompts designed to interrupt a stuck
-    process, or trying a version of blackout poetry, where you work from constraint and
-    removal rather than a blank page. The common thread is loosening the grip of control, changing the medium, letting something unplanned happen.
+    I find all three useful in sessions, and I've written about this at more length on
+    <a href="/blog/indeterminacy-in-music-and-life/">my blog</a>. What they share is a shift
+    away from predicting or controlling the outcome, and toward tolerating, even getting
+    curious about, not knowing what happens next. For creative block rooted in
+    perfectionism, that shift can matter more than any specific technique. In sessions, this
+    might look like using found sounds or voice memos and randomizing their order, their
+    volume or how much they overlap. It might mean bringing in Brian Eno's Oblique
+    Strategies, a deck of cards with prompts designed to interrupt a stuck process, or trying
+    a version of blackout poetry, where you work from constraint and removal rather than a
+    blank page. The common thread is loosening the grip of control, changing the medium and
+    letting something unplanned happen.
   </p>
 
-  <h2>Performance, Perfectionism, and the Body</h2>
+  <h2>Performance, Perfectionism and the Body</h2>
 
   <p>
-    Performance anxiety, before a show, a reading, an opening, a deadline, has a
-    physiological layer and an identity layer, and I think both usually need attention. The
-    physiological layer is the nervous system's activation itself: elevated heart rate,
-    shallow breathing, a body bracing for evaluation. Music offers a fairly direct route
-    into working with that activation, using rhythm and tempo and structure to shift a
-    physical state in ways that reasoning on its own often can't reach.
+    Performance pressure, before a show, a reading, an opening or a deadline, has a
+    physical layer and an identity layer, and both usually need attention. The physical
+    layer is the body's own activation: a raised heart rate, shallow breathing, a body
+    bracing for evaluation. Music offers a fairly direct way to explore that activation,
+    using rhythm, tempo and structure to notice and shift how the body feels, in ways that
+    reasoning on its own often can't reach.
   </p>
 
   <p>
-    Creative work can also be deeply attached to our identity as an artist and a person. When your output is fused with your sense of
-    worth, a single performance stops being one event among many and becomes something
-    closer to a verdict. Untangling identity from output, so that a bad night is a bad
-    night and not evidence about who you are, is not fast work, but it's often the change
-    that actually holds.
+    Creative work can also be deeply attached to our identity as an artist and as a person.
+    When your output is fused with your sense of worth, a single performance stops being one
+    event among many and becomes something closer to a verdict. Untangling identity from
+    output, so that a bad night is a bad night and not evidence about who you are, is not
+    fast work, but it's often the change that lasts.
   </p>
 
   <h2>Touring and Instability</h2>
 
   <p>
     A lot of creative careers happen in motion, between cities, time zones, temporary
-    housing, unpredictable schedules. It's easy to normalise the cost of that because it
-    comes with the territory: disrupted sleep, relationships and routines that are hard to
+    housing and unpredictable schedules. It's easy to normalize the cost because it comes
+    with the territory: disrupted sleep, relationships and routines that are hard to
     maintain, a body that never quite settles because part of it is always anticipating the
     next departure.
   </p>
 
   <p>
-    This is something I have dealt with having lived and worked between Boston and Berlin. In sessions, this can mean working with the practical rhythms of touring or
-    international creative life directly, building regulation tools that actually travel
-    with you, and making some sense of what "home" means when your work keeps you moving.
+    I know this from living and working between Boston and Berlin. In sessions, this can
+    mean working directly with the practical rhythms of touring or international creative
+    life, building routines and listening practices that travel with you, and making some
+    sense of what "home" means when your work keeps you moving.
   </p>
 
   <h2>Working With Music in Sessions</h2>
@@ -368,64 +353,60 @@
 
   <ul>
     <li>
-      <strong>Working with creative block:</strong> Figuring out what's actually underneath
-      a block, exhaustion, fear, perfectionism, grief, rather than treating it as a
-      discipline problem, and building a practice that can hold setbacks without falling
-      apart.
+      <strong>Working with creative block:</strong> Exploring what sits underneath a block,
+      such as exhaustion, fear, perfectionism or grief, rather than treating it as a
+      discipline problem, and building a practice that can hold setbacks.
     </li>
     <li>
-      <strong>Chance, constraint, and letting go of control:</strong> Drawing on chance
-      operations, Deep Listening, Oblique Strategies-style prompts, or constraint-based
-      exercises like blackout poetry, to practice tolerating uncertainty rather than
+      <strong>Chance, constraint and letting go of control:</strong> Drawing on chance
+      operations, Deep Listening, Oblique Strategies-style prompts or constraint-based
+      exercises like blackout poetry, to practise tolerating uncertainty rather than
       eliminating it.
     </li>
     <li>
-      <strong>Performance and nervous system work:</strong> Using tempo, rhythm, and musical
-      structure to work with pre-performance activation directly, alongside the slower work
-      of untangling self-worth from outcome.
+      <strong>Performance and the body:</strong> Using tempo, rhythm and musical structure
+      to explore pre-performance activation, alongside the slower work of untangling
+      self-worth from outcome.
     </li>
     <li>
-      <strong>Verbal processing with music as anchor:</strong> Using songs, creative
-      references, or your own work as a way into reflection on what's underneath the
+      <strong>Conversation with music as an anchor:</strong> Using songs, creative
+      references or your own work as a way into reflecting on what's underneath the
       professional surface.
     </li>
     <li>
-      <strong>Career and identity work:</strong> Making space for the parts of a creative
-      career that rarely get treated as legitimate, instability, comparison, touring, the
-      fusion of self-worth with output.
+      <strong>Career and identity:</strong> Making space for the parts of a creative career
+      that rarely get treated as legitimate: instability, comparison, touring and the fusion
+      of self-worth with output.
     </li>
     <li>
-      <strong>Between-session work via the Sensory Intelligence Lab:</strong> Soundscapes
+      <strong>Between-session tools from the Sensory Intelligence Lab:</strong> Soundscapes
       and journaling tools built to travel with an unpredictable schedule, available any
       time at <a href="https://lab.jordanelias.de" target="_blank" rel="noopener noreferrer">lab.jordanelias.de</a>.
     </li>
   </ul>
 
   <p>
-    You'll never be required to perform, share creative work, or engage with music in a way
+    You'll never be required to perform, share creative work or engage with music in a way
     that feels uncomfortable. Everything is paced by you.
   </p>
 
-  <h2>Who This is For</h2>
+  <h2>Who This Work Is For</h2>
 
   <ul>
-    <li>Musicians, writers, artists, performers, or other creative professionals, whether creative work is your full livelihood or something you're trying to make room for alongside other work</li>
-    <li>People experiencing creative block, perfectionism, or a fraught relationship with their own process</li>
-    <li>People navigating performance anxiety before shows, readings, exhibitions, or submissions</li>
+    <li>Adult musicians, writers, artists, performers and other creative professionals, whether creative work is your full livelihood or something you're trying to make room for alongside other work</li>
+    <li>People experiencing creative block, perfectionism or a fraught relationship with their own process</li>
+    <li>People feeling the pressure of performing before shows, readings, exhibitions or submissions</li>
     <li>Anyone living with the financial or scheduling instability that tends to come with creative or freelance work</li>
-    <li>People touring, travelling frequently, or living between countries as part of their work</li>
+    <li>People touring, travelling frequently or living between countries as part of their work</li>
     <li>Anyone whose sense of self is closely tied to their creative output, in a way that makes setbacks feel disproportionately heavy</li>
-    
-    
     <li>People who also identify as queer or LGBTQIA+</li>
   </ul>
 
-  <h2>In Berlin, and Online, Internationally</h2>
+  <h2>In Berlin and Online</h2>
 
   <p>
-    Sessions are available in person in Berlin and online for English-speaking clients
-    across Europe and elsewhere, including the United States. Online sessions are built
-    with touring and international creative life in mind, able to work around irregular
+    Sessions are available in person in Berlin and online in English. Online sessions are
+    built with touring and international creative life in mind, able to work around irregular
     schedules and time zones rather than requiring a fixed weekly slot in one place.
   </p>
 
@@ -436,16 +417,24 @@
   <h2>Getting Started</h2>
 
   <p>
-    The first step is a free 30-minute consultation, a conversation about what brought you
-    here, what you're hoping for, and whether working together feels like a good fit. There's
-    no pressure and no assessment involved. You don't need to arrive with a clear plan of action. We can work that out together.
+    The first step is a free 30-minute consultation: a conversation about what brought you
+    here, what you're hoping for and whether working together feels like a good fit. There's
+    no pressure and no assessment involved. You don't need to arrive with a clear plan; we
+    can work that out together.
+  </p>
+
+  <p>
+    Music therapy here is not psychotherapy or medical treatment, and it can sit alongside
+    any medical or psychotherapeutic care you already have. If you need medical help, please
+    see a doctor. In an emergency call 112. In Germany, the Telefonseelsorge (0800 111 0 111
+    or 0800 111 0 222, free and open 24 hours) offers someone to talk to in a crisis.
   </p>
 
   <div class="cta-wrap">
     <a href="/contact/" class="cta-btn">Book a free intro call</a>
   </div>
 
-  <section id="faq" aria-label="Frequently Asked Questions">
+  <section id="faq" aria-label="Frequently asked questions">
     <h2>Frequently Asked Questions</h2>
     <ul class="faq-list">
 
@@ -457,19 +446,19 @@
           </span>
         </button>
         <div class="faq-answer" role="region">
-          <p>In my experience it's rarely a discipline problem, even though it often gets treated as one. Research on blocked writers has found real associations with self-criticism, perfectionism, and fear of judgment, not laziness. The block is usually a symptom pointing at something else. Working on output alone, without attending to what's underneath it, tends not to hold.</p>
+          <p>In my experience it's rarely a discipline problem, even though it often gets treated as one. Research on blocked writers has found associations with self-criticism, perfectionism and fear of judgment, not laziness. The block is often a sign of something underneath it. Working on output alone, without attending to that, tends not to hold.</p>
         </div>
       </li>
 
       <li class="faq-item">
         <button class="faq-question" aria-expanded="false">
-          Does therapy actually help with writer's block or creative block?
+          Can music therapy help with writer's block or creative block?
           <span class="faq-icon" aria-hidden="true">
             <svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
           </span>
         </button>
         <div class="faq-answer" role="region">
-          <p>It can, though probably not in the way people expect. I'm less interested in productivity techniques than in what the block is protecting you from, whether that's the risk of being judged, a fear that the work won't be good enough, or grief about a version of your creative life you thought you'd have by now. Once that's clearer, the work itself often starts moving again on its own.</p>
+          <p>It may, though probably not in the way people expect. I'm less interested in productivity techniques than in what the block is protecting you from: the risk of being judged, a fear that the work won't be good enough, or grief about a version of your creative life you thought you'd have by now. Once that's clearer, the work itself sometimes starts moving again. I can't promise a result.</p>
         </div>
       </li>
 
@@ -481,43 +470,43 @@
           </span>
         </button>
         <div class="faq-answer" role="region">
-          <p>This usually has less to do with the work itself and more to do with where your sense of worth is sitting. When identity and output are fused, external reassurance can't really land, because the doubt was never actually about the piece in front of you. That's slower to shift than a technique, but it's often the more durable change.</p>
+          <p>This usually has less to do with the work itself and more to do with where your sense of worth is sitting. When identity and output are fused, outside reassurance can't really land, because the doubt was never about the piece in front of you. That is slower to shift than a technique, but it is often the more lasting change.</p>
         </div>
       </li>
 
       <li class="faq-item">
         <button class="faq-question" aria-expanded="false">
-          What makes working with you different from a general therapist, if I'm not a musician myself?
+          What makes working with you different from other kinds of support, if I'm not a musician myself?
           <span class="faq-icon" aria-hidden="true">
             <svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
           </span>
         </button>
         <div class="faq-answer" role="region">
-          <p>I'm a musician myself, so some of this isn't abstract to me: what it's like to depend on your own output for income, what it does to you when a piece of work doesn't land, the specific kind of tired that comes from touring or freelancing without a stable structure around you. I don't assume that experience maps exactly onto yours, whatever your medium is, but it changes where the conversation starts.</p>
+          <p>I'm a musician myself, so some of this isn't abstract to me: what it's like to depend on your own output for income, what it does to you when a piece of work doesn't land, and the particular tiredness of touring or freelancing without a stable structure around you. I don't assume that experience maps exactly onto yours, whatever your medium is, but it changes where the conversation starts.</p>
         </div>
       </li>
 
       <li class="faq-item">
         <button class="faq-question" aria-expanded="false">
-          Can uncertainty and lack of control actually be worked with, rather than just endured?
+          Can uncertainty and lack of control be worked with, rather than just endured?
           <span class="faq-icon" aria-hidden="true">
             <svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
           </span>
         </button>
         <div class="faq-answer" role="region">
-          <p>I think so, yes. A lot of my own thinking here comes from composers who built uncertainty into the work itself, like John Cage's use of chance operations, or Pauline Oliveros's Deep Listening practice. The idea isn't to get better at controlling outcomes. It's to practice tolerating not knowing what comes next, in a low-stakes way, until it stops feeling like a threat.</p>
+          <p>I think so. A lot of my own thinking here comes from composers who built uncertainty into the work itself, like John Cage's use of chance operations or Pauline Oliveros's Deep Listening. The idea isn't to get better at controlling outcomes. It's to practise tolerating not knowing what comes next, in a low-stakes way, until it feels less like a threat.</p>
         </div>
       </li>
 
       <li class="faq-item">
         <button class="faq-question" aria-expanded="false">
-          My struggles are about my career and creative identity, not a diagnosable condition. Is that still something to bring to therapy?
+          My struggles are about my career and creative identity, not a diagnosis. Is that still something to bring to music therapy?
           <span class="faq-icon" aria-hidden="true">
             <svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
           </span>
         </button>
         <div class="faq-answer" role="region">
-          <p>Yes. When your sense of self is bound up with your creative output, a stalled project or a bad review isn't just a professional setback, it can feel like a referendum on who you are. That's a legitimate thing to work through, whether or not it fits neatly into a clinical category.</p>
+          <p>Those are legitimate things to bring. When your sense of self is bound up with your creative output, a stalled project or a bad review isn't just a professional setback, it can feel like a verdict on who you are. If you are also struggling with something that needs medical or psychotherapeutic care, I will say so and help you find it.</p>
         </div>
       </li>
 
@@ -529,7 +518,7 @@
           </span>
         </button>
         <div class="faq-answer" role="region">
-          <p>Yes, that's part of why I offer them. Online sessions work across time zones and irregular schedules, which matters if your work doesn't allow for a fixed weekly slot in one place.</p>
+          <p>Online sessions are part of the offer for that reason. They work across time zones and irregular schedules, which matters if your work doesn't allow a fixed weekly slot in one place.</p>
         </div>
       </li>
 
@@ -538,9 +527,7 @@
 
 </main>
 
-<footer>
-  <p>© 2025-2026 Jordan Elias</p>
-</footer>
+{% include footer.html %}
 
 <script src="/js/header.js"></script>
 <script src="/js/faq.js"></script>
