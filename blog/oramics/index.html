@@ -1,4 +1,8 @@
 ---
+breadcrumbs:
+  - name: "Blog"
+    url: /blog/
+  - name: "Oramics machine"
 ---
 
 <!DOCTYPE html>
@@ -6,156 +10,48 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Oramics Machine: drawing sound</title>
-  <meta name="description" content="An interactive recreation of Daphne Oram's Oramics machine — draw on a canvas to compose sound directly in your browser.">
+
+  <!-- Umami data analytics tag -->
+  <script defer src="https://cloud.umami.is/script.js" data-website-id="b465c3e2-0fb1-4c36-b5db-6eaf0fe05cb7"></script>
+
+  <title>Oramics: Draw Sound in Your Browser | Jordan Elias</title>
+  <meta name="description" content="Draw on a canvas to compose sound with this free recreation of Daphne Oram's Oramics machine, plus the story of her graphical sound synthesis.">
   <meta name="author" content="Jordan Elias">
-  
-  <!-- SEARCH & AI DISCOVERY -->
+
   <meta name="robots" content="index, follow">
   <meta name="googlebot" content="index, follow">
   <meta name="bingbot" content="index, follow">
 
-  <!-- CANONICAL -->
   <link rel="canonical" href="https://jordanelias.de/blog/oramics/">
-
-    <!-- FAVICON -->
   <link rel="icon" type="image/png" sizes="64x64" href="/images/favicon.png">
 
-  <!-- OPEN GRAPH -->
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="Jordan Elias Music Therapy">
-  <meta property="og:locale" content="en_DE">
+  <meta property="og:locale" content="en_US">
   <meta property="og:url" content="https://jordanelias.de/blog/oramics/">
-  <meta property="og:title" content="Oramics Machine: drawing sound">
-  <meta property="og:description" content="An interactive recreation of Daphne Oram's Oramics machine. Draw directly on a canvas to compose sound while exploring one of the earliest forms of graphical sound synthesis.">
+  <meta property="og:title" content="Oramics: Draw Sound in Your Browser | Jordan Elias">
+  <meta property="og:description" content="Draw on a canvas to compose sound with this free recreation of Daphne Oram's Oramics machine, plus the story of her graphical sound synthesis.">
   <meta property="og:image" content="https://jordanelias.de/images/hero.jpg">
-  <meta property="og:image:alt" content="Jordan Elias, music therapist">
+  <meta property="og:image:alt" content="Jordan Elias, board-certified music therapist in Berlin">
   <meta property="article:published_time" content="2026-05-04">
-  <meta property="article:author" content="https://jordanelias.de/about/">
-  <meta property="article:section" content="Electronic Music">
+  <meta property="article:modified_time" content="2026-12-14">
+  <meta property="article:author" content="Jordan Elias">
+  <meta property=x>
   <meta property="article:tag" content="Daphne Oram">
-  <meta property="article:tag" content="Oramics">
-  <meta property="article:tag" content="Electronic Music">
-  <meta property="article:tag" content="Sound Synthesis">
-  <meta property="article:tag" content="Graphic Scores">
+  <meta property="article:tag" content="graphic scores">
 
-  <!-- TWITTER/X CARD -->
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Oramics Machine: drawing sound">
-  <meta name="twitter:description" content="An interactive recreation of Daphne Oram's Oramics machine. Draw directly on a canvas to compose sound while exploring one of the earliest forms of graphical sound synthesis.">
+  <meta name="twitter:title" content="Oramics: Draw Sound in Your Browser | Jordan Elias">
+  <meta name="twitter:description" content="Draw on a canvas to compose sound with this free recreation of Daphne Oram's Oramics machine, plus the story of her graphical sound synthesis.">
   <meta name="twitter:image" content="https://jordanelias.de/images/hero.jpg">
 
-  <!-- STRUCTURED DATA -->
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "Person",
-      "@id": "https://jordanelias.de/#person",
-      "name": "Jordan Elias",
-      "honorificSuffix": "MT-BC",
-      "jobTitle": "Board-Certified Music Therapist",
-      "url": "https://jordanelias.de/",
-      "image": "https://jordanelias.de/images/headshot.jpg",
-      "email": "jordanelias@proton.me",
-      "address": { "@type": "PostalAddress", "addressLocality": "Berlin", "postalCode": "12047", "addressCountry": "DE" },
-      "worksFor": { "@id": "https://jordanelias.de/#service" },
-      "alumniOf": [
-        { "@type": "EducationalOrganization", "name": "Freie Universität Berlin", "sameAs": "https://www.fu-berlin.de/" },
-        { "@type": "EducationalOrganization", "name": "Berklee College of Music", "sameAs": "https://www.berklee.edu/" }
-      ],
-      "hasCredential": {
-        "@type": "EducationalOccupationalCredential",
-        "name": "Board Certified Music Therapist (MT-BC)",
-        "credentialCategory": "Professional Certification",
-        "recognizedBy": { "@type": "Organization", "name": "Certification Board for Music Therapists", "url": "https://www.cbmt.org/" }
-      },
-      "knowsAbout": ["Music Therapy","Neurodiversity","Autism","ADHD","Anxiety","Burnout","Emotional Regulation","Neuroscience of Music","Creative Therapy","Trauma-Informed Practice","Music and Neuroplasticity","Queer Affirming Therapy"],
-      "sameAs": ["https://www.instagram.com/music_therapy_berlin/"]
-    },
-    {
-      "@type": "ProfessionalService",
-      "@id": "https://jordanelias.de/#service",
-      "name": "Jordan Elias Music Therapy",
-      "url": "https://jordanelias.de/",
-      "founder": { "@id": "https://jordanelias.de/#person" }
-    },
-    {
-      "@type": "WebSite",
-      "@id": "https://jordanelias.de/#website",
-      "url": "https://jordanelias.de/",
-      "name": "Jordan Elias Music Therapy",
-      "publisher": { "@id": "https://jordanelias.de/#service" }
-    },
-    {
-      "@type": "Blog",
-      "@id": "https://jordanelias.de/blog/#blog",
-      "name": "Jordan Elias Music Therapy Blog",
-      "url": "https://jordanelias.de/blog/",
-      "publisher": { "@id": "https://jordanelias.de/#service" },
-      "inLanguage": "en"
-    },
-    {
-      "@type": "BlogPosting",
-      "@id": "https://jordanelias.de/blog/oramics/#post",
-      "headline": "Oramics Machine: drawing sound",
-      "description": "An interactive recreation of Daphne Oram's Oramics machine. Draw directly on a canvas to compose sound while exploring one of the earliest forms of graphical sound synthesis.",
-      "url": "https://jordanelias.de/blog/oramics/",
-      "datePublished": "2026-05-04",
-      "dateModified": "2026-05-04",
-      "inLanguage": "en",
-      "author": { "@id": "https://jordanelias.de/#person" },
-      "publisher": { "@id": "https://jordanelias.de/#service" },
-      "image": { "@type": "ImageObject", "url": "https://jordanelias.de/images/hero.jpg" },
-      "isPartOf": { "@id": "https://jordanelias.de/blog/#blog" },
-      "mainEntityOfPage": { "@id": "https://jordanelias.de/blog/oramics/#webpage" },
-      "mentions": { "@id": "https://jordanelias.de/blog/oramics/#app" },
-      "about": [
-        { "@type": "Person", "name": "Daphne Oram", "sameAs": "https://en.wikipedia.org/wiki/Daphne_Oram" },
-        { "@type": "Thing", "name": "Electronic music", "sameAs": "https://en.wikipedia.org/wiki/Electronic_music" },
-        { "@type": "Thing", "name": "Sound synthesis", "sameAs": "https://en.wikipedia.org/wiki/Sound_synthesis" },
-        { "@type": "Thing", "name": "Graphical sound", "sameAs": "https://en.wikipedia.org/wiki/Graphical_sound" }
-      ],
-      "keywords": "Oramics, Daphne Oram, electronic music, sound synthesis, graphical sound, BBC Radiophonic Workshop, experimental music, music technology, graphic notation, music therapy"
-    },
-    {
-      "@type": "WebApplication",
-      "@id": "https://jordanelias.de/blog/oramics/#app",
-      "name": "Oramics Machine",
-      "url": "https://jordanelias.de/blog/oramics/",
-      "applicationCategory": "MusicApplication",
-      "operatingSystem": "Any (Web Browser)",
-      "isAccessibleForFree": true,
-      "description": "An interactive recreation of Daphne Oram's Oramics machine that lets you draw directly on a canvas to compose sound.",
-      "creator": { "@id": "https://jordanelias.de/#person" }
-    },
-    {
-      "@type": "WebPage",
-      "@id": "https://jordanelias.de/blog/oramics/#webpage",
-      "url": "https://jordanelias.de/blog/oramics/",
-      "name": "Oramics Machine: drawing sound | Jordan Elias",
-      "description": "An interactive recreation of Daphne Oram's Oramics machine. Draw directly on a canvas to compose sound while exploring one of the earliest forms of graphical sound synthesis.",
-      "author": { "@id": "https://jordanelias.de/#person" },
-      "primaryImageOfPage": { "@type": "ImageObject", "url": "https://jordanelias.de/images/hero.jpg" },
-      "isPartOf": { "@id": "https://jordanelias.de/#website" }
-    },
-    {
-      "@type": "BreadcrumbList",
-      "@id": "https://jordanelias.de/blog/oramics/#breadcrumb",
-      "itemListElement": [
-        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://jordanelias.de/" },
-        { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://jordanelias.de/blog/" },
-        { "@type": "ListItem", "position": 3, "name": "Oramics Machine", "item": "https://jordanelias.de/blog/oramics/" }
-      ]
-    }
-  ]
-}
-</script>
-  
-  <!-- FONTS -->
+  <!-- CSP: 'unsafe-inline' scripts are needed for the page's inline engine script -->
+  <meta http-equiv="Content-Security-Policy"
+  content="default-src 'self'; img-src 'self' data: https:; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; script-src 'self' 'unsafe-inline' https://cloud.umami.is; connect-src 'self' https://gateway.umami.is https://api-gateway.umami.dev https://newsletter.jordanphilipelias.workers.dev; object-src 'none'; base-uri 'self';">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Space+Grotesk:wght@500;600&display=swap" rel="stylesheet">
-  <!-- MAIN STYLESHEET -->
   <link rel="stylesheet" href="/css/styles.css">
 
   <style>
@@ -190,6 +86,8 @@
       padding-top: 2rem;
       overflow: hidden;
     }
+    .page-content h1 { font-size: 2.4rem; margin: 0 0 .4em; }
+    .made-by { margin: 0 0 1.5em; }
     .vertical-title span {
       font-family: 'Space Grotesk', sans-serif;
       font-size: 1.1rem;
@@ -515,16 +413,67 @@
       .preset-row { display: none; }
     }
   </style>
+
+  <!-- Structured data: shared graph plus this page's article, app and page -->
+  {% capture page_schema %}
+{
+  "@type": "BlogPosting",
+  "@id": "https://jordanelias.de/blog/oramics/#post",
+  "headline": "Oramics: drawing sound",
+  "description": "Draw on a canvas to compose sound with this free recreation of Daphne Oram's Oramics machine, plus the story of her graphical sound synthesis.",
+  "url": "https://jordanelias.de/blog/oramics/",
+  "datePublished": "2026-05-04",
+  "dateModified": "2026-12-14",
+  "inLanguage": "en",
+  "author": { "@id": "https://jordanelias.de/#person" },
+  "publisher": { "@id": "https://jordanelias.de/#service" },
+  "image": { "@type": "ImageObject", "url": "https://jordanelias.de/images/hero.jpg" },
+  "isPartOf": { "@id": "https://jordanelias.de/blog/#blog" },
+  "mainEntityOfPage": { "@id": "https://jordanelias.de/blog/oramics/#webpage" },
+  "mentions": { "@id": "https://jordanelias.de/blog/oramics/#app" },
+  "about": [
+    { "@type": "Person", "name": "Daphne Oram", "sameAs": "https://en.wikipedia.org/wiki/Daphne_Oram" },
+    { "@type": "Thing", "name": "Electronic music", "sameAs": "https://en.wikipedia.org/wiki/Electronic_music" },
+    { "@type": "Thing", "name": "Sound synthesis", "sameAs": "https://en.wikipedia.org/wiki/Sound_synthesis" },
+    { "@type": "Thing", "name": "Graphical sound", "sameAs": "https://en.wikipedia.org/wiki/Graphical_sound" }
+  ],
+  "keywords": "Oramics machine, Daphne Oram, graphical sound, draw sound, electronic music, graphic score"
+},
+{
+  "@type": "WebApplication",
+  "@id": "https://jordanelias.de/blog/oramics/#app",
+  "name": "Oramics",
+  "url": "https://jordanelias.de/blog/oramics/",
+  "applicationCategory": "MusicApplication",
+  "operatingSystem": "Any (web browser)",
+  "isAccessibleForFree": true,
+  "description": "A free browser instrument where you draw on a canvas to control pitch, volume, vibrato and timbre, recreating Daphne Oram's Oramics machine.",
+  "creator": { "@id": "https://jordanelias.de/#person" }
+},
+{
+  "@type": "WebPage",
+  "@id": "https://jordanelias.de/blog/oramics/#webpage",
+  "url": "https://jordanelias.de/blog/oramics/",
+  "name": "Oramics: Draw Sound in Your Browser | Jordan Elias",
+  "description": "Draw on a canvas to compose sound with this free recreation of Daphne Oram's Oramics machine, plus the story of her graphical sound synthesis.",
+  "dateModified": "2026-12-14",
+  "inLanguage": "en",
+  "primaryImageOfPage": { "@type": "ImageObject", "url": "https://jordanelias.de/images/hero.jpg" },
+  "isPartOf": { "@id": "https://jordanelias.de/#website" }
+}
+  {% endcapture %}
+  {% include schema.html extra=page_schema %}
 </head>
+
 <body>
 
 {% include header.html %}
 
 <div class="page-wrap">
 
-  <h1 class="vertical-title" aria-hidden="true">
+  <div class="vertical-title" aria-hidden="true">
     <span>Oramics</span>
-  </h1>
+  </div>
 
   <main class="page-content">
     <article>
@@ -627,13 +576,14 @@
 
       <!-- ══ ARTICLE ══ -->
       <section>
-        <h2>Oramics: drawing sound</h2>
+        <h1>Oramics machine: drawing sound</h1>
         <p class="post-meta"><time datetime="2026-05-04">May 4, 2026</time></p>
-        <p>Written by Jordan Elias, MT-BC</p>
 
         <p class="post-intro">
-          In 1957, a BBC radiophonic engineer named Daphne Oram left her job to build a machine that could translate drawn marks into music. She called it the Oramics machine. This is a browser-based version of that idea.
+          In 1957, a BBC radiophonic engineer named Daphne Oram left her job to build a machine that could translate drawn marks into music. She called it the Oramics machine. This is a browser-based version of that idea: draw on the canvas above, press play, and hear your drawing.
         </p>
+
+        <p class="made-by">Made by <a href="/about/">Jordan Elias</a>, a board-certified <a href="/music-therapy/">music therapist</a> in Berlin.</p>
       </section>
 
       <section>
@@ -722,13 +672,13 @@
 
         <p>The Oramics machine was a physical object. You bent over it, you touched the film, you painted on it. There was a bodily engagement with the material of sound-making that is largely absent from working with a digital audio workstation. When Oram drew a pitch curve on the film, her hand was moving through space in a way that had a direct relationship to the pitch movement she was creating: higher on the film meant higher in frequency, and her arm was actually moving upward to make it.</p>
 
-        <p>This spatial mapping between gesture and sound is something that a few music therapists have become interested in, not as a historical curiosity but as a working principle. The body's spatial sense is deeply connected to musical perception. We talk about high and low notes as though they occupy physical space. We feel rhythm in the body before we conceptualize it. The experience of making sound through a gesture that is spatially continuous with the sound's parameters may have a different quality than the experience of programming the same sound through a menu.</p>
+        <p>This spatial mapping between gesture and sound is an idea I find useful in my own work, not only as a historical curiosity but as a working principle. The body's spatial sense is deeply connected to musical perception. We talk about high and low notes as though they occupy physical space. We feel rhythm in the body before we conceptualize it. The experience of making sound through a gesture that is spatially continuous with the sound's parameters may have a different quality than the experience of programming the same sound through a menu.</p>
 
         <p>Draw something. Listen to it. Notice whether the shape of what you drew corresponds to what you hear, and whether that correspondence feels meaningful or arbitrary. This is the question Oram was working on for twenty years in a converted oast house in Kent.</p>
 
         <p>Explore more tools for sound, perception, and experimental music like <a href="/blog/timbre-lab/">timbre lab</a>, <a href="/blog/sequencer/">a free step sequencer</a>, a <a href="/blog/binaural-beats-generator/">binaural beats generator</a>, <a href="/blog/generative-music/">generative systems</a>, and the <a href="/blog/indeterminacy-in-music-and-life/">indeterminacy post</a> exploring the role of uncertainty in our lives.</p>
         
-        <p>If you are interested in the therapeutic dimensions of creative sound-making, embodied listening, or working with sound and creativity in a music therapy context, please visit the <a href="/contact/">contact page</a>.</p>
+        <p>If you are curious about creative sound-making and embodied listening in music therapy, see the <a href="/music-therapy/">music therapy page</a> or the <a href="/music-therapy/creative-professionals/">page for creative professionals</a>. Sessions are not a medical treatment, and you can book a free 30-minute call through the <a href="/contact/">contact page</a>.</p>
 
         <div class="cta-wrap">
           <a href="/contact/" class="cta-btn">Book an intro call</a>
@@ -743,15 +693,110 @@
         </ul>
       </section>
 
+      <section id="newsletter" class="newsletter" aria-labelledby="newsletter-title">
+      <h2 id="newsletter-title">Get new tools by email</h2>
+      <p>Join the newsletter to get updates about new online tools and resources. I also occasionally send articles and events in Berlin. Unsubscribe anytime.</p>
+
+      <form id="newsletter-form" class="newsletter__form" method="post" novalidate>
+        <label for="newsletter-email" class="newsletter__sr">Email address</label>
+        <input id="newsletter-email" name="email" type="email" inputmode="email" autocomplete="email" placeholder="you@example.com" maxlength="254" required />
+
+        <!-- Honeypot: hidden from real visitors, bots tend to fill it in. -->
+        <div class="newsletter__hp" aria-hidden="true">
+          <label>Website <input type="text" name="website" tabindex="-1" autocomplete="off" /></label>
+        </div>
+
+        <label class="newsletter__consent">
+          <input id="newsletter-consent" name="consent" type="checkbox" required />
+          <span>
+            I agree to receive occasional email updates from Jordan Elias and understand
+            I can unsubscribe at any time.
+          </span>
+        </label>
+
+        <button id="newsletter-submit" class="cta-btn" type="submit">Subscribe</button>
+        <p id="newsletter-status" class="newsletter__status" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+
+      <style>
+
+  /* Keeps the heading visible below the fixed 64px header when linking to #newsletter */
+  .newsletter { scroll-margin-top: 88px; }
+  /* Uses the site's own variables (--bg, --text, --accent-hover) from your stylesheet. */
+  .newsletter__form { display: grid; gap: 1rem; max-width: 32rem; }
+
+  /* Email field: page background, text-coloured border, square corners */
+  .newsletter__form input[type="email"] {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 0.6em 0.8em;
+    font-family: 'Inter', sans-serif;
+    font-size: 1rem;
+    color: var(--text);
+    background-color: var(--bg);
+    border: 2px solid var(--text);
+    border-radius: 0;
+    -webkit-appearance: none;
+    appearance: none;
+  }
+  .newsletter__form input[type="email"]::placeholder { color: var(--text); opacity: 0.6; }
+  .newsletter__form input[type="email"]:-webkit-autofill {
+    -webkit-box-shadow: 0 0 0 1000px var(--bg) inset;
+    -webkit-text-fill-color: var(--text);
+    caret-color: var(--text);
+  }
+
+  /* Checkbox: square, page background, text-coloured border and check mark */
+  .newsletter__consent { display: flex; gap: 0.7rem; align-items: flex-start; cursor: pointer; }
+  .newsletter__consent input[type="checkbox"] {
+    -webkit-appearance: none;
+    appearance: none;
+    flex-shrink: 0;
+    display: grid;
+    place-content: center;
+    width: 1.35rem;
+    height: 1.35rem;
+    margin: 0.2rem 0 0;
+    background-color: var(--bg);
+    border: 2px solid var(--text);
+    border-radius: 0;
+    cursor: pointer;
+  }
+  .newsletter__consent input[type="checkbox"]::after {
+    content: "";
+    width: 0.7rem;
+    height: 0.7rem;
+    background-color: var(--text);
+    clip-path: polygon(14% 44%, 0 65%, 50% 100%, 100% 16%, 80% 0%, 43% 62%);
+    transform: scale(0);
+  }
+  .newsletter__consent input[type="checkbox"]:checked::after { transform: scale(1); }
+
+  .newsletter__form input:focus-visible { outline: 2px solid var(--accent-hover); outline-offset: 2px; }
+
+  /* Button: styled by the site's .cta-btn class, so only layout and disabled state here */
+  .newsletter__form button { justify-self: start; }
+  .newsletter__form button:disabled { opacity: 0.6; cursor: progress; }
+
+  /* Status text: same colour as the rest of the text */
+  .newsletter__status { min-height: 1.6em; margin: 0; color: var(--text); }
+
+  .newsletter__hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+  .newsletter__sr {
+    position: absolute; width: 1px; height: 1px; overflow: hidden;
+    clip: rect(0 0 0 0); white-space: nowrap;
+  }
+</style>
+
     </article>
   </main>
 </div>
 
-<footer>
-  <p>© 2025–2026 Jordan Elias</p>
-</footer>
+{% include footer.html %}
 
 <script src="/js/header.js"></script>
+<script src="/js/newsletter.js" defer></script>
 
 <!-- ══════════════════════════════════════════════
      ORAMICS ENGINE
