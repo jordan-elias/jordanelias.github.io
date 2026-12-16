@@ -1,4 +1,6 @@
 ---
+breadcrumbs:
+  - name: "Events"
 ---
 {%- comment -%}
   Events come from _data/events.yml. Jekyll writes them into this page when the site is built.
@@ -40,7 +42,7 @@
   <script defer src="https://cloud.umami.is/script.js" data-website-id="b465c3e2-0fb1-4c36-b5db-6eaf0fe05cb7"></script>
 
   <title>Music & Creative Workshops in Berlin | Jordan Elias</title>
-  <meta name="description" content="Explore upcoming music and creative workshops in Berlin with Jordan Elias. Join experimental sound, listening and collaborative music-making events.">
+  <meta name="description" content="Upcoming music and creative workshops in Berlin with Jordan Elias: experimental sound, deep listening, song sharing and collaborative music-making.">
   <meta name="author" content="Jordan Elias">
 
   <!-- SEARCH & AI DISCOVERY -->
@@ -57,20 +59,22 @@
   <!-- OPEN GRAPH -->
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Jordan Elias Music Therapy">
-  <meta property="og:locale" content="en_DE">
+  <meta property="og:locale" content="en_US">
   <meta property="og:url" content="https://jordanelias.de/events/">
-  <meta property="og:title" content="Community Music Therapy Groups & Events in Berlin | Jordan Elias">
-  <meta property="og:description" content="Community music therapy groups and events in Berlin. Song sharing, deep listening, and creative connection.">
+  <meta property="og:title" content="Music & Creative Workshops in Berlin | Jordan Elias">
+  <meta property="og:description" content="Upcoming music and creative workshops in Berlin with Jordan Elias: experimental sound, deep listening, song sharing and collaborative music-making.">
   <meta property="og:image" content="https://jordanelias.de/images/hero.jpg">
-  <meta property="og:image:alt" content="Jordan Elias — Board-Certified Music Therapist in Berlin">
+  <meta property="og:image:alt" content="Jordan Elias, board-certified music therapist in Berlin">
 
   <!-- TWITTER/X CARD -->
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Community Music Therapy Groups & Events in Berlin | Jordan Elias">
-  <meta name="twitter:description" content="Community music therapy groups and events in Berlin. Song sharing, deep listening, and creative connection.">
+  <meta name="twitter:title" content="Music & Creative Workshops in Berlin | Jordan Elias">
+  <meta name="twitter:description" content="Upcoming music and creative workshops in Berlin with Jordan Elias: experimental sound, deep listening, song sharing and collaborative music-making.">
   <meta name="twitter:image" content="https://jordanelias.de/images/hero.jpg">
 
 <!-- FONTS -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Space+Grotesk:wght@500;600&display=swap" rel="stylesheet">
 
 <!-- MAIN STYLESHEET -->
@@ -85,167 +89,27 @@ content="
   font-src 'self' https://fonts.gstatic.com;
   script-src 'self' https://cloud.umami.is;
   connect-src 'self' https://gateway.umami.is https://api-gateway.umami.dev https://newsletter.jordanphilipelias.workers.dev;
-  frame-src https://complicated.life;
   object-src 'none';
   base-uri 'self';
-  frame-ancestors 'none';
 ">
-<meta http-equiv="X-Content-Type-Options" content="nosniff">
-<meta http-equiv="Referrer-Policy" content="strict-origin-when-cross-origin">
-<meta http-equiv="Permissions-Policy" content="camera=(), microphone=(), geolocation=()">
 
-  
- <!-- Structured Data: Events Page -->
-<script type="application/ld+json">
+<!-- Structured data: shared graph plus this page. The events themselves are marked up
+     as schema.org Event microdata in _includes/event-card.html. -->
+{% capture page_schema %}
 {
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "Person",
-      "@id": "https://jordanelias.de/#person",
-      "name": "Jordan Elias",
-      "honorificSuffix": "MT-BC",
-      "jobTitle": "Board-Certified Music Therapist",
-      "url": "https://jordanelias.de/",
-      "image": "https://jordanelias.de/images/headshot.jpg",
-      "email": "jordanelias@proton.me",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Okerstraße 38",
-        "addressLocality": "Berlin",
-        "postalCode": "12049",
-        "addressCountry": "DE"
-      },
-      "worksFor": {
-        "@id": "https://jordanelias.de/#service"
-      },
-      "alumniOf": [
-        {
-          "@type": "EducationalOrganization",
-          "name": "Freie Universität Berlin",
-          "sameAs": "https://www.fu-berlin.de/"
-        },
-        {
-          "@type": "EducationalOrganization",
-          "name": "Berklee College of Music",
-          "sameAs": "https://www.berklee.edu/"
-        }
-      ],
-      "hasCredential": {
-        "@type": "EducationalOccupationalCredential",
-        "name": "Board Certified Music Therapist (MT-BC)",
-        "credentialCategory": "Professional Certification",
-        "recognizedBy": {
-          "@type": "Organization",
-          "name": "Certification Board for Music Therapists",
-          "url": "https://www.cbmt.org/"
-        }
-      },
-      "knowsAbout": [
-        "Music Therapy",
-        "Neurodiversity",
-        "Autism",
-        "ADHD",
-        "Anxiety",
-        "Burnout",
-        "Emotional Regulation",
-        "Neuroscience of Music",
-        "Creative Therapy",
-        "Trauma-Informed Practice",
-        "Music and Neuroplasticity",
-        "Queer Affirming Therapy"
-      ],
-      "sameAs": [
-        "https://www.instagram.com/music_therapy_berlin/"
-      ]
-    },
-    {
-      "@type": "ProfessionalService",
-      "@id": "https://jordanelias.de/#service",
-      "name": "Jordan Elias Music Therapy",
-      "url": "https://jordanelias.de/",
-      "founder": {
-        "@id": "https://jordanelias.de/#person"
-      }
-    },
-    {
-      "@type": "EventSeries",
-      "@id": "https://jordanelias.de/events/#eventseries",
-      "name": "Community Music Therapy Events by Jordan Elias",
-      "description": "A creative, music-based approach to therapy for anyone navigating life's complexities. No music experience needed. Online and in Berlin.",
-      "url": "https://jordanelias.de/events/",
-      "organizer": {
-        "@id": "https://jordanelias.de/#person"
-      },
-      "performer": {
-        "@id": "https://jordanelias.de/#person"
-      },
-      "location": [
-        {
-          "@type": "Place",
-          "name": "Berlin, Germany",
-          "address": {
-            "@type": "PostalAddress",
-            "addressLocality": "Berlin",
-            "addressCountry": "DE"
-          }
-        },
-        {
-          "@type": "VirtualLocation",
-          "url": "https://jordanelias.de/online-sessions/"
-        }
-      ],
-      "eventAttendanceMode": "https://schema.org/MixedEventAttendanceMode",
-      "eventStatus": "https://schema.org/EventScheduled",
-      "audience": {
-        "@type": "Audience",
-        "audienceType": "Musicians, Creatives, Neurodivergent individuals, People experiencing anxiety, burnout, or depression, People navigating loss or illness"
-      },
-      "inLanguage": ["en", "de"],
-      "image": "https://jordanelias.de/images/hero.jpg",
-      "isPartOf": {
-        "@id": "https://jordanelias.de/#service"
-      }
-    },
-    {
-      "@type": "WebPage",
-      "@id": "https://jordanelias.de/events/#webpage",
-      "url": "https://jordanelias.de/events/",
-      "name": "Community Music Therapy Events — Jordan Elias, Berlin",
-      "description": "Upcoming and past community music therapy events hosted by Jordan Elias in Berlin and online. Open to people of all backgrounds and experience levels.",
-      "about": {
-        "@id": "https://jordanelias.de/#eventseries"
-      },
-      "author": {
-        "@id": "https://jordanelias.de/#person"
-      },
-      "isPartOf": {
-        "@type": "WebSite",
-        "@id": "https://jordanelias.de/#website"
-      }
-    },
-      {
-  "@type": "BreadcrumbList",
-  "@id": "https://jordanelias.de/events/#breadcrumb",
-  "itemListElement": [
-    {
-      "@type": "ListItem",
-      "position": 1,
-      "name": "Home",
-      "item": "https://jordanelias.de/"
-    },
-    {
-      "@type": "ListItem",
-      "position": 2,
-      "name": "Events",
-      "item": "https://jordanelias.de/events/"
-    }
-  ]
+  "@type": "CollectionPage",
+  "@id": "https://jordanelias.de/events/#webpage",
+  "url": "https://jordanelias.de/events/",
+  "name": "Music & Creative Workshops in Berlin | Jordan Elias",
+  "description": "Upcoming music and creative workshops in Berlin with Jordan Elias: experimental sound, deep listening, song sharing and collaborative music-making.",
+  "inLanguage": "en",
+  "about": "Music and creative workshops, listening sessions and community music events in Berlin",
+  "author": { "@id": "https://jordanelias.de/#person" },
+  "primaryImageOfPage": { "@type": "ImageObject", "url": "https://jordanelias.de/images/hero.jpg" },
+  "isPartOf": { "@id": "https://jordanelias.de/#website" }
 }
-  ]
-}
-</script>
-
+{% endcapture %}
+{% include schema.html extra=page_schema %}
 
 </head>
 
@@ -255,9 +119,11 @@ content="
 
 <main class="events-container">
 
-  <h1>Upcoming Music and Creative Workshops</h1>
+  <h1>Music and Creative Workshops in Berlin</h1>
 
-  <p>Community music events, listening sessions, and workshops in Berlin</p>
+  <p>Workshops, listening sessions and community music events in Berlin with music therapist Jordan Elias.</p>
+
+  <h2>Upcoming events</h2>
 
   <div id="upcoming-events">
 {%- for event in upcoming %}
@@ -271,7 +137,7 @@ content="
 <!-- Newsletter section: replace the previous block with this one.
      Also upload newsletter.js to your site's js folder (jordanelias.de/js/newsletter.js). -->
 
-<section id="newsletter" class="newsletter" aria-labelledby="newsletter-title">
+<section id="newsletter" class="newsletter" aria-label="Newsletter sign-up">
   
   <p>Get updates about upcoming events, straight to your inbox.</p>
 
@@ -379,18 +245,17 @@ content="
 <script src="/js/newsletter.js" defer></script>
   
   <div class="toggle-past">
-    <button id="toggle-past-btn">See Past Events</button>
+    <button id="toggle-past-btn" aria-controls="past-events">See Past Events</button>
   </div>
   <div id="past-events" class="hidden">
+<h2>Past events</h2>
 {%- for event in past %}
 {% include event-card.html event=event %}
 {%- endfor %}
   </div>
 </main>
 
-<footer>
-  <p>© 2025-2026 Jordan Elias</p>
-</footer>
+{% include footer.html %}
 
   
 <script src="/js/header.js"></script>
