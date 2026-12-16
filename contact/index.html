@@ -1,4 +1,7 @@
 ---
+breadcrumbs:
+  - name: "Contact"
+    url: /contact/
 ---
 
 <!DOCTYPE html>
@@ -9,8 +12,8 @@
   <!-- Umami data analytics tag -->
   <script defer src="https://cloud.umami.is/script.js" data-website-id="b465c3e2-0fb1-4c36-b5db-6eaf0fe05cb7"></script>
 
-  <title>Contact & Book an Intro Call | Jordan Elias</title>
-  <meta name="description" content="Interested in music therapy with Jordan Elias? Book a free 30-minute introductory call to discuss your goals and explore whether working together is a good fit.">
+  <title>Contact and Book a Free Intro Call | Jordan Elias</title>
+  <meta name="description" content="Book a free 30-minute intro call with Jordan Elias, a music therapist in Berlin, to talk through your goals and see whether working together fits.">
   <meta name="author" content="Jordan Elias">
 
   <!-- SEARCH & AI DISCOVERY -->
@@ -27,162 +30,58 @@
   <!-- OPEN GRAPH -->
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Jordan Elias Music Therapy">
-  <meta property="og:locale" content="en_DE">
+  <meta property="og:locale" content="en_US">
   <meta property="og:url" content="https://jordanelias.de/contact/">
-  <meta property="og:title" content="Contact | Jordan Elias Music Therapy">
-  <meta property="og:description" content="Contact Jordan Elias, board-certified music therapist, to book a free consultation or explore music therapy sessions, community groups, and collaborations in Berlin and online.">
+  <meta property="og:title" content="Contact and Book a Free Intro Call | Jordan Elias">
+  <meta property="og:description" content="Book a free 30-minute intro call with Jordan Elias, a music therapist in Berlin, to talk through your goals and see whether working together fits.">
   <meta property="og:image" content="https://jordanelias.de/images/hero.jpg">
-  <meta property="og:image:alt" content="Jordan Elias — Board-Certified Music Therapist in Berlin">
+  <meta property="og:image:alt" content="Jordan Elias, board-certified music therapist in Berlin">
 
   <!-- TWITTER/X CARD -->
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Contact | Jordan Elias Music Therapy">
-  <meta name="twitter:description" content="Contact Jordan Elias, board-certified music therapist, to book a free consultation or explore music therapy sessions, community groups, and collaborations in Berlin and online.">
+  <meta name="twitter:title" content="Contact and Book a Free Intro Call | Jordan Elias">
+  <meta name="twitter:description" content="Book a free 30-minute intro call with Jordan Elias, a music therapist in Berlin, to talk through your goals and see whether working together fits.">
   <meta name="twitter:image" content="https://jordanelias.de/images/hero.jpg">
 
-<!-- FONTS -->
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Space+Grotesk:wght@500;600&display=swap" rel="stylesheet">
+  <!-- SECURITY (the Cal.com booking embed needs its inline script and frame) -->
+  <meta http-equiv="Content-Security-Policy"
+  content="
+    default-src 'self';
+    img-src 'self' data: https:;
+    style-src 'self' 'unsafe-inline' https://fonts.googleapis.com;
+    font-src 'self' https://fonts.gstatic.com;
+    script-src 'self' 'unsafe-inline' https://cloud.umami.is https://app.cal.com https://cal.com;
+    connect-src 'self' https://gateway.umami.is https://api-gateway.umami.dev;
+    frame-src https://complicated.life https://cal.com https://app.cal.com;
+    object-src 'none';
+    base-uri 'self';
+  ">
 
-<!-- MAIN STYLESHEET -->
-<link rel="stylesheet" href="/css/styles.css">
+  <!-- FONTS -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Space+Grotesk:wght@500;600&display=swap" rel="stylesheet">
 
-<!-- SECURITY -->
-<meta http-equiv="Content-Security-Policy"
-content="
-  default-src 'self';
-  img-src 'self' data: https:;
-  style-src 'self' 'unsafe-inline' https://fonts.googleapis.com;
-  font-src 'self' https://fonts.gstatic.com;
-  script-src 'self' 'unsafe-inline' https://cloud.umami.is https://app.cal.com https://cal.com;
-  connect-src 'self' https://api-gateway.umami.dev;
-  frame-src https://complicated.life https://cal.com https://app.cal.com;
-  object-src 'none';
-  base-uri 'self';
-  frame-ancestors 'none';
-">
-<meta http-equiv="X-Content-Type-Options" content="nosniff">
-<meta http-equiv="Referrer-Policy" content="strict-origin-when-cross-origin">
-<meta http-equiv="Permissions-Policy" content="camera=(), microphone=(), geolocation=()">
+  <!-- MAIN STYLESHEET -->
+  <link rel="stylesheet" href="/css/styles.css">
 
-  
- <!-- Structured Data: Contact Page -->
-<script type="application/ld+json">
+  <!-- Structured data: shared graph plus this contact page -->
+  {% capture page_schema %}
 {
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "Person",
-      "@id": "https://jordanelias.de/#person",
-      "name": "Jordan Elias",
-      "honorificSuffix": "MT-BC",
-      "jobTitle": "Board-Certified Music Therapist",
-      "url": "https://jordanelias.de/",
-      "image": "https://jordanelias.de/images/headshot.jpg",
-      "email": "jordanelias@proton.me",
-      "address": {
-        "@type": "PostalAddress",
-        "addressLocality": "Berlin",
-        "postalCode": "12047",
-        "addressCountry": "DE"
-      },
-      "worksFor": {
-        "@id": "https://jordanelias.de/#service"
-      },
-      "alumniOf": [
-        {
-          "@type": "EducationalOrganization",
-          "name": "Freie Universität Berlin",
-          "sameAs": "https://www.fu-berlin.de/"
-        },
-        {
-          "@type": "EducationalOrganization",
-          "name": "Berklee College of Music",
-          "sameAs": "https://www.berklee.edu/"
-        }
-      ],
-      "hasCredential": {
-        "@type": "EducationalOccupationalCredential",
-        "name": "Board Certified Music Therapist (MT-BC)",
-        "credentialCategory": "Professional Certification",
-        "recognizedBy": {
-          "@type": "Organization",
-          "name": "Certification Board for Music Therapists",
-          "url": "https://www.cbmt.org/"
-        }
-      },
-      "knowsAbout": [
-        "Music Therapy",
-        "Neurodiversity",
-        "Autism",
-        "ADHD",
-        "Anxiety",
-        "Burnout",
-        "Emotional Regulation",
-        "Neuroscience of Music",
-        "Creative Therapy",
-        "Trauma-Informed Practice",
-        "Music and Neuroplasticity",
-        "Queer Affirming Therapy"
-      ],
-      "sameAs": [
-        "https://www.instagram.com/music_therapy_berlin/"
-      ]
-    },
-    {
-      "@type": "ProfessionalService",
-      "@id": "https://jordanelias.de/#service",
-      "name": "Jordan Elias Music Therapy",
-      "url": "https://jordanelias.de/",
-      "founder": {
-        "@id": "https://jordanelias.de/#person"
-      },
-      "contactPoint": {
-        "@type": "ContactPoint",
-        "contactType": "Client inquiries",
-        "email": "jordanelias@proton.me",
-        "url": "https://jordanelias.de/contact/"
-      }
-    },
-    {
-      "@type": "ContactPage",
-      "@id": "https://jordanelias.de/contact/#webpage",
-      "url": "https://jordanelias.de/contact/",
-      "name": "Contact Jordan Elias — Book a Music Therapy Session",
-      "description": "Get in touch with Jordan Elias to book a free consultation or ask about group music therapy sessions in Berlin and online.",
-      "about": {
-        "@id": "https://jordanelias.de/#person"
-      },
-      "author": {
-        "@id": "https://jordanelias.de/#person"
-      },
-      "isPartOf": {
-        "@type": "WebSite",
-        "@id": "https://jordanelias.de/#website"
-      }
-    },
-  {
-  "@type": "BreadcrumbList",
-  "@id": "https://jordanelias.de/contact/#breadcrumb",
-  "itemListElement": [
-    {
-      "@type": "ListItem",
-      "position": 1,
-      "name": "Home",
-      "item": "https://jordanelias.de/"
-    },
-    {
-      "@type": "ListItem",
-      "position": 2,
-      "name": "Contact",
-      "item": "https://jordanelias.de/contact/"
-    }
-  ]
+  "@type": "ContactPage",
+  "@id": "https://jordanelias.de/contact/#webpage",
+  "url": "https://jordanelias.de/contact/",
+  "name": "Contact and Book a Free Intro Call | Jordan Elias",
+  "description": "Book a free 30-minute intro call with Jordan Elias, a music therapist in Berlin, to talk through your goals and see whether working together fits.",
+  "inLanguage": "en",
+  "dateModified": "2026-12-16",
+  "about": { "@id": "https://jordanelias.de/#service" },
+  "author": { "@id": "https://jordanelias.de/#person" },
+  "primaryImageOfPage": { "@type": "ImageObject", "url": "https://jordanelias.de/images/hero.jpg" },
+  "isPartOf": { "@id": "https://jordanelias.de/#website" }
 }
-  ]
-}
-</script>
-
- 
+  {% endcapture %}
+  {% include schema.html extra=page_schema %}
 
 </head>
 
@@ -191,22 +90,16 @@ content="
 {% include header.html %}
 
 <main>
-  
-  <section class="contact-block" aria-label="Contact Information">
 
-    <h1>Get in Touch</h1>
+  <section class="contact-block" aria-label="Book an intro call">
 
-  
-    <p>
-      <strong>I am currently accepting new clients.</strong> 
-      
-    </p>
-   
+    <h1>Book a Free Intro Call</h1>
 
     <p>
-Schedule a free 30-minute video call to explore working together and have any questions answered here.
+      I am currently accepting new clients. Choose a time below for a free 30-minute video
+      call to talk through what you're looking for and see whether working together feels
+      like a good fit.
     </p>
-
 
   </section>
 
@@ -233,8 +126,6 @@ Cal.config.forwardQueryParams = true;
   <div style="height: 60px;"></div>
   </section>
 
-
-  
 <section style="display: flex; justify-content: center; align-items: center; gap: 20px; flex-wrap: wrap;">
 
   <a href="https://www.credly.com/badges/c4fd16da-a61f-42f3-8aa2-bede38d11126/public_url"
@@ -248,6 +139,7 @@ Cal.config.forwardQueryParams = true;
 </a>
   
   <iframe
+    title="It's Complicated therapist badge for Jordan Elias"
     src="https://complicated.life/embed/music-therapist-jordan-elias/badge/g"
     frameborder="0"
     width="198"
@@ -266,34 +158,23 @@ Cal.config.forwardQueryParams = true;
 
 </section>
 
-  <section>
-
-      <p>
-      Interested in starting a new music therapy group, collaborating on community projects, or exploring creative partnerships? I would love to hear from you and discuss possibilities.
-    </p>
-
-     <p>
-      You can also message me with any inquiries at: <strong>
-  <a href="mailto:jordanelias@proton.me">jordanelias@proton.me</a>
-</strong>.
-    </p>
-    
-     <p>
-      Learn more about my background and approach on the <a href="/about/">about page</a>.
-    </p>
+  <section id="email" aria-label="Email and collaborations">
 
     <p>
-      Follow me on <a href="https://www.instagram.com/music_therapy_berlin/" target="_blank" rel="noopener noreferrer">Instagram</a>.
+      Have questions, or interested in a group, workshop or collaboration? Email
+      <a href="mailto:jordanelias@proton.me">jordanelias@proton.me</a>.
+      You can also read about my <a href="/about/">background and approach</a>, learn what
+      <a href="/music-therapy/">music therapy</a> involves, or follow me on
+      <a href="https://www.instagram.com/music_therapy_berlin/" target="_blank" rel="noopener noreferrer">Instagram</a>.
     </p>
+
   </section>
-  
+
 </main>
 
-<footer>
-  <p>© 2025-2026 Jordan Elias</p>
-</footer>
+{% include footer.html %}
 
-  <script src="/js/header.js"></script>
+<script src="/js/header.js"></script>
 
 </body>
 </html>
