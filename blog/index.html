@@ -11,8 +11,8 @@ breadcrumbs:
   <!-- Umami data analytics tag -->
   <script defer src="https://cloud.umami.is/script.js" data-website-id="b465c3e2-0fb1-4c36-b5db-6eaf0fe05cb7"></script>
 
-  <title>Music and Mental Health Blog | Jordan Elias</title>
-  <meta name="description" content="Educational articles on music therapy, neuroscience, neurodiversity, and mental health research. Written by board-certified music therapist Jordan Elias.">
+  <title>Blog: Music, Neuroscience and Mental Health | Jordan Elias</title>
+  <meta name="description" content="Essays and free interactive tools on music therapy, neuroscience, neurodiversity and listening, by board-certified music therapist Jordan Elias.">
   <meta name="author" content="Jordan Elias">
 
   <!-- SEARCH & AI DISCOVERY -->
@@ -27,8 +27,8 @@ breadcrumbs:
   <link rel="icon" type="image/png" sizes="64x64" href="/images/favicon.png">
 
   <!-- OPEN GRAPH -->
-  <meta property="og:title" content="Music and Mental Health Blog | Jordan Elias">
-  <meta property="og:description" content="Educational articles on music therapy, neuroscience, neurodiversity, and mental health research. Written by board-certified music therapist Jordan Elias.">
+  <meta property="og:title" content="Blog: Music, Neuroscience and Mental Health | Jordan Elias">
+  <meta property="og:description" content="Essays and free interactive tools on music therapy, neuroscience, neurodiversity and listening, by board-certified music therapist Jordan Elias.">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Jordan Elias Music Therapy">
   <meta property="og:locale" content="en_US">
@@ -38,11 +38,13 @@ breadcrumbs:
 
   <!-- TWITTER/X CARD -->
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Music and Mental Health Blog | Jordan Elias">
-  <meta name="twitter:description" content="Educational articles on music therapy, neuroscience, neurodiversity, and mental health research. Written by board-certified music therapist Jordan Elias.">
+  <meta name="twitter:title" content="Blog: Music, Neuroscience and Mental Health | Jordan Elias">
+  <meta name="twitter:description" content="Essays and free interactive tools on music therapy, neuroscience, neurodiversity and listening, by board-certified music therapist Jordan Elias.">
   <meta name="twitter:image" content="https://jordanelias.de/images/hero.jpg">
 
   <!-- FONTS -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Space+Grotesk:wght@500;600&display=swap" rel="stylesheet">
 
   <!-- MAIN STYLESHEET -->
@@ -59,28 +61,40 @@ breadcrumbs:
     connect-src 'self' https://gateway.umami.is https://api-gateway.umami.dev;
     object-src 'none';
     base-uri 'self';
-    frame-ancestors 'none';
   ">
-  <meta http-equiv="X-Content-Type-Options" content="nosniff">
-  <meta http-equiv="Referrer-Policy" content="strict-origin-when-cross-origin">
-  <meta http-equiv="Permissions-Policy" content="camera=(), microphone=(), geolocation=()">
 
-<!-- Structured Data: Blog Directory -->
+<!-- Structured data: shared graph plus this collection page -->
   {% capture page_schema %}
 {
   "@type": "CollectionPage",
   "@id": "https://jordanelias.de/blog/#webpage",
   "url": "https://jordanelias.de/blog/",
-  "name": "Blog — Music Therapy, Neurodiversity & Creative Wellbeing",
-  "description": "Browse all articles by Jordan Elias on music therapy, mental health, neurodiversity, and creative approaches to emotional wellbeing.",
-  "author": {
-    "@id": "https://jordanelias.de/#person"
-  },
-  "mainEntity": {
-    "@id": "https://jordanelias.de/blog/#blog"
-  },
-  "isPartOf": {
-    "@id": "https://jordanelias.de/#website"
+  "name": "Blog: Music, Neuroscience and Mental Health | Jordan Elias",
+  "description": "Essays and free interactive tools on music therapy, neuroscience, neurodiversity and listening, by board-certified music therapist Jordan Elias.",
+  "inLanguage": "en",
+  "dateModified": "2026-12-16",
+  "author": { "@id": "https://jordanelias.de/#person" },
+  "mainEntity": { "@id": "https://jordanelias.de/blog/#blog" },
+  "isPartOf": { "@id": "https://jordanelias.de/#website" },
+  "hasPart": {
+    "@type": "ItemList",
+    "name": "Interactive tools, articles and library",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Phase machine", "url": "https://jordanelias.de/blog/phase-machine/" },
+      { "@type": "ListItem", "position": 2, "name": "Binaural beats generator", "url": "https://jordanelias.de/blog/binaural-beats-generator/" },
+      { "@type": "ListItem", "position": 3, "name": "Timbre lab", "url": "https://jordanelias.de/blog/timbre-lab/" },
+      { "@type": "ListItem", "position": 4, "name": "Step sequencer", "url": "https://jordanelias.de/blog/sequencer/" },
+      { "@type": "ListItem", "position": 5, "name": "Breathing exercises", "url": "https://jordanelias.de/blog/breathing/" },
+      { "@type": "ListItem", "position": 6, "name": "Ear training", "url": "https://jordanelias.de/blog/ear-training/" },
+      { "@type": "ListItem", "position": 7, "name": "Oramics", "url": "https://jordanelias.de/blog/oramics/" },
+      { "@type": "ListItem", "position": 8, "name": "Soundscape machine", "url": "https://jordanelias.de/blog/soundscape-machine/" },
+      { "@type": "ListItem", "position": 9, "name": "Creative block: why we get stuck making things", "url": "https://jordanelias.de/blog/creative-block/" },
+      { "@type": "ListItem", "position": 10, "name": "The cocktail party problem", "url": "https://jordanelias.de/blog/cocktail-party-problem/" },
+      { "@type": "ListItem", "position": 11, "name": "Generative systems in music therapy", "url": "https://jordanelias.de/blog/generative-music/" },
+      { "@type": "ListItem", "position": 12, "name": "What it means to be neurodiversity-affirming", "url": "https://jordanelias.de/blog/neurodiversity-affirming-music-therapy/" },
+      { "@type": "ListItem", "position": 13, "name": "Indeterminacy in music and life", "url": "https://jordanelias.de/blog/indeterminacy-in-music-and-life/" },
+      { "@type": "ListItem", "position": 14, "name": "Resource library", "url": "https://jordanelias.de/blog/library/" }
+    ]
   }
 }
   {% endcapture %}
@@ -228,6 +242,8 @@ breadcrumbs:
 
     /* ── SECTION LABELS ── */
     .section-label {
+      font-family: inherit;
+      font-weight: inherit;
       font-size: 0.75em;
       letter-spacing: 0.08em;
       text-transform: uppercase;
@@ -372,8 +388,8 @@ breadcrumbs:
 <div class="page-wrap">
 
   <!-- COLUMN 1: fixed vertical title -->
-  <h1 class="vertical-title" aria-hidden="true">
-    <span>Music and mental health Blog</span>
+  <h1 class="vertical-title">
+    <span>Music and mental health blog</span>
   </h1>
 
   <!-- Spacer to push columns past the fixed bar -->
@@ -390,6 +406,8 @@ breadcrumbs:
 
 
      
+
+    <h2 class="section-label">Interactive tools</h2>
 
     <section class="tools-grid" aria-label="Interactive tools">
 
@@ -481,7 +499,6 @@ breadcrumbs:
 +----+----+----+----+----+
   |       |       |
   +=======+=======+
-  DELIA DERBYSHIRE
 </pre>
         <div class="tool-card-text"><h3>Soundscape machine</h3>
         <p>tape manipulation</p></div>
@@ -493,6 +510,8 @@ breadcrumbs:
 
     <hr class="section-rule">
 
+
+    <h2 class="section-label">Articles</h2>
 
     <ul class="articles-list">
 
@@ -565,9 +584,10 @@ breadcrumbs:
 
     <div class="sidebar-intro">
       <p>Research Archive v1.0</p>
-      <p>Last updated: 2026-12-08</p>
-      <p>Interactive modules: 10</p>
-      <p>Articles: 13</p>
+      <p>Last updated: 2026-12-16</p>
+      <p>Interactive modules: 8</p>
+      <p>Articles: 5</p>
+    </div>
 
 
 
