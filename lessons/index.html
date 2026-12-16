@@ -1,4 +1,7 @@
 ---
+breadcrumbs:
+  - name: "Guitar lessons"
+    url: /lessons/
 ---
 
 <!DOCTYPE html>
@@ -41,36 +44,31 @@
   <meta name="twitter:image" content="https://jordanelias.de/images/guitar.JPG">
 
   <!-- FONTS -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Space+Grotesk:wght@500;600&display=swap" rel="stylesheet">
 
   <!-- MAIN STYLESHEET -->
   <link rel="stylesheet" href="/css/styles.css">
 
+<!-- SECURITY -->
 <meta http-equiv="Content-Security-Policy"
 content="
-default-src 'self';
-img-src 'self' data: https:;
-style-src 'self' 'unsafe-inline' https://fonts.googleapis.com;
-font-src 'self' https://fonts.gstatic.com;
-script-src 'self' https://cloud.umami.is;
-connect-src 'self' https://gateway.umami.is https://api-gateway.umami.dev;
-object-src 'none';
-base-uri 'self';
-frame-ancestors 'none';
+  default-src 'self';
+  img-src 'self' data: https:;
+  style-src 'self' 'unsafe-inline' https://fonts.googleapis.com;
+  font-src 'self' https://fonts.gstatic.com;
+  script-src 'self' https://cloud.umami.is;
+  connect-src 'self' https://gateway.umami.is https://api-gateway.umami.dev;
+  object-src 'none';
+  base-uri 'self';
 ">
-<meta http-equiv="X-Content-Type-Options" content="nosniff">
-<meta http-equiv="X-Frame-Options" content="DENY">
-<meta http-equiv="Referrer-Policy" content="strict-origin-when-cross-origin">
-<meta http-equiv="Permissions-Policy" content="camera=(), microphone=(), geolocation=()">
 
-<!-- Structured Data: Service + Breadcrumb + FAQ -->
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
+<!-- Structured data: shared graph plus this page's service, page and FAQ -->
+{% capture page_schema %}
     {
       "@type": "Service",
-      "@id": "https://jordanelias.de/lessons/#service",
+      "@id": "https://jordanelias.de/lessons/#service-lessons",
       "name": "Guitar lessons for adults",
       "serviceType": "Guitar lessons",
       "description": "One-to-one guitar lessons for adults, including complete beginners and people returning to the instrument. Songs, technique and theory, adapted to how each student learns, including adapted lessons for injuries, disabilities and other individual needs. In English, in Berlin and online.",
@@ -85,16 +83,23 @@ frame-ancestors 'none';
       "availableLanguage": "English"
     },
     {
-      "@type": "BreadcrumbList",
-      "@id": "https://jordanelias.de/lessons/#breadcrumb",
-      "itemListElement": [
-        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://jordanelias.de/" },
-        { "@type": "ListItem", "position": 2, "name": "Guitar Lessons", "item": "https://jordanelias.de/lessons/" }
-      ]
+      "@type": "WebPage",
+      "@id": "https://jordanelias.de/lessons/#webpage",
+      "url": "https://jordanelias.de/lessons/",
+      "name": "Guitar Lessons for Adults in Berlin & Online | Jordan Elias",
+      "description": "Guitar lessons for adults in Berlin and online, in English. Beginners, returning players and adapted lessons. Songs, technique and theory at your pace.",
+      "inLanguage": "en",
+      "about": { "@id": "https://jordanelias.de/lessons/#service-lessons" },
+      "author": { "@id": "https://jordanelias.de/#person" },
+      "dateModified": "2026-12-16",
+      "primaryImageOfPage": { "@type": "ImageObject", "url": "https://jordanelias.de/images/guitar.JPG" },
+      "isPartOf": { "@id": "https://jordanelias.de/#website" },
+      "hasPart": { "@id": "https://jordanelias.de/lessons/#faq" }
     },
     {
       "@type": "FAQPage",
       "@id": "https://jordanelias.de/lessons/#faq",
+      "isPartOf": { "@id": "https://jordanelias.de/lessons/#webpage" },
       "mainEntity": [
         {
           "@type": "Question",
@@ -133,9 +138,8 @@ frame-ancestors 'none';
         }
       ]
     }
-  ]
-}
-</script>
+{% endcapture %}
+{% include schema.html extra=page_schema %}
 
 </head>
 
@@ -148,7 +152,7 @@ frame-ancestors 'none';
   <h1>Guitar Lessons for Adults in Berlin and Online</h1>
 
   <section class="content-block">
-    <img src="../images/guitar.JPG" alt="Electric guitar used for adult guitar lessons in Berlin and online" class="inline-img" width="300" height="300">
+    <img src="/images/guitar.JPG" alt="Electric guitar used for adult guitar lessons in Berlin and online" class="inline-img" width="300" height="300">
     <div class="hero-text">
       <p>
         One-to-one guitar lessons for adults, in English. Whether you are picking up a guitar for the first time, coming back after years away, or want to finally learn the songs and techniques you have been wanting to, we start from where you are and work toward what you want to play.
@@ -218,7 +222,7 @@ frame-ancestors 'none';
     <ul>
       <li><strong>Injuries and physical limits.</strong> Hand, wrist, arm, shoulder or back pain; arthritis; tendon problems; limited grip strength or reach. We look at lighter strings, easier chord shapes and voicings, open and alternate tunings, capo use, shorter practice blocks, and posture and setup changes.</li>
       <li><strong>Disabilities.</strong> One-handed or limited-hand playing, low vision, hearing differences, fatigue or chronic illness. Lesson materials, pacing and instrument setup are adjusted to what is comfortable and possible for you.</li>
-      <li><strong>Neurodivergent learners.</strong> I work with many autistic and ADHD adults. That can mean clear structure, flexible pacing, no pressure to perform, sensory-friendly sessions, and room to change direction when your interest does.</li>
+      <li><strong>Neurodivergent learners.</strong> I teach many autistic and ADHD adults. That can mean clear structure, flexible pacing, no pressure to perform, sensory-friendly sessions, and room to change direction when your interest does.</li>
       <li><strong>Dyslexia and other learning differences.</strong> Playing by ear, color-coded or simplified charts, and tab or notation only if and when you want it.</li>
       <li><strong>Anxiety about playing.</strong> If you freeze when someone is listening, we work at a level where you can stay relaxed, and take performance as slowly as you like, or skip it.</li>
       <li><strong>Anything else.</strong> If your situation is not on this list, tell me about it in the intro call. Adapting is the work, not an exception.</li>
@@ -321,7 +325,7 @@ frame-ancestors 'none';
 
   <h2>Next Steps</h2>
   <p>
-    Ready to start, or just curious? <a href="/contact/">Book a free intro call</a> or write to me at <a href="mailto:jordanelias@proton.me">jordanelias@proton.me</a>.
+    Ready to start, or just curious? Book below, or write to me at <a href="mailto:jordanelias@proton.me">jordanelias@proton.me</a>.
   </p>
 
   <div class="cta-wrap">
@@ -332,8 +336,8 @@ frame-ancestors 'none';
 
 {% include footer.html %}
 
-  <script src="/js/faq.js"></script>
-  <script src="/js/header.js"></script>
+<script src="/js/header.js"></script>
+<script src="/js/faq.js"></script>
 
 </body>
 </html>
