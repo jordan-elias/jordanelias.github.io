@@ -182,9 +182,38 @@
     .service-text .cta-wrap { text-align: left; margin: 1.2em 0; }
     .service-section img { flex: 0 0 300px; width: 300px; height: auto; aspect-ratio: 2 / 3; object-fit: cover; object-position: 45% 50%; }
     @media (max-width: 800px) {
-      .home-top { flex-direction: column; align-items: stretch; gap: 1.5rem; }
-      .home-top__photo { flex: none; max-width: 300px; }
-      .service-section img { flex: none; width: 100%; aspect-ratio: 4 / 3; }    }
+  .home-top {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 1.5rem;
+  }
+
+  .home-top__photo {
+    flex: none;
+    width: 100%;
+    max-width: 300px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .service-section img {
+    display: block;
+    flex: none;
+    width: 100%;
+    max-width: 300px;
+    aspect-ratio: 4 / 3;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .location-content .location-img {
+    display: block;
+    width: 100%;
+    max-width: 300px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+}
   </style>
 </head>
 
@@ -246,7 +275,7 @@
 
   <section id="who" aria-label="Who this is for" class="location-section">
     <h2>Who this is for</h2>
-    <p>Many people fit more than one of these.</p>
+    
     <p>Artists and creative professionals feeling stuck in their work
 </p>
     <p>Neurodivergent people navigating questions about their identity, sensory processing, masking, self-expression, and relationships
