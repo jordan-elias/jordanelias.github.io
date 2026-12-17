@@ -32,7 +32,7 @@
   <meta property="og:description" content="English-language music therapy in Berlin and online for musicians, creative people and neurodivergent adults. Book a free 30-minute intro call.">
   <meta property="og:url" content="https://jordanelias.de/">
   <meta property="og:image" content="https://jordanelias.de/images/hero.jpg">
-  <meta property="og:image:alt" content="Jordan Elias, board-certified music therapist in Berlin">
+  <meta property="og:image:alt" content="Synthesizers, a recorder, a microphone and headphones: music-making equipment">
 
   <!-- TWITTER/X CARD -->
   <meta name="twitter:card" content="summary_large_image">
@@ -62,7 +62,7 @@
   <!-- MAIN STYLESHEET -->
   <link rel="stylesheet" href="/css/styles.css">
 
-  <link rel="preload" as="image" href="/images/hero.jpg">
+  <link rel="preload" as="image" href="/images/P1300686_web_square.jpg">
 
   <!-- Structured data: shared graph plus this page and its FAQ (same text as the visible FAQ) -->
   {% capture page_schema %}
@@ -86,7 +86,7 @@
     "@type": "ImageObject",
     "url": "https://jordanelias.de/images/hero.jpg"
   },
-  "dateModified": "2026-12-16"
+  "dateModified": "2026-12-17"
 },
 {
   "@type": "FAQPage",
@@ -97,15 +97,15 @@
       "name": "What is music therapy?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Music therapy is the intentional use of music-making, listening and creative exploration by a board-certified music therapist to support emotional, social and physical wellbeing. It is different from music lessons or music as recreation: the focus is on you, not on musical performance. Sessions are tailored to each person. Learn more about music therapy."
+        "text": "Music therapy is a field in which a board-certified music therapist uses music-making, listening, and creative exploration to support emotional and psychological wellbeing. It is distinct from music lessons or music as recreation — the focus is on you, not on musical performance. Sessions are led by a credentialed professional and tailored to each individual's needs and history. Learn more about music therapy here."
       }
     },
     {
       "@type": "Question",
-      "name": "How is music therapy different from talk therapy?",
+      "name": "How is music therapy different from regular talk therapy or psychotherapy?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Talk therapy works mainly through conversation. In music therapy, conversation is still a big part of sessions, alongside listening, improvising, songwriting or making music. Many people find the music gives them another way into what they want to explore."
+        "text": "Music therapy uses music as the primary medium for exploration and expression, which can be especially valuable for people who find it difficult to access or articulate emotions through words alone. While talk therapy centers on verbal dialogue, music therapy might involve songwriting, improvisation, listening, or playing an instrument as a way into deeper exploration. Many clients find it a more accessible and less intimidating entry point than traditional psychotherapy."
       }
     },
     {
@@ -113,7 +113,7 @@
       "name": "How is music therapy different from music lessons?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Lessons focus on technical skill and musicianship. Music therapy focuses on you and what you want to work on, not your musical ability. There are no right or wrong notes, and the music is a tool for expression and insight, not a performance. I also teach guitar lessons for adults separately."
+        "text": "Music lessons focus on developing technical skills and musicianship. Music therapy focuses on your wellbeing, not your musical ability. In music therapy with Jordan Elias, there are no right or wrong notes. The music is a tool for self-expression, emotional regulation, and insight, not a performance to be evaluated."
       }
     },
     {
@@ -121,7 +121,7 @@
       "name": "Do I need musical experience?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. Many clients have little or no background in music, and many are professional musicians. Sessions are shaped around your interests, your comfort and your goals."
+        "text": "No musical experience is needed whatsoever. Many clients come with little to no background in music. Sessions are shaped entirely around your comfort, your interests, and your goals. The music is a means, not an end."
       }
     },
     {
@@ -129,7 +129,7 @@
       "name": "Are sessions available online?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. Sessions can be held online over a secure video tool, and many clients work with me this way. Learn more about online sessions."
+        "text": "Yes. All individual music therapy sessions can be conducted online. Online sessions are held via a secure video platform and work well for many clients. Learn more about how online music therapy works here."
       }
     },
     {
@@ -137,7 +137,7 @@
       "name": "What languages are sessions available in?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Sessions are in English. I am still working on my German!"
+        "text": "Sessions are available in English. Still working on improving my German!"
       }
     },
     {
@@ -145,111 +145,207 @@
       "name": "Is music therapy covered by health insurance in Germany?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Music therapy is not currently reimbursed by statutory health insurance (gesetzliche Krankenversicherung) in most contexts. Some private health insurance plans may cover sessions, so it is worth checking with your provider. I can provide receipts on request."
+        "text": "Music therapy is not currently reimbursed by statutory health insurance (gesetzliche Krankenversicherung) in Germany in most contexts. Some private health insurance plans may cover sessions — it is worth checking directly with your provider. Jordan Elias can provide receipts and documentation upon request."
       }
     },
     {
       "@type": "Question",
-      "name": "How do I get started?",
+      "name": "How do I get started or book a session?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Book a free 30-minute intro call on the contact page. It is a chance to ask questions, talk about what you are looking for and see whether working together feels like a good fit, with no obligation to continue."
+        "text": "You can book a free 30-minute consultation with Jordan Elias directly via the contact page. This initial call is a chance to ask questions, talk about what you're looking for, and see whether music therapy feels like a good fit, with no obligation to continue."
       }
     }
   ]
 }
   {% endcapture %}
   {% include schema.html extra=page_schema %}
+  <style>
+    /* Homepage layout: portrait beside the intro, jump links, back-to-top */
+    html { scroll-behavior: smooth; }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+    main [id] { scroll-margin-top: 88px; }
+    .home-top { display: flex; align-items: center; gap: 3rem; }
+    .home-top__text { flex: 1 1 0; min-width: 0; }
+    .home-top__photo { flex: 0 0 300px; margin: 0; }
+    .home-top__photo img { display: block; width: 100%; height: auto; }
+    .home-top__photo figcaption { margin-top: .5em; font-size: .95rem; }
+    .home-tagline { font-size: 1.25rem; margin: 0 0 .8em; }
+    .home-glance { margin: 0 0 .5em; }
+    .home-top .cta-wrap { text-align: left; margin: 1.2em 0 .8em; }
+    .home-email { margin: .8em 0 0; }
+    .home-areas { margin: 1.2em 0 0; }
+    .home-jump { margin-top: 2.5em; }
+    .home-jump ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: .4em 1.5em; font-size: .95rem; }
+    .home-jump__label { font-weight: 500; }
+    .back-top { text-align: right; margin: 1.5em 0 0; font-size: .95rem; }
+    .service-text .cta-wrap { text-align: left; margin: 1.2em 0; }
+    .service-section img { height: 300px; }
+    @media (max-width: 800px) {
+      .home-top { flex-direction: column; align-items: stretch; gap: 1.5rem; }
+      .home-top__photo { flex: none; max-width: 300px; }
+      .service-section img { height: auto; }
+    }
+  </style>
 </head>
 
 <body>
 
 {% include header.html %}
 
-<main>
+<main id="top">
 
-  <h1>Music Therapy in Berlin and Online</h1>
-
-  <p class="home-lead">
-    Sessions in English for musicians, creative people and neurodivergent adults. Part conversation, part listening and making music, shaped around what you want to work on.
-  </p>
-
-  <p class="home-glance"><strong>In English</strong> · Berlin and online · 50-minute sessions · from €80 · free 30-minute intro call</p>
-
-  <div class="cta-wrap">
-    <a href="/contact/" class="cta-btn">Book a free intro call</a>
-    <p class="home-email">or email <a href="mailto:jordanelias@proton.me">jordanelias@proton.me</a></p>
+  <div class="home-top">
+    <div class="home-top__text">
+      <h1>Music Therapy in Berlin &amp; Online</h1>
+      <p class="home-tagline">Conversation for the language. Music and creative work for feeling. Integration through both.</p>
+      <p class="home-glance"><strong>In English</strong> · Berlin and online · 50-minute sessions · from €80 · free 30-minute intro call</p>
+      <div class="cta-wrap">
+        <a href="/contact/" class="cta-btn">Book a free intro call</a>
+        <p class="home-email">or email <a href="mailto:jordanelias@proton.me">jordanelias@proton.me</a></p>
+      </div>
+      <p class="home-areas"><strong>Areas I work in:</strong> <a href="/music-therapy/creative-professionals/">creative blocks and creative work</a> · <a href="/music-therapy/autism/">autism</a> and <a href="/music-therapy/adhd/">ADHD</a> · <a href="/music-therapy/anxiety/">anxiety</a> · burnout · <a href="/music-therapy/grief/">grief</a> · identity and self-expression. Many people fit more than one.</p>
+    </div>
+    <figure class="home-top__photo">
+      <img src="/images/P1300686_web_square.jpg" alt="Jordan Elias, music therapist in Berlin" width="300" height="300" fetchpriority="high">
+      <figcaption>Jordan Elias, MT-BC</figcaption>
+    </figure>
   </div>
 
-  <figure class="hero">
-    <img src="/images/hero.jpg" alt="Jordan Elias facilitating a music therapy session in Berlin">
-  </figure>
+  <nav class="home-jump" aria-label="On this page">
+    <ul>
+      <li class="home-jump__label">Jump to:</li>
+      <li><a href="#sessions">Sessions</a></li>
+      <li><a href="#rates">Rates</a></li>
+      <li><a href="#who">Who this is for</a></li>
+      <li><a href="#how">How I work</a></li>
+      <li><a href="#location">Location</a></li>
+      <li><a href="#faq">FAQ</a></li>
+    </ul>
+  </nav>
 
-  <section aria-label="What sessions are like">
-    <h2>What sessions are like</h2>
-    <p>
-      Sessions are a mix of conversation and music. We might talk about your relationship to creativity, your creative process or how you see yourself, make or listen to music together, or work out how a creative project can support something outside of music. Some sessions are simply a place to talk through what is going on. No musical experience is needed, and there is nothing to perform or get right.
-    </p>
-    <p>
-      I work from an existential-humanist perspective: meaning comes from the choices you make and the honesty you bring to yourself. Your past shapes you without defining you. Sessions are neurodivergent-affirming and queer-affirming, and move at your pace.
-    </p>
-  </section>
-
-  <section aria-label="Who I work with">
-    <h2>Who I work with</h2>
-    <p><a href="/music-therapy/creative-professionals/">Musicians and creative people</a> who are feeling stuck, or who want a different relationship to their work, including ideas from experimental music like chance and indeterminacy.</p>
-    <p><a href="/music-therapy/autism/">Autistic</a> and <a href="/music-therapy/adhd/">ADHD</a> adults exploring identity, masking, sensory overwhelm and self-expression.</p>
-    <p>Adults navigating <a href="/music-therapy/anxiety/">anxiety</a>, burnout, <a href="/music-therapy/grief/">grief</a>, <a href="/music-therapy/recovery/">recovery</a> or a big life change, and anyone who wants a place to say things out loud without editing them first.</p>
-  </section>
-
-  <section aria-label="Rates" class="home-rates">
-    <h2>Rates</h2>
-    <p>Individual sessions: €80<br>Couples sessions: €100<br>Sliding scale: get in touch about a reduced rate if your budget is limited.</p>
-    <p>Weekly or bi-weekly, in Berlin or online. Your first step is a free 30-minute video call to talk about your goals and see whether working together feels right, with no obligation.</p>
-    <div class="cta-wrap">
-      <a href="/contact/" class="cta-btn">Book a free intro call</a>
-    </div>
-  </section>
-
-  <section aria-label="About Jordan" class="location-section">
-    <h2>About me</h2>
-    <p>
-      I am Jordan Elias, a board-certified music therapist (MT-BC) with a background in cognitive neuroscience and experimental music, and years of my own as a working musician. MT-BC is the professional credential awarded by the Certification Board for Music Therapists. <a href="/about/">More about me</a>.
-    </p>
-    <div class="home-badges">
-      <a href="https://www.credly.com/badges/c4fd16da-a61f-42f3-8aa2-bede38d11126/public_url" target="_blank" rel="noopener noreferrer" aria-label="Verify my Board Certified Music Therapist credential on Credly">
-        <img src="/images/music-therapist-board-certified.png" alt="Board Certified Music Therapist (MT-BC)" width="140">
-      </a>
-      <iframe src="https://complicated.life/embed/music-therapist-jordan-elias/badge/g" title="Listing on It's Complicated" frameborder="0" width="198" height="48"></iframe>
-      <a href="https://neurodiversity.directory/listing/jordan-elias-music-therapy/" target="_blank" rel="noopener">
-        <img src="https://neurodiversity.directory/wp-content/uploads/2025/01/verified-badge.png" alt="Verified by The Neurodiversity Directory" width="262" height="84">
-      </a>
-    </div>
-  </section>
-
-  <section aria-label="Practice Location" class="location-section">
-    <h2>Where sessions take place</h2>
-    <div class="location-content">
-      <div class="location-text">
-        <p>
-          In-person sessions are held at Osmos Studio,
-          <a href="https://www.google.com/maps/search/?api=1&amp;query=Osmos+Studio,+Okerstraße+38,+12049+Berlin" target="_blank" rel="noopener noreferrer">Okerstraße 38, 12049 Berlin</a>.
-          Online sessions are held by secure video. <a href="/online-sessions/">How online sessions work</a>.
-        </p>
+  <section id="sessions" aria-label="What a session looks like">
+    <h2>What a session looks like</h2>
+    <div class="service-section">
+      <img src="/images/studio-gear.jpg" alt="Music-making equipment: synthesizers, a recorder, a microphone and headphones" width="300" height="300" loading="lazy">
+      <div class="service-text">
+        <p>Weekly or bi-weekly sessions that blend conversation with music-making, songwriting, improvisation, and lyric analysis. Many sessions are conversations about your relationship to creativity, your creative process, and who you are, and some are simply a place to talk through what is going on. Sessions are collaborative and trauma-informed, shaped around your pace, your goals, and your comfort with music, no prior musical experience required.</p>
+        <p>Work adapts to sensory, cognitive, and communication needs, and is neurodivergent-affirming and queer-affirming throughout.</p>
+        <h3 id="rates">Rates</h3>
+        <p>Standard – 80€</p>
+        <p>Couples sessions – 100€</p>
+        <p>Sliding scale - get in touch about a reduced rate for students and those with limited financial flexibility</p>
+        <p>I offer a free 30-minute video call to talk about goals and explore whether working together feels like a good fit.</p>
+        <div class="cta-wrap">
+          <a href="/contact/" class="cta-btn">Book a free intro call</a>
+        </div>
       </div>
-      <img src="/images/olive.jpg" alt="The music therapy room at Osmos Studio in Berlin" class="location-img" loading="lazy">
     </div>
+    <p>I also teach <a href="/lessons/">guitar lessons for adults</a>, and run <a href="/events/">workshops and groups</a> in Berlin. Organizations interested in hosting a group can <a href="/contact/">get in touch</a>.</p>
+  <p class="back-top"><a href="#top">Back to top</a></p>
   </section>
 
-  <section aria-label="More from Jordan">
-    <h2>Also</h2>
-    <p>I teach <a href="/lessons/">guitar lessons for adults</a> and run <a href="/events/">workshops and groups</a> in Berlin. Organizations interested in hosting a group can <a href="/contact/">get in touch</a>.</p>
-    <p>Learn what <a href="/music-therapy/">music therapy</a> is, or try the free music tools on the <a href="/blog/">blog</a>, like the <a href="/blog/sequencer/">sequencer</a>, <a href="/blog/phase-machine/">phase machine</a> and <a href="/blog/ear-training/">ear training</a>.</p>
+  <section id="who" aria-label="Who this is for" class="location-section">
+    <h2>Who this is for</h2>
+    <p>Many people fit more than one of these.</p>
+    <p>Artists and creative professionals feeling stuck in their work
+</p>
+    <p>Neurodivergent people navigating questions about their identity, sensory processing, masking, self-expression, and relationships
+</p>
+    <p>People looking for real tools for sensory overwhelm, creative blocks, or anxiety spirals
+</p>
+    <p>Adults dealing with anxiety, grief, and burnout
+</p>
+    <p>Anyone who wants a place to say things out loud without editing them first, language for feelings that feel difficult to navigate, or a different relationship to your past
+</p>
+  <p class="back-top"><a href="#top">Back to top</a></p>
   </section>
 
-  <section aria-label="Frequently Asked Questions">
-    <h2>Frequently asked questions</h2>
-    <ul class="faq-list">
+  <section id="how" aria-label="How I work">
+    <h2>How I work</h2>
+    <p>
+      I am a board certified music therapist working from an existential-humanist perspective, which means I believe meaning is something you build through the choices you make and the honesty you bring to yourself. Your past shapes you, but it doesn’t define you. My work is about understanding patterns so you can create a life with more freedom to choose what comes next.
+    </p>
+    <p>
+      Alongside conversation, I bring music and creative work as a mode of self discovery and expression. Conversation is good at giving you the language; once you can name something, it’s easier to see it more clearly. But the creative process can allow for feeling without rushing to judgement or explanation. Connecting with yourself without over intellectualizing. In a session, this might mean sitting with a feeling through improvisation, or letting a song express something before you've found the words for it. Afterward, we process what came up. The combination of conversation and creative self expression is what I believe brings integration and change. We often explore experimental composition, like chance and indeterminacy, as ways of breaking out of writer’s block and navigating uncertainty.
+    </p>
+    <section aria-label="Credentials and verified listings" style="display: flex; justify-content: center; align-items: center; gap: 20px; flex-wrap: wrap;">
+    <a href="https://www.credly.com/badges/c4fd16da-a61f-42f3-8aa2-bede38d11126/public_url"
+       target="_blank"
+       rel="noopener noreferrer"
+       aria-label="Verify my Board Certified Music Therapist credential on Credly">
+      <img
+        src="/images/music-therapist-board-certified.png"
+        alt="Board Certified Music Therapist (MT-BC)"
+        width="140">
+    </a>
+ 
+    <iframe
+      src="https://complicated.life/embed/music-therapist-jordan-elias/badge/g"
+      title="Listing on It's Complicated"
+      frameborder="0"
+      width="198"
+      height="48">
+    </iframe>
+    <a href="https://neurodiversity.directory/listing/jordan-elias-music-therapy/"
+       target="_blank"
+       rel="noopener">
+      <img
+        src="https://neurodiversity.directory/wp-content/uploads/2025/01/verified-badge.png"
+        alt="Verified by The Neurodiversity Directory"
+        width="262"
+        height="84">
+    </a>
+  </section>
+  <p class="back-top"><a href="#top">Back to top</a></p>
+  </section>
+
+  <section id="location" aria-label="Practice Location" class="location-section">
+  <h2>Where sessions take place</h2>
+
+  <div class="location-content">
+    <div class="location-text">
+      <p style="margin-bottom: 3em;">
+        In-person sessions are held at Osmos Studio,
+        <a href="https://www.google.com/maps/search/?api=1&query=Osmos+Studio,+Okerstraße+38,+12049+Berlin"
+           target="_blank"
+           rel="noopener noreferrer">Okerstraße 38, 12049 Berlin</a>. Online sessions are available anywhere.
+      </p>
+
+      <p>
+        Schedule a free 30-minute introductory meeting to explore working together. Share your goals, have any questions answered, and talk about next steps with no obligation to continue.
+      </p>
+      <div class="cta-wrap">
+        <a href="/contact/" class="cta-btn">Book an intro call</a>
+      </div>
+      
+    </div>
+
+    <img src="/images/olive.jpg"
+         alt="The music therapy room at Osmos Studio in Berlin"
+         class="location-img"
+         loading="lazy">
+  </div>
+</section>
+<p class="back-top"><a href="#top">Back to top</a></p>
+
+  <h2>Learn more</h2>
+
+ 
+  <p>Read about the history of <a href="/music-therapy/">music therapy</a>.</p>
+  <p>
+  Learn how music therapy can support <a href="/music-therapy/anxiety/">anxiety</a>, <a href="/music-therapy/grief/">grief</a>, and <a href="/music-therapy/recovery/">recovery</a>.
+  </p>
+  <p>Understand music therapy in practice on my <a href="/blog/">blog</a> and try some free music tools like a <a href="/blog/sequencer/">sequencer</a>, <a href="/blog/phase-machine/">phase machine</a>, and <a href="/blog/ear-training/">ear training</a>.
+  </p>
+
+   <p>
+     Explore how music therapy can support <a href="/music-therapy/creative-professionals/">creative professionals and musicians</a>, including working through creative blocks and the beliefs behind them, with ideas from experimental music like indeterminacy and chance operations.
+  </p>
+
+  <section id="faq" aria-label="Frequently Asked Questions">
+  <h2>Frequently asked questions</h2>
+  <ul class="faq-list">
 
     <li class="faq-item">
       <button class="faq-question" aria-expanded="false">
@@ -259,19 +355,20 @@
         </span>
       </button>
       <div class="faq-answer" role="region">
-        <p>Music therapy is the intentional use of music-making, listening and creative exploration by a board-certified music therapist to support emotional, social and physical wellbeing. It is different from music lessons or music as recreation: the focus is on you, not on musical performance. Sessions are tailored to each person. <a href="/music-therapy/">Learn more about music therapy</a>.</p>
+        <p>Music therapy is a field in which a board-certified music therapist uses music-making, listening, and creative exploration to support emotional and psychological wellbeing. It is distinct from music lessons or music as recreation — the focus is on you, not on musical performance. Sessions are led by a credentialed professional and tailored to each individual's needs and history. <a href="/music-therapy/">Learn more about music therapy here</a>.</p>
       </div>
     </li>
 
+    
     <li class="faq-item">
       <button class="faq-question" aria-expanded="false">
-        How is music therapy different from talk therapy?
+        How is music therapy different from regular talk therapy or psychotherapy?
         <span class="faq-icon" aria-hidden="true">
           <svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
         </span>
       </button>
       <div class="faq-answer" role="region">
-        <p>Talk therapy works mainly through conversation. In music therapy, conversation is still a big part of sessions, alongside listening, improvising, songwriting or making music. Many people find the music gives them another way into what they want to explore.</p>
+        <p>Music therapy uses music as the primary medium for exploration and expression, which can be especially valuable for people who find it difficult to access or articulate emotions through words alone. While talk therapy centers on verbal dialogue, music therapy might involve songwriting, improvisation, listening, or playing an instrument as a way into deeper exploration. Many clients find it a more accessible and less intimidating entry point than traditional psychotherapy.</p>
       </div>
     </li>
 
@@ -283,7 +380,7 @@
         </span>
       </button>
       <div class="faq-answer" role="region">
-        <p>Lessons focus on technical skill and musicianship. Music therapy focuses on you and what you want to work on, not your musical ability. There are no right or wrong notes, and the music is a tool for expression and insight, not a performance. I also teach <a href="/lessons/">guitar lessons for adults</a> separately.</p>
+        <p>Music lessons focus on developing technical skills and musicianship. Music therapy focuses on your wellbeing, not your musical ability. In music therapy with Jordan Elias, there are no right or wrong notes. The music is a tool for self-expression, emotional regulation, and insight, not a performance to be evaluated.</p>
       </div>
     </li>
 
@@ -295,7 +392,7 @@
         </span>
       </button>
       <div class="faq-answer" role="region">
-        <p>No. Many clients have little or no background in music, and many are professional musicians. Sessions are shaped around your interests, your comfort and your goals.</p>
+        <p>No musical experience is needed whatsoever. Many clients come with little to no background in music. Sessions are shaped entirely around your comfort, your interests, and your goals. The music is a means, not an end.</p>
       </div>
     </li>
 
@@ -307,7 +404,7 @@
         </span>
       </button>
       <div class="faq-answer" role="region">
-        <p>Yes. Sessions can be held online over a secure video tool, and many clients work with me this way. <a href="/online-sessions/">Learn more about online sessions</a>.</p>
+        <p>Yes. All individual music therapy sessions can be conducted online. Online sessions are held via a secure video platform and work well for many clients. <a href="/online-sessions/">Learn more about how online music therapy works here</a>.</p>
       </div>
     </li>
 
@@ -319,7 +416,7 @@
         </span>
       </button>
       <div class="faq-answer" role="region">
-        <p>Sessions are in English. I am still working on my German!</p>
+        <p>Sessions are available in English. Still working on improving my German!</p>
       </div>
     </li>
 
@@ -331,24 +428,26 @@
         </span>
       </button>
       <div class="faq-answer" role="region">
-        <p>Music therapy is not currently reimbursed by statutory health insurance (gesetzliche Krankenversicherung) in most contexts. Some private health insurance plans may cover sessions, so it is worth checking with your provider. I can provide receipts on request.</p>
+        <p>Music therapy is not currently reimbursed by statutory health insurance (gesetzliche Krankenversicherung) in Germany in most contexts. Some private health insurance plans may cover sessions — it is worth checking directly with your provider. Jordan Elias can provide receipts and documentation upon request.</p>
       </div>
     </li>
 
     <li class="faq-item">
       <button class="faq-question" aria-expanded="false">
-        How do I get started?
+        How do I get started or book a session?
         <span class="faq-icon" aria-hidden="true">
           <svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
         </span>
       </button>
       <div class="faq-answer" role="region">
-        <p>Book a free 30-minute intro call on the <a href="/contact/">contact page</a>. It is a chance to ask questions, talk about what you are looking for and see whether working together feels like a good fit, with no obligation to continue.</p>
+        <p>You can book a free 30-minute consultation with Jordan Elias directly via the <a href="/contact/">contact page</a>. This initial call is a chance to ask questions, talk about what you're looking for, and see whether music therapy feels like a good fit, with no obligation to continue.</p>
       </div>
     </li>
 
-    </ul>
-  </section>
+  </ul>
+</section>
+
+  <p class="back-top"><a href="#top">Back to top</a></p>
 
 <section id="newsletter" class="newsletter" aria-labelledby="newsletter-title">
   <h2 id="newsletter-title">Join the newsletter</h2>
@@ -457,21 +556,13 @@
 
 <script src="/js/newsletter.js" defer></script>
 
-
-<style>
-  .home-lead { font-size: 1.15rem; }
-  .home-glance { margin: 0 0 .5em; }
-  .home-email { margin: .8em 0 0; }
-  .home-badges { display: flex; justify-content: center; align-items: center; gap: 20px; flex-wrap: wrap; margin-top: 1.5em; }
-  .home-badges img { max-width: 100%; height: auto; }
-</style>
-
 </main>
 
 {% include footer.html %}
 
 <script src="/js/faq.js"></script>
-<script src="/js/header.js"></script>
 
+  <script src="/js/header.js"></script>
+  
 </body>
 </html>
