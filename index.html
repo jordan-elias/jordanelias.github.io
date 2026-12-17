@@ -165,10 +165,10 @@
     html { scroll-behavior: smooth; }
     @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
     main [id] { scroll-margin-top: 88px; }
-    .home-top { display: flex; align-items: center; gap: 3rem; }
+    .home-top { display: flex; align-items: flex-start; gap: 3rem; }
     .home-top__text { flex: 1 1 0; min-width: 0; }
-    .home-top__photo { flex: 0 0 300px; margin: 0; }
-    .home-top__photo img { display: block; width: 100%; height: auto; }
+    .home-top__photo { flex: 0 0 340px; margin: 0; }
+    .home-top__photo img { display: block; width: 100%; height: auto; aspect-ratio: 3 / 4; object-fit: cover; object-position: 50% 30%; }
     .home-top__photo figcaption { margin-top: .5em; font-size: .95rem; }
     .home-tagline { font-size: 1.25rem; margin: 0 0 .8em; }
     .home-glance { margin: 0 0 .5em; }
@@ -180,12 +180,11 @@
     .home-jump__label { font-weight: 500; }
     .back-top { text-align: right; margin: 1.5em 0 0; font-size: .95rem; }
     .service-text .cta-wrap { text-align: left; margin: 1.2em 0; }
-    .service-section img { height: 300px; }
+    .service-section img { flex: 0 0 300px; width: 300px; height: auto; aspect-ratio: 2 / 3; object-fit: cover; object-position: 45% 50%; }
     @media (max-width: 800px) {
       .home-top { flex-direction: column; align-items: stretch; gap: 1.5rem; }
       .home-top__photo { flex: none; max-width: 300px; }
-      .service-section img { height: auto; }
-    }
+      .service-section img { flex: none; width: 100%; aspect-ratio: 4 / 3; }    }
   </style>
 </head>
 
