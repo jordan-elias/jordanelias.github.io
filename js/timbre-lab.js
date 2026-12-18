@@ -14,6 +14,9 @@
 
   var NUM = 6;
 
+  /* Resolved CSS color value for the scope line */
+  var SCOPE_COLOR = '#20269D';  /* --text */
+
   /* ── Audio state ── */
   var audioCtx    = null;
   var analyser    = null;
@@ -272,29 +275,6 @@
     var ctx2 = canvas.getContext('2d');
     var buf  = new Float32Array(analyser.fftSize);
 
-    /* Resolved CSS color values */
-    var textColor   = '#20269D';  /* --text */
-    var accentColor = '#20269D';  /* --accent */
-
-    function drawGrid(W, H) {
-      ctx2.strokeStyle = 'rgba(32, 38, 157, 0.08)';
-      ctx2.lineWidth = 0.5;
-      var cols = 8;
-      var rows = 4;
-      for (var x = 0; x <= cols; x++) {
-        ctx2.beginPath();
-        ctx2.moveTo((x / cols) * W, 0);
-        ctx2.lineTo((x / cols) * W, H);
-        ctx2.stroke();
-      }
-      for (var y = 0; y <= rows; y++) {
-        ctx2.beginPath();
-        ctx2.moveTo(0, (y / rows) * H);
-        ctx2.lineTo(W, (y / rows) * H);
-        ctx2.stroke();
-      }
-    }
-
     function draw() {
       requestAnimationFrame(draw);
       var dpr = window.devicePixelRatio || 1;
@@ -305,10 +285,8 @@
         canvas.height = H;
       }
       ctx2.clearRect(0, 0, W, H);
-      drawGrid(W, H);
 
       analyser.getFloatTimeDomainData(buf);
-      var active = playing || noiseOn;
 
       ctx2.beginPath();
       for (var i = 0; i < buf.length; i++) {
@@ -316,7 +294,7 @@
         var y = ((1 - buf[i]) / 2) * H;
         if (i === 0) { ctx2.moveTo(x, y); } else { ctx2.lineTo(x, y); }
       }
-      ctx2.strokeStyle = active ? accentColor : 'rgba(32, 38, 157, 0.2)';
+      ctx2.strokeStyle = SCOPE_COLOR;
       ctx2.lineWidth   = 1.5 * dpr;
       ctx2.stroke();
     }
@@ -340,26 +318,11 @@
         canvas.height = H;
       }
       ctx2.clearRect(0, 0, W, H);
-      /* Grid */
-      ctx2.strokeStyle = 'rgba(32, 38, 157, 0.08)';
-      ctx2.lineWidth = 0.5;
-      for (var x = 0; x <= 8; x++) {
-        ctx2.beginPath();
-        ctx2.moveTo((x / 8) * W, 0);
-        ctx2.lineTo((x / 8) * W, H);
-        ctx2.stroke();
-      }
-      for (var y = 0; y <= 4; y++) {
-        ctx2.beginPath();
-        ctx2.moveTo(0, (y / 4) * H);
-        ctx2.lineTo(W, (y / 4) * H);
-        ctx2.stroke();
-      }
       /* Flat line */
       ctx2.beginPath();
       ctx2.moveTo(0, H / 2);
       ctx2.lineTo(W, H / 2);
-      ctx2.strokeStyle = 'rgba(32, 38, 157, 0.2)';
+      ctx2.strokeStyle = SCOPE_COLOR;
       ctx2.lineWidth = 1.5 * dpr;
       ctx2.stroke();
     }
