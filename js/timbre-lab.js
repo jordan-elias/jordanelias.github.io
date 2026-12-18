@@ -274,7 +274,7 @@
 
     /* Resolved CSS color values */
     var textColor   = '#20269D';  /* --text */
-    var accentColor = '#6A1E78';  /* --accent */
+    var accentColor = '#20269D';  /* --accent */
 
     function drawGrid(W, H) {
       ctx2.strokeStyle = 'rgba(32, 38, 157, 0.08)';
